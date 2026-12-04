@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2108367917679104415",
+    "created_at": "2026-10-10T01:49:17.000Z",
+    "display_text_range": [
+      24,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T02:49:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108736595079872791"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2060259640282402816",
+          "start": 0,
+          "username": "kingofhams9n"
+        },
+        {
+          "end": 23,
+          "id": "1597240331048820738",
+          "start": 14,
+          "username": "G2League"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108736595079872791",
+    "in_reply_to_user_id": "2060259640282402816",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108452058714243386",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kingofhams9n @G2League 我是皇杂"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2108367917679104415",
+        "created_at": "2026-10-10T01:49:17.000Z",
+        "display_text_range": [
+          24,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T02:49:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108736595079872791"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2060259640282402816",
+              "start": 0,
+              "username": "kingofhams9n"
+            },
+            {
+              "end": 23,
+              "id": "1597240331048820738",
+              "start": 14,
+              "username": "G2League"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108736595079872791",
+        "in_reply_to_user_id": "2060259640282402816",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108452058714243386",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kingofhams9n @G2League 我是皇杂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060259640282402816",
+        "conversation_id": "2108367917679104415",
+        "created_at": "2026-10-09T06:58:38.000Z",
+        "display_text_range": [
+          20,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T07:58:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108452058714243386"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1545277694325116928",
+              "start": 0,
+              "username": "YongQuan"
+            },
+            {
+              "end": 19,
+              "id": "1597240331048820738",
+              "start": 10,
+              "username": "G2League"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108452058714243386",
+        "in_reply_to_user_id": "1545277694325116928",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 126,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108404933305434578",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YongQuan @G2League 这是个绝版的队伍，因为在lpl他已经不存在了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "凛冬散尽 星河长明\n\n爱人❤️@XUEQIUxka/@Xyliaxka\n呆萌铨@1H4teTheWorld",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 15,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 35,
+                "start": 26,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 53,
+                "start": 39,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2108736595079872791",
+        "name": "呆萌铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12532,
+          "following_count": 4905,
+          "like_count": 54931,
+          "listed_count": 43,
+          "media_count": 7281,
+          "tweet_count": 18787
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-29T07:21:10.000Z",
+        "description": "",
+        "id": "2060259640282402816",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108597981738127696",
+        "name": "114253",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060260435157479424/qD0SWaj2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 76,
+          "like_count": 2325,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 62
+        },
+        "url": "",
+        "username": "kingofhams9n",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2070212777734725632/z39ICAuS_bigger.jpg",
+          "description": "G2 Esports",
+          "url": "https://twitter.com/G2esports",
+          "user_id": [
+            "1124722303"
+          ]
+        },
+        "created_at": "2022-11-28T14:46:35.000Z",
+        "description": "Home of @G2esports League of Legends\nLEC Grand Slam Winners 🏆 \nScrim World Champions 🏆\nMeta World Champions 🏆\n9x (Unofficial) World Champions 🏆",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "G2esports"
+              }
+            ]
+          }
+        },
+        "id": "1597240331048820738",
+        "is_identity_verified": false,
+        "location": "finals (winning)",
+        "most_recent_tweet_id": "2108605937090994330",
+        "name": "G2 League of Legends",
+        "pinned_tweet_id": "2101729004692590599",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1597240331048820738/1787221932",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089000897216970753/JxJmeE0E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 146488,
+          "following_count": 140,
+          "like_count": 38809,
+          "listed_count": 236,
+          "media_count": 11368,
+          "tweet_count": 31550
+        },
+        "url": "",
+        "username": "G2League",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

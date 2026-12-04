@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2121756877335998763",
+    "created_at": "2026-11-15T00:08:38.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T01:08:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121757231066825016"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1919761076264304641",
+          "start": 0,
+          "username": "newxiaoshaye"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121757231066825016",
+    "in_reply_to_user_id": "1919761076264304641",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121756877335998763",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@newxiaoshaye 一穿四！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2121756877335998763",
+        "created_at": "2026-11-15T00:08:38.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T01:08:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121757231066825016"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1919761076264304641",
+              "start": 0,
+              "username": "newxiaoshaye"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121757231066825016",
+        "in_reply_to_user_id": "1919761076264304641",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121756877335998763",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@newxiaoshaye 一穿四！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1919761076264304641",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121756877335998763",
+        "created_at": "2026-11-15T00:07:14.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T01:07:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121756877335998763"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lolesports/sta…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/lolesports/status/2121755546487566426",
+              "start": 15,
+              "url": "https://t.co/SDaKFkSPKb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121756877335998763",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121755546487566426",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "算不算历史最有含金量冠军🧐🏆 https://t.co/SDaKFkSPKb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常牢骚碎碎念在 @1H4teTheWorld\n一般路过Emby🏳️‍⚧️｜Block我就给我挡灾\n#Worlds2026 #BLGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 80,
+                "start": 69,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 88,
+                "start": 81,
+                "tag": "BLGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 42,
+                "start": 28,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2121757244962283840",
+        "name": "呆萌铨🍥 #BLGWin",
+        "pinned_tweet_id": "2121547176996225303",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13650,
+          "following_count": 5010,
+          "like_count": 56976,
+          "listed_count": 39,
+          "media_count": 8380,
+          "tweet_count": 20645
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-06T14:28:37.000Z",
+        "description": "前中推少弟弟/NTE/doro/Nikke/互fo欢迎",
+        "id": "1919761076264304641",
+        "is_identity_verified": false,
+        "location": "Melbourne, Victoria",
+        "most_recent_tweet_id": "2121756877335998763",
+        "name": "Newxiaoshaoye🇨🇳",
+        "pinned_tweet_id": "2025528175124766908",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059544395989553152/n-6HeQtZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2303,
+          "following_count": 3378,
+          "like_count": 150997,
+          "listed_count": 4,
+          "media_count": 1988,
+          "tweet_count": 11667
+        },
+        "url": "",
+        "username": "newxiaoshaye",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

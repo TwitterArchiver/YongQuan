@@ -1,0 +1,794 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113075411974320129",
+        "3_2113075412020473856",
+        "3_2113075411978514433",
+        "3_2113075411999494144"
+      ],
+      "media_source_tweet_id": [
+        "2113075418844786936",
+        "2113075418844786936",
+        "2113075418844786936",
+        "2113075418844786936"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544337360801792",
+          "name": "Esports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Invictus Gaming (Esports)",
+          "id": "1057360747657748480",
+          "name": "Invictus Gaming "
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1272667111932878848",
+          "name": "Esports teams"
+        }
+      },
+      {
+        "domain": {
+          "description": "An electronic sports team like Optic Gaming",
+          "id": "137",
+          "name": "Esports Team"
+        },
+        "entity": {
+          "description": "Invictus Gaming (Esports)",
+          "id": "1057360747657748480",
+          "name": "Invictus Gaming "
+        }
+      }
+    ],
+    "conversation_id": "2113846607812911308",
+    "created_at": "2026-10-24T04:14:39.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T05:14:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113846607812911308"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 32,
+          "start": 21,
+          "tag": "Worlds2026"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "33230443",
+          "start": 3,
+          "username": "invgaming"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jbs3AXMuIV",
+          "end": 68,
+          "expanded_url": "https://x.com/invgaming/status/2113075418844786936/photo/1",
+          "media_key": "3_2113075411974320129",
+          "start": 45,
+          "url": "https://t.co/jbs3AXMuIV"
+        },
+        {
+          "display_url": "pic.x.com/jbs3AXMuIV",
+          "end": 68,
+          "expanded_url": "https://x.com/invgaming/status/2113075418844786936/photo/1",
+          "media_key": "3_2113075412020473856",
+          "start": 45,
+          "url": "https://t.co/jbs3AXMuIV"
+        },
+        {
+          "display_url": "pic.x.com/jbs3AXMuIV",
+          "end": 68,
+          "expanded_url": "https://x.com/invgaming/status/2113075418844786936/photo/1",
+          "media_key": "3_2113075411978514433",
+          "start": 45,
+          "url": "https://t.co/jbs3AXMuIV"
+        },
+        {
+          "display_url": "pic.x.com/jbs3AXMuIV",
+          "end": 68,
+          "expanded_url": "https://x.com/invgaming/status/2113075418844786936/photo/1",
+          "media_key": "3_2113075411999494144",
+          "start": 45,
+          "url": "https://t.co/jbs3AXMuIV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113846607812911308",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2113075411974320129"
+      },
+      {
+        "media_key": "3_2113075412020473856"
+      },
+      {
+        "media_key": "3_2113075411978514433"
+      },
+      {
+        "media_key": "3_2113075411999494144"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113075418844786936",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @invgaming: iG in #Worlds2026 Asset Day🙌🏻 https://t.co/jbs3AXMuIV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1366,
+        "media_key": "3_2113075411974320129",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVMm5EJXcAE1UQw.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1366,
+        "media_key": "3_2113075412020473856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVMm5EUXsAAaQfZ.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1366,
+        "media_key": "3_2113075411978514433",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVMm5EKXcAEdISa.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1366,
+        "media_key": "3_2113075411999494144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVMm5EPXkAAOG8C.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113075411974320129",
+            "3_2113075412020473856",
+            "3_2113075411978514433",
+            "3_2113075411999494144"
+          ],
+          "media_source_tweet_id": [
+            "2113075418844786936",
+            "2113075418844786936",
+            "2113075418844786936",
+            "2113075418844786936"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Invictus Gaming (Esports)",
+              "id": "1057360747657748480",
+              "name": "Invictus Gaming "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "description": "Invictus Gaming (Esports)",
+              "id": "1057360747657748480",
+              "name": "Invictus Gaming "
+            }
+          }
+        ],
+        "conversation_id": "2113846607812911308",
+        "created_at": "2026-10-24T04:14:39.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T05:14:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113846607812911308"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 21,
+              "tag": "Worlds2026"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "33230443",
+              "start": 3,
+              "username": "invgaming"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jbs3AXMuIV",
+              "end": 68,
+              "expanded_url": "https://x.com/invgaming/status/2113075418844786936/photo/1",
+              "media_key": "3_2113075411974320129",
+              "start": 45,
+              "url": "https://t.co/jbs3AXMuIV"
+            },
+            {
+              "display_url": "pic.x.com/jbs3AXMuIV",
+              "end": 68,
+              "expanded_url": "https://x.com/invgaming/status/2113075418844786936/photo/1",
+              "media_key": "3_2113075412020473856",
+              "start": 45,
+              "url": "https://t.co/jbs3AXMuIV"
+            },
+            {
+              "display_url": "pic.x.com/jbs3AXMuIV",
+              "end": 68,
+              "expanded_url": "https://x.com/invgaming/status/2113075418844786936/photo/1",
+              "media_key": "3_2113075411978514433",
+              "start": 45,
+              "url": "https://t.co/jbs3AXMuIV"
+            },
+            {
+              "display_url": "pic.x.com/jbs3AXMuIV",
+              "end": 68,
+              "expanded_url": "https://x.com/invgaming/status/2113075418844786936/photo/1",
+              "media_key": "3_2113075411999494144",
+              "start": 45,
+              "url": "https://t.co/jbs3AXMuIV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113846607812911308",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2113075411974320129"
+          },
+          {
+            "media_key": "3_2113075412020473856"
+          },
+          {
+            "media_key": "3_2113075411978514433"
+          },
+          {
+            "media_key": "3_2113075411999494144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113075418844786936",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @invgaming: iG in #Worlds2026 Asset Day🙌🏻 https://t.co/jbs3AXMuIV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113075411974320129",
+            "3_2113075412020473856",
+            "3_2113075411978514433",
+            "3_2113075411999494144"
+          ]
+        },
+        "author_id": "33230443",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Invictus Gaming (Esports)",
+              "id": "1057360747657748480",
+              "name": "Invictus Gaming "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "description": "Invictus Gaming (Esports)",
+              "id": "1057360747657748480",
+              "name": "Invictus Gaming "
+            }
+          }
+        ],
+        "conversation_id": "2113075418844786936",
+        "created_at": "2026-10-22T01:10:13.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T02:10:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113075418844786936"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 17,
+              "start": 6,
+              "tag": "Worlds2026"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jbs3AXMuIV",
+              "end": 53,
+              "expanded_url": "https://x.com/invgaming/status/2113075418844786936/photo/1",
+              "media_key": "3_2113075411974320129",
+              "start": 30,
+              "url": "https://t.co/jbs3AXMuIV"
+            },
+            {
+              "display_url": "pic.x.com/jbs3AXMuIV",
+              "end": 53,
+              "expanded_url": "https://x.com/invgaming/status/2113075418844786936/photo/1",
+              "media_key": "3_2113075412020473856",
+              "start": 30,
+              "url": "https://t.co/jbs3AXMuIV"
+            },
+            {
+              "display_url": "pic.x.com/jbs3AXMuIV",
+              "end": 53,
+              "expanded_url": "https://x.com/invgaming/status/2113075418844786936/photo/1",
+              "media_key": "3_2113075411978514433",
+              "start": 30,
+              "url": "https://t.co/jbs3AXMuIV"
+            },
+            {
+              "display_url": "pic.x.com/jbs3AXMuIV",
+              "end": 53,
+              "expanded_url": "https://x.com/invgaming/status/2113075418844786936/photo/1",
+              "media_key": "3_2113075411999494144",
+              "start": 30,
+              "url": "https://t.co/jbs3AXMuIV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113075418844786936",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2113075411974320129"
+          },
+          {
+            "media_key": "3_2113075412020473856"
+          },
+          {
+            "media_key": "3_2113075411978514433"
+          },
+          {
+            "media_key": "3_2113075411999494144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 4487,
+          "like_count": 159,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "iG in #Worlds2026 Asset Day🙌🏻 https://t.co/jbs3AXMuIV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "Lover❤️@XUEQIUxka\nDaily @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜Ham｜邮政｜卡粉｜休学中\n#Worlds2026 #BLGWin #KCWIN #KCORP",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 72,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 91,
+                "start": 84,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 98,
+                "start": 92,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 105,
+                "start": 99,
+                "tag": "KCORP"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 38,
+                "start": 24,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2113846607812911308",
+        "name": "呆萌铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13210,
+          "following_count": 4973,
+          "like_count": 55338,
+          "listed_count": 41,
+          "media_count": 7729,
+          "tweet_count": 19494
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-04-19T15:49:25.000Z",
+        "description": "Invictus Gaming Official Twitter Account #iGWIN 🏆2012 #Dota2 TI 🏆2018 #LoL Worlds Follow us on all our socials! 👇\nINS:@invictusgaming0802",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 47,
+                "start": 41,
+                "tag": "iGWIN"
+              },
+              {
+                "end": 60,
+                "start": 54,
+                "tag": "Dota2"
+              },
+              {
+                "end": 74,
+                "start": 70,
+                "tag": "LoL"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 137,
+                "start": 118,
+                "username": "invictusgaming0802"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/iginvictusgami…",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/iginvictusgaming",
+                "start": 0,
+                "url": "https://t.co/ALK3cfNLs7"
+              }
+            ]
+          }
+        },
+        "id": "33230443",
+        "is_identity_verified": false,
+        "location": "Global",
+        "most_recent_tweet_id": "2113075418844786936",
+        "name": "Invictus Gaming",
+        "pinned_tweet_id": "2079582847166480618",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/33230443/1743779146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1624069762299961346/meGPyC4L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 130711,
+          "following_count": 229,
+          "like_count": 2351,
+          "listed_count": 751,
+          "media_count": 2014,
+          "tweet_count": 4602
+        },
+        "url": "https://t.co/ALK3cfNLs7",
+        "username": "invgaming",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

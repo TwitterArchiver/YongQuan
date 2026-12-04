@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2116524617506693131",
+    "created_at": "2026-10-31T13:36:06.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T14:36:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116524617506693131"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/x2kULM2y2ODN41…",
+          "end": 44,
+          "expanded_url": "https://twitter.com/x2kULM2y2ODN416/status/2116416206303580423",
+          "start": 21,
+          "url": "https://t.co/Ss0vRIcH0F"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116524617506693131",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116416206303580423",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "现在外网也在玩滨寿司的梗吗我超\n绷不住了 https://t.co/Ss0vRIcH0F"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1919,
+        "media_key": "3_2116416185030045696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV8FTpmacAARuMR.jpg",
+        "width": 1439
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2116524617506693131",
+        "created_at": "2026-10-31T13:36:06.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T14:36:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116524617506693131"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/x2kULM2y2ODN41…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/x2kULM2y2ODN416/status/2116416206303580423",
+              "start": 21,
+              "url": "https://t.co/Ss0vRIcH0F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116524617506693131",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116416206303580423",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "现在外网也在玩滨寿司的梗吗我超\n绷不住了 https://t.co/Ss0vRIcH0F"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116416185030045696"
+          ]
+        },
+        "author_id": "1227241372010156043",
+        "conversation_id": "2116330276435423376",
+        "created_at": "2026-10-31T06:25:19.000Z",
+        "display_text_range": [
+          25,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T07:25:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116416206303580423"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1597240331048820738",
+              "start": 0,
+              "username": "G2League"
+            },
+            {
+              "end": 25,
+              "id": "1466606036647772165",
+              "start": 10,
+              "username": "BilibiliGaming"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8LLC5uukjj",
+              "end": 49,
+              "expanded_url": "https://x.com/x2kULM2y2ODN416/status/2116416206303580423/photo/1",
+              "media_key": "3_2116416185030045696",
+              "start": 26,
+              "url": "https://t.co/8LLC5uukjj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116416206303580423",
+        "in_reply_to_user_id": "1597240331048820738",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2116416185030045696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 9203,
+          "like_count": 200,
+          "quote_count": 2,
+          "reply_count": 6,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116330276435423376",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@G2League @BilibiliGaming https://t.co/8LLC5uukjj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "Lover❤️@XUEQIUxka\nDaily @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜Ham｜邮政｜卡粉｜休学中\n#Worlds2026 #BLGWin #KCWIN #G2WIN #TLWIN",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 72,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 91,
+                "start": 84,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 98,
+                "start": 92,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 105,
+                "start": 99,
+                "tag": "G2WIN"
+              },
+              {
+                "end": 112,
+                "start": 106,
+                "tag": "TLWIN"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 38,
+                "start": 24,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2116524617506693131",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13500,
+          "following_count": 4978,
+          "like_count": 55869,
+          "listed_count": 41,
+          "media_count": 7968,
+          "tweet_count": 19928
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-11T14:42:39.000Z",
+        "description": "",
+        "id": "1227241372010156043",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116416206303580423",
+        "name": "めいこ",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1227241651292131328/UyaRXmcK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 37,
+          "like_count": 10,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 31
+        },
+        "url": "",
+        "username": "x2kULM2y2ODN416",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2070212777734725632/z39ICAuS_bigger.jpg",
+          "description": "G2 Esports",
+          "url": "https://twitter.com/G2esports",
+          "user_id": [
+            "1124722303"
+          ]
+        },
+        "created_at": "2022-11-28T14:46:35.000Z",
+        "description": "Home of @G2esports League of Legends\nLEC Grand Slam Winners 🏆 \nScrim World Champions 🏆\nMeta World Champions 🏆\n9x (Unofficial) World Champions 🏆",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "G2esports"
+              }
+            ]
+          }
+        },
+        "id": "1597240331048820738",
+        "is_identity_verified": false,
+        "location": "finals (winning)",
+        "most_recent_tweet_id": "2116357175727550577",
+        "name": "G2 League of Legends",
+        "pinned_tweet_id": "2113299252948459865",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1597240331048820738/1793211494",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113299893691265024/e1wwAmfS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151804,
+          "following_count": 140,
+          "like_count": 39065,
+          "listed_count": 241,
+          "media_count": 11556,
+          "tweet_count": 31843
+        },
+        "url": "",
+        "username": "G2League",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

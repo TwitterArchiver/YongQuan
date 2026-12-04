@@ -1,0 +1,728 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2119612562165673984"
+      ],
+      "media_source_tweet_id": [
+        "2119613931731681291"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+          "id": "10047023523",
+          "name": "League of Legends"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+          "id": "10047023523",
+          "name": "League of Legends"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+          "id": "10047023523",
+          "name": "League of Legends"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544337360801792",
+          "name": "Esports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1219791229052829696",
+          "name": "League of Legends Pro League"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1272667416061861888",
+          "name": "Esports leagues"
+        }
+      },
+      {
+        "domain": {
+          "description": "An electronic sports league like Overwatch League",
+          "id": "149",
+          "name": "Esports League"
+        },
+        "entity": {
+          "id": "1219791229052829696",
+          "name": "League of Legends Pro League"
+        }
+      }
+    ],
+    "conversation_id": "2119614313870790970",
+    "created_at": "2026-11-09T02:13:27.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T03:13:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119614313870790970"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 67,
+          "start": 56,
+          "tag": "Worlds2026"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "944091487817539584",
+          "start": 3,
+          "username": "lplenglish"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/FOZhOaOYfR",
+          "end": 91,
+          "expanded_url": "https://x.com/lplenglish/status/2119613931731681291/video/1",
+          "media_key": "13_2119612562165673984",
+          "start": 68,
+          "url": "https://t.co/FOZhOaOYfR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119614313870790970",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2119612562165673984"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119613931731681291",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lplenglish: Congrats to BLG! 🎉\n\nPURE EMOTIONS ❤️‍🔥\n\n#Worlds2026 https://t.co/FOZhOaOYfR"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 34666,
+        "height": 1920,
+        "media_key": "13_2119612562165673984",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119612562165673984/img/6zP9E1Go5j8xKuNr.jpg",
+        "public_metrics": {
+          "view_count": 151
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119612562165673984/vid/avc1/480x852/OHiBX4tzF-uJsCZF.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119612562165673984/vid/avc1/720x1280/sjnbwHBzUznBeeEK.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119612562165673984/pl/0tER1-uWVuz1D5eC.m3u8"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119612562165673984/vid/avc1/320x568/6Ijn6UOT_P5w0R67.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119612562165673984/vid/avc1/1080x1920/N1AcqXdwNKepqYzY.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119612562165673984"
+          ],
+          "media_source_tweet_id": [
+            "2119613931731681291"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1219791229052829696",
+              "name": "League of Legends Pro League"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667416061861888",
+              "name": "Esports leagues"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports league like Overwatch League",
+              "id": "149",
+              "name": "Esports League"
+            },
+            "entity": {
+              "id": "1219791229052829696",
+              "name": "League of Legends Pro League"
+            }
+          }
+        ],
+        "conversation_id": "2119614313870790970",
+        "created_at": "2026-11-09T02:13:27.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T03:13:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119614313870790970"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 67,
+              "start": 56,
+              "tag": "Worlds2026"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "944091487817539584",
+              "start": 3,
+              "username": "lplenglish"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FOZhOaOYfR",
+              "end": 91,
+              "expanded_url": "https://x.com/lplenglish/status/2119613931731681291/video/1",
+              "media_key": "13_2119612562165673984",
+              "start": 68,
+              "url": "https://t.co/FOZhOaOYfR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119614313870790970",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2119612562165673984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119613931731681291",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lplenglish: Congrats to BLG! 🎉\n\nPURE EMOTIONS ❤️‍🔥\n\n#Worlds2026 https://t.co/FOZhOaOYfR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119612562165673984"
+          ]
+        },
+        "author_id": "944091487817539584",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1219791229052829696",
+              "name": "League of Legends Pro League"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667416061861888",
+              "name": "Esports leagues"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports league like Overwatch League",
+              "id": "149",
+              "name": "Esports League"
+            },
+            "entity": {
+              "id": "1219791229052829696",
+              "name": "League of Legends Pro League"
+            }
+          }
+        ],
+        "conversation_id": "2119613931731681291",
+        "created_at": "2026-11-09T02:11:56.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T03:07:47.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119612886356299782",
+          "2119613931731681291"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 51,
+              "start": 40,
+              "tag": "Worlds2026"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FOZhOaOYfR",
+              "end": 75,
+              "expanded_url": "https://x.com/lplenglish/status/2119613931731681291/video/1",
+              "media_key": "13_2119612562165673984",
+              "start": 52,
+              "url": "https://t.co/FOZhOaOYfR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119613931731681291",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2119612562165673984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 247,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "Congrats to BLG! 🎉\n\nPURE EMOTIONS ❤️‍🔥\n\n#Worlds2026 https://t.co/FOZhOaOYfR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常在 @1H4teTheWorld\n一般路过Emby🏳️‍⚧️｜不是梗图bot！\n#Worlds2026 #BLGWin #iGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 72,
+                "start": 61,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 80,
+                "start": 73,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 87,
+                "start": 81,
+                "tag": "iGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2119614313870790970",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2119004737848709144",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13607,
+          "following_count": 5012,
+          "like_count": 56641,
+          "listed_count": 38,
+          "media_count": 8230,
+          "tweet_count": 20399
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2107123670766239745/kTXRGZFD_bigger.png",
+          "description": "LoL Esports",
+          "url": "https://twitter.com/lolesports",
+          "user_id": [
+            "614754689"
+          ]
+        },
+        "created_at": "2017-12-22T06:25:25.000Z",
+        "description": "The official Twitter for the #LPL┃YouTube: LPL┃Twitch: LPL┃Instagram: lpl.official. Find schedule at: https://t.co/dscbajw2Iu…",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 33,
+                "start": 29,
+                "tag": "LPL"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "lolesports.com/schedule?leagu",
+                "end": 125,
+                "expanded_url": "http://lolesports.com/schedule?leagu",
+                "start": 102,
+                "url": "https://t.co/dscbajw2Iu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "twitch.tv/lpl",
+                "end": 23,
+                "expanded_url": "http://twitch.tv/lpl",
+                "start": 0,
+                "url": "https://t.co/taERuZzmL9"
+              }
+            ]
+          }
+        },
+        "id": "944091487817539584",
+        "is_identity_verified": false,
+        "location": "Shanghai Hongqiao World IE Hub",
+        "most_recent_tweet_id": "2119613931731681291",
+        "name": "LPL",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/944091487817539584/1792080968",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110766680259358720/aeFexZYG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 247750,
+          "following_count": 200,
+          "like_count": 3408,
+          "listed_count": 778,
+          "media_count": 15773,
+          "tweet_count": 18794
+        },
+        "url": "https://t.co/taERuZzmL9",
+        "username": "lplenglish",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

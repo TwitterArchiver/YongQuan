@@ -1,0 +1,591 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544337360801792",
+          "name": "Esports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1222582498145656832",
+          "name": "Gen.G"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1272667111932878848",
+          "name": "Esports teams"
+        }
+      },
+      {
+        "domain": {
+          "description": "An electronic sports team like Optic Gaming",
+          "id": "137",
+          "name": "Esports Team"
+        },
+        "entity": {
+          "id": "1222582498145656832",
+          "name": "Gen.G"
+        }
+      }
+    ],
+    "conversation_id": "2120369682457006188",
+    "created_at": "2026-11-11T04:15:01.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T05:15:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120369682457006188"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "33126335",
+          "start": 3,
+          "username": "arnoldwh"
+        },
+        {
+          "end": 86,
+          "id": "884962539963940865",
+          "start": 81,
+          "username": "GenG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120369682457006188",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 119
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119951333331710189",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @arnoldwh: Honestly, I didn't look at ticket prices until now and yea...\n\nNYC @GenG fans that weren't able to get tickets - I'm working…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 769,
+        "media_key": "3_2119951033350967296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWuUO5wbUAANS2a.png",
+        "width": 769
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1222582498145656832",
+              "name": "Gen.G"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1222582498145656832",
+              "name": "Gen.G"
+            }
+          }
+        ],
+        "conversation_id": "2120369682457006188",
+        "created_at": "2026-11-11T04:15:01.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T05:15:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120369682457006188"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "33126335",
+              "start": 3,
+              "username": "arnoldwh"
+            },
+            {
+              "end": 86,
+              "id": "884962539963940865",
+              "start": 81,
+              "username": "GenG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120369682457006188",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 119
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119951333331710189",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @arnoldwh: Honestly, I didn't look at ticket prices until now and yea...\n\nNYC @GenG fans that weren't able to get tickets - I'm working…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119951033350967296"
+          ]
+        },
+        "author_id": "33126335",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1222582498145656832",
+              "name": "Gen.G"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1222582498145656832",
+              "name": "Gen.G"
+            }
+          }
+        ],
+        "conversation_id": "2119951333331710189",
+        "created_at": "2026-11-10T00:32:39.000Z",
+        "display_text_range": [
+          0,
+          160
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T01:32:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119951333331710189"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 72,
+              "id": "884962539963940865",
+              "start": 67,
+              "username": "GenG"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NqINsqIoj5",
+              "end": 184,
+              "expanded_url": "https://x.com/arnoldwh/status/2119951333331710189/photo/1",
+              "media_key": "3_2119951033350967296",
+              "start": 161,
+              "url": "https://t.co/NqINsqIoj5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119951333331710189",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2119951033350967296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 244,
+          "impression_count": 512959,
+          "like_count": 4696,
+          "quote_count": 124,
+          "reply_count": 102,
+          "retweet_count": 119
+        },
+        "reply_settings": "everyone",
+        "text": "Honestly, I didn't look at ticket prices until now and yea...\n\nNYC @GenG fans that weren't able to get tickets - I'm working on a watch party venue. stay tuned. https://t.co/NqINsqIoj5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常在 @1H4teTheWorld\n一般路过Emby🏳️‍⚧️｜不是梗图bot！\n#Worlds2026 #BLGWin #iGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 72,
+                "start": 61,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 80,
+                "start": 73,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 87,
+                "start": 81,
+                "tag": "iGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2120369682457006188",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2119004737848709144",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13675,
+          "following_count": 5017,
+          "like_count": 56749,
+          "listed_count": 39,
+          "media_count": 8291,
+          "tweet_count": 20490
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-04-19T04:16:53.000Z",
+        "description": "CEO @GenG ahur@geng.gg",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 9,
+                "start": 4,
+                "username": "GenG"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/wonmoretaco",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/wonmoretaco",
+                "start": 0,
+                "url": "https://t.co/73AHX0RMx9"
+              }
+            ]
+          }
+        },
+        "id": "33126335",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120366198789669079",
+        "name": "Gen.G Arnold",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076751904370208768/BYFMlfkb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36419,
+          "following_count": 5070,
+          "like_count": 66128,
+          "listed_count": 90,
+          "media_count": 2961,
+          "tweet_count": 15524
+        },
+        "url": "https://t.co/73AHX0RMx9",
+        "username": "arnoldwh",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-07-12T02:28:06.000Z",
+        "description": "Official English X for Gen.G | @geng_gold @GenG_KR @GenG_Citadel @GenG_Riftbound #TIGERNATION #GENG",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 93,
+                "start": 81,
+                "tag": "TIGERNATION"
+              },
+              {
+                "end": 99,
+                "start": 94,
+                "tag": "GENG"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 41,
+                "start": 31,
+                "username": "geng_gold"
+              },
+              {
+                "end": 50,
+                "start": 42,
+                "username": "GenG_KR"
+              },
+              {
+                "end": 64,
+                "start": 51,
+                "username": "GenG_Citadel"
+              },
+              {
+                "end": 80,
+                "start": 65,
+                "username": "GenG_Riftbound"
+              }
+            ]
+          }
+        },
+        "id": "884962539963940865",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120363031633039519",
+        "name": "Gen.G Esports",
+        "pinned_tweet_id": "2119256281735483763",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/884962539963940865/1790053045",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102260954574831616/hlNLIBNQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 225849,
+          "following_count": 520,
+          "like_count": 15078,
+          "listed_count": 663,
+          "media_count": 9483,
+          "tweet_count": 22432
+        },
+        "url": "",
+        "username": "GenG",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

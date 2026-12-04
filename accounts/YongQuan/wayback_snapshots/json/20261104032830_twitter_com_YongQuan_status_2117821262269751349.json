@@ -1,0 +1,518 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544337360801792",
+          "name": "Esports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1221666525255364608",
+          "name": "TOP ESPORTS"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1272667111932878848",
+          "name": "Esports teams"
+        }
+      },
+      {
+        "domain": {
+          "description": "An electronic sports team like Optic Gaming",
+          "id": "137",
+          "name": "Esports Team"
+        },
+        "entity": {
+          "id": "1221666525255364608",
+          "name": "TOP ESPORTS"
+        }
+      }
+    ],
+    "conversation_id": "2117562951326711849",
+    "created_at": "2026-11-04T03:28:30.000Z",
+    "display_text_range": [
+      29,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T04:28:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117821262269751349"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2027699977619976192",
+          "start": 0,
+          "username": "AsianNerdKing"
+        },
+        {
+          "end": 28,
+          "id": "1028508123290431488",
+          "start": 15,
+          "username": "TOP_Esports_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117821262269751349",
+    "in_reply_to_user_id": "2027699977619976192",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117591205425099206",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AsianNerdKing @TOP_Esports_ 已经结束了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1221666525255364608",
+              "name": "TOP ESPORTS"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1221666525255364608",
+              "name": "TOP ESPORTS"
+            }
+          }
+        ],
+        "conversation_id": "2117562951326711849",
+        "created_at": "2026-11-04T03:28:30.000Z",
+        "display_text_range": [
+          29,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T04:28:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117821262269751349"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2027699977619976192",
+              "start": 0,
+              "username": "AsianNerdKing"
+            },
+            {
+              "end": 28,
+              "id": "1028508123290431488",
+              "start": 15,
+              "username": "TOP_Esports_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117821262269751349",
+        "in_reply_to_user_id": "2027699977619976192",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117591205425099206",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AsianNerdKing @TOP_Esports_ 已经结束了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2027699977619976192",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1221666525255364608",
+              "name": "TOP ESPORTS"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1221666525255364608",
+              "name": "TOP ESPORTS"
+            }
+          }
+        ],
+        "conversation_id": "2117562951326711849",
+        "created_at": "2026-11-03T12:14:20.000Z",
+        "display_text_range": [
+          14,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T13:14:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117591205425099206"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1028508123290431488",
+              "start": 0,
+              "username": "TOP_Esports_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117591205425099206",
+        "in_reply_to_user_id": "1028508123290431488",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 580,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117562951326711849",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TOP_Esports_ zuian还没游过来吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常在 @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜不是梗图bot！\n#Worlds2026 #BLGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 77,
+                "start": 66,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 85,
+                "start": 78,
+                "tag": "BLGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2117821262269751349",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13530,
+          "following_count": 4991,
+          "like_count": 56196,
+          "listed_count": 38,
+          "media_count": 8085,
+          "tweet_count": 20127
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-28T11:00:30.000Z",
+        "description": "上半辈子做题被临床医学耽误，看我靠英语逆袭",
+        "id": "2027699977619976192",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117818364420853771",
+        "name": "V（我要雅思6.5）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2027699977619976192/1773714721",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076020620832456704/WOLwwt4-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 88,
+          "like_count": 80,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 73
+        },
+        "url": "",
+        "username": "AsianNerdKing",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-08-12T05:07:00.000Z",
+        "description": "Official Twitter Account for TOP ESPORTS (TES) 滔搏电子竞技俱乐部官方推特账号 Follow us on Instagram:",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/topesports_off…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/topesports_official/",
+                "start": 0,
+                "url": "https://t.co/DmMz3R7fRC"
+              }
+            ]
+          }
+        },
+        "id": "1028508123290431488",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117562951326711849",
+        "name": "TOPESPORTS",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1028508123290431488/1792662899",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113207473062678528/bchBLVSP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54235,
+          "following_count": 131,
+          "like_count": 749,
+          "listed_count": 317,
+          "media_count": 1111,
+          "tweet_count": 1421
+        },
+        "url": "https://t.co/DmMz3R7fRC",
+        "username": "TOP_Esports_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

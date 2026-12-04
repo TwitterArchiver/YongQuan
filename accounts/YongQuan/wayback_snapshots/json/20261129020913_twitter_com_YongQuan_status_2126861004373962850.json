@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2126861004373962850",
+    "created_at": "2026-11-29T02:09:13.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T03:09:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126861004373962850"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1468616147339968513",
+          "start": 3,
+          "username": "0xSorrowRain"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126861004373962850",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126517457238286410",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @0xSorrowRain: 我说反跨是对的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2126861004373962850",
+        "created_at": "2026-11-29T02:09:13.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T03:09:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126861004373962850"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1468616147339968513",
+              "start": 3,
+              "username": "0xSorrowRain"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126861004373962850",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126517457238286410",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @0xSorrowRain: 我说反跨是对的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1468616147339968513",
+        "conversation_id": "2126517457238286410",
+        "created_at": "2026-11-28T03:24:05.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T04:24:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126517457238286410"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/probiusofficia…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/probiusofficial/status/2126363549840945523",
+              "start": 8,
+              "url": "https://t.co/NIKVEVpBNZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126517457238286410",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1493,
+          "like_count": 46,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126363549840945523",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我说反跨是对的 https://t.co/NIKVEVpBNZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "由爱人❤️@XUEQIUxka/@Xyliaxka接管中\n有事联系小号@JDEIYJ\n24/26BLG\n他的简历是被看完扔进垃圾桶的那一种",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 5,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 25,
+                "start": 16,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 42,
+                "start": 35,
+                "username": "JDEIYJ"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2126861004373962850",
+        "name": "感觉你是大小铨🍥｜雪秋接管中",
+        "pinned_tweet_id": "2126382164522434928",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1795717669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13601,
+          "following_count": 5037,
+          "like_count": 57720,
+          "listed_count": 37,
+          "media_count": 8706,
+          "tweet_count": 21187
+        },
+        "url": "",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-08T16:19:28.000Z",
+        "description": "02年社畜 | B端产品画图狗 ，正在努力生活 | 请多指教哦~ | 锚点：@NeneK0SMTwTF5_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 38,
+                "username": "NeneK0SMTwTF5_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "0xsr.dev",
+                "end": 23,
+                "expanded_url": "http://0xsr.dev",
+                "start": 0,
+                "url": "https://t.co/R0nmdIWIg7"
+              }
+            ]
+          }
+        },
+        "id": "1468616147339968513",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126706015509094508",
+        "name": "SorrowRain",
+        "pinned_tweet_id": "2085594282619294183",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1468616147339968513/1766217892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117448325641441280/mrIWZG___normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 981,
+          "following_count": 921,
+          "like_count": 881,
+          "listed_count": 3,
+          "media_count": 800,
+          "tweet_count": 8112
+        },
+        "url": "https://t.co/R0nmdIWIg7",
+        "username": "0xSorrowRain",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

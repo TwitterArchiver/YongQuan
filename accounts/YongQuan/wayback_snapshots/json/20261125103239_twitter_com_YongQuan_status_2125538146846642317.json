@@ -1,0 +1,512 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544337360801792",
+          "name": "Esports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "TyLoo (Esports)",
+          "id": "966731188638371840",
+          "name": "TyLoo "
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1272667111932878848",
+          "name": "Esports teams"
+        }
+      },
+      {
+        "domain": {
+          "description": "An electronic sports team like Optic Gaming",
+          "id": "137",
+          "name": "Esports Team"
+        },
+        "entity": {
+          "description": "TyLoo (Esports)",
+          "id": "966731188638371840",
+          "name": "TyLoo "
+        }
+      }
+    ],
+    "conversation_id": "2125538146846642317",
+    "created_at": "2026-11-25T10:32:39.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T11:32:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125538146846642317"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "709104597592215552",
+          "start": 3,
+          "username": "tyloogaming"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125538146846642317",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125514839921463443",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tyloogaming: 【TYLOO Esports Club CS2 Division Personnel Changes Announcement】\n\nAfter thorough discussions between the club and the play…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "TyLoo (Esports)",
+              "id": "966731188638371840",
+              "name": "TyLoo "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "description": "TyLoo (Esports)",
+              "id": "966731188638371840",
+              "name": "TyLoo "
+            }
+          }
+        ],
+        "conversation_id": "2125538146846642317",
+        "created_at": "2026-11-25T10:32:39.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T11:32:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125538146846642317"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "709104597592215552",
+              "start": 3,
+              "username": "tyloogaming"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125538146846642317",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125514839921463443",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tyloogaming: 【TYLOO Esports Club CS2 Division Personnel Changes Announcement】\n\nAfter thorough discussions between the club and the play…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "709104597592215552",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "TyLoo (Esports)",
+              "id": "966731188638371840",
+              "name": "TyLoo "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming Personalities & Esports Players",
+              "id": "1146103171086819328",
+              "name": "Gaming influencers"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1288168909422518272",
+              "name": "Esports players"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "description": "TyLoo (Esports)",
+              "id": "966731188638371840",
+              "name": "TyLoo "
+            }
+          }
+        ],
+        "conversation_id": "2125514839921463443",
+        "created_at": "2026-11-25T09:00:02.000Z",
+        "display_text_range": [
+          0,
+          276
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T10:00:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125514839921463443"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125514839921463443",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 380,
+                "start": 371,
+                "tag": "TYLOOWIN"
+              }
+            ]
+          },
+          "text": "【TYLOO Esports Club CS2 Division Personnel Changes Announcement】\n\nAfter thorough discussions between the club and the player, Moseyuh will move to the substitute roster of TYLOO’s CS2 team, effective immediately.\n\nWe thank Moseyuh for his continued hard work and dedication to the team. Please follow TYLOO’s official channels for updates on the team’s starting lineup.\n\n#TYLOOWIN"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 25951,
+          "like_count": 372,
+          "quote_count": 10,
+          "reply_count": 54,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "【TYLOO Esports Club CS2 Division Personnel Changes Announcement】\n\nAfter thorough discussions between the club and the player, Moseyuh will move to the substitute roster of TYLOO’s CS2 team, effective immediately.\n\nWe thank Moseyuh for his continued hard work and dedication to"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka/@Xyliaxka\n私信已关 有事联系小号@JDEIVJ\n\n他的简历是被看完扔进垃圾桶的那一种",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 28,
+                "start": 19,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 47,
+                "start": 40,
+                "username": "JDEIVJ"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2125538146846642317",
+        "name": "感觉你是大小铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13580,
+          "following_count": 5033,
+          "like_count": 57451,
+          "listed_count": 38,
+          "media_count": 8616,
+          "tweet_count": 21030
+        },
+        "url": "",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-03-13T19:51:25.000Z",
+        "description": "TYLOO Gaming Official X Account. 📸#TYLOO #TYLOOWIN 📹Youtube @tyloogaming 🌸 🔥Valorant @Tyloo_val 📧Business Inquiries: cs2@tyloo.gg",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 40,
+                "start": 34,
+                "tag": "TYLOO"
+              },
+              {
+                "end": 50,
+                "start": 41,
+                "tag": "TYLOOWIN"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 72,
+                "start": 60,
+                "username": "tyloogaming"
+              },
+              {
+                "end": 95,
+                "start": 85,
+                "username": "Tyloo_val"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/tyloogaming",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/tyloogaming",
+                "start": 0,
+                "url": "https://t.co/kzIs9ptghF"
+              }
+            ]
+          }
+        },
+        "id": "709104597592215552",
+        "is_identity_verified": false,
+        "location": "中华人民共和国",
+        "most_recent_tweet_id": "2125514839921463443",
+        "name": "TYLOO",
+        "pinned_tweet_id": "1957524761468366892",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/709104597592215552/1775723132",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1606560549437067264/sQCXdPUU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 82482,
+          "following_count": 266,
+          "like_count": 992,
+          "listed_count": 187,
+          "media_count": 1381,
+          "tweet_count": 1961
+        },
+        "url": "https://t.co/kzIs9ptghF",
+        "username": "tyloogaming",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

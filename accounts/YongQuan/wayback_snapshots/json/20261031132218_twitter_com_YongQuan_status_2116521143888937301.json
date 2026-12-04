@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2116521143888937301",
+    "created_at": "2026-10-31T13:22:18.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T14:22:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116521143888937301"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1219781240691228672",
+          "start": 3,
+          "username": "jiekeai"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116521143888937301",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116359930655728067",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jiekeai: 我知道 那些夏天 就像青春一样回不来\n代替梦想的也只能是勉为其难"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2116521143888937301",
+        "created_at": "2026-10-31T13:22:18.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T14:22:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116521143888937301"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1219781240691228672",
+              "start": 3,
+              "username": "jiekeai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116521143888937301",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116359930655728067",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jiekeai: 我知道 那些夏天 就像青春一样回不来\n代替梦想的也只能是勉为其难"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1219781240691228672",
+        "conversation_id": "2116359930655728067",
+        "created_at": "2026-10-31T02:41:42.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T03:41:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116359930655728067"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lolesports/sta…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/lolesports/status/1659570071600021507",
+              "start": 33,
+              "url": "https://t.co/e8LF2PVa6N"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116359930655728067",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 5083,
+          "like_count": 101,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "1659570071600021507",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我知道 那些夏天 就像青春一样回不来\n代替梦想的也只能是勉为其难 https://t.co/e8LF2PVa6N"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "Lover❤️@XUEQIUxka\nDaily @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜Ham｜邮政｜卡粉｜休学中\n#Worlds2026 #BLGWin #KCWIN #G2WIN #TLWIN",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 72,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 91,
+                "start": 84,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 98,
+                "start": 92,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 105,
+                "start": 99,
+                "tag": "G2WIN"
+              },
+              {
+                "end": 112,
+                "start": 106,
+                "tag": "TLWIN"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 38,
+                "start": 24,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2116521143888937301",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13499,
+          "following_count": 4978,
+          "like_count": 55867,
+          "listed_count": 41,
+          "media_count": 7968,
+          "tweet_count": 19925
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-01-22T00:39:45.000Z",
+        "description": "@ducklingsubs. you either die a hero or live long enough to stan wbg lmao idk",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 0,
+                "username": "ducklingsubs"
+              }
+            ]
+          }
+        },
+        "id": "1219781240691228672",
+        "is_identity_verified": false,
+        "location": "she/her",
+        "most_recent_tweet_id": "2116518579235660251",
+        "name": "wbg 杰克爱",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1853843589446656000/zXCKG7M7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2621,
+          "following_count": 481,
+          "like_count": 48679,
+          "listed_count": 12,
+          "media_count": 2045,
+          "tweet_count": 14272
+        },
+        "url": "",
+        "username": "jiekeai",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

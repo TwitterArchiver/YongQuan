@@ -1,0 +1,343 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114975243194466304"
+      ],
+      "media_source_tweet_id": [
+        "2115080828120129969"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "conversation_id": "2115285687024943479",
+    "created_at": "2026-10-28T03:33:02.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T04:33:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115285687024943479"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1559966903069601793",
+          "start": 3,
+          "username": "Starxi114514"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/tvYenBFMib",
+          "end": 47,
+          "expanded_url": "https://x.com/Starxi114514/status/2115080828120129969/photo/1",
+          "media_key": "3_2114975243194466304",
+          "start": 24,
+          "url": "https://t.co/tvYenBFMib"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115285687024943479",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114975243194466304"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115080828120129969",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Starxi114514: 还好我单休 https://t.co/tvYenBFMib"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 680,
+        "media_key": "3_2114975243194466304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVnmxy9aAAA7jPj.jpg",
+        "width": 525
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114975243194466304"
+          ],
+          "media_source_tweet_id": [
+            "2115080828120129969"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "conversation_id": "2115285687024943479",
+        "created_at": "2026-10-28T03:33:02.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T04:33:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115285687024943479"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1559966903069601793",
+              "start": 3,
+              "username": "Starxi114514"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tvYenBFMib",
+              "end": 47,
+              "expanded_url": "https://x.com/Starxi114514/status/2115080828120129969/photo/1",
+              "media_key": "3_2114975243194466304",
+              "start": 24,
+              "url": "https://t.co/tvYenBFMib"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115285687024943479",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114975243194466304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115080828120129969",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Starxi114514: 还好我单休 https://t.co/tvYenBFMib"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114975243194466304"
+          ]
+        },
+        "author_id": "1559966903069601793",
+        "conversation_id": "2115080828120129969",
+        "created_at": "2026-10-27T13:59:00.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T14:59:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115080828120129969"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tvYenBFMib",
+              "end": 29,
+              "expanded_url": "https://x.com/Starxi114514/status/2115080828120129969/photo/1",
+              "media_key": "3_2114975243194466304",
+              "start": 6,
+              "url": "https://t.co/tvYenBFMib"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115080828120129969",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114975243194466304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 290,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "还好我单休 https://t.co/tvYenBFMib"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "Lover❤️@XUEQIUxka\nDaily @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜Ham｜邮政｜卡粉｜休学中\n#Worlds2026 #BLGWin #KCWIN #G2WIN #TLWIN",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 72,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 91,
+                "start": 84,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 98,
+                "start": 92,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 105,
+                "start": 99,
+                "tag": "G2WIN"
+              },
+              {
+                "end": 112,
+                "start": 106,
+                "tag": "TLWIN"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 38,
+                "start": 24,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2115285687024943479",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13314,
+          "following_count": 4977,
+          "like_count": 55756,
+          "listed_count": 41,
+          "media_count": 7861,
+          "tweet_count": 19778
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-17T18:14:47.000Z",
+        "description": "天残党MtX🏳️‍⚧️｜成分复杂｜友善对待所有人｜EN/JP/ID/MY｜重新开始社交！｜请多多看我的亮点\n妹妹@mhtqwq\n我来的时候江水很平静",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 56,
+                "username": "mhtqwq"
+              }
+            ]
+          }
+        },
+        "id": "1559966903069601793",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2115088630943547411",
+        "name": "星析",
+        "pinned_tweet_id": "2088256727607349536",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1559966903069601793/1786850277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080935349145018368/FtJClhkc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12216,
+          "following_count": 308,
+          "like_count": 8460,
+          "listed_count": 53,
+          "media_count": 200,
+          "tweet_count": 269
+        },
+        "url": "",
+        "username": "Starxi114514",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

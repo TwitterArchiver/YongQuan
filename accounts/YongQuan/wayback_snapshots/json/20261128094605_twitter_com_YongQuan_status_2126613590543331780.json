@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126027331492044800"
+      ],
+      "media_source_tweet_id": [
+        "2126199843454345431"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "conversation_id": "2126613590543331780",
+    "created_at": "2026-11-28T09:46:05.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T10:46:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126613590543331780"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1465701247021838341",
+          "start": 3,
+          "username": "show5560"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/h8bcApSDid",
+          "end": 49,
+          "expanded_url": "https://x.com/show5560/status/2126199843454345431/photo/1",
+          "media_key": "3_2126027331492044800",
+          "start": 26,
+          "url": "https://t.co/h8bcApSDid"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126613590543331780",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126027331492044800"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 137
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126199843454345431",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @show5560: 这是日本教科书里的中国 https://t.co/h8bcApSDid"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1359,
+        "media_key": "3_2126027331492044800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYEqmARa4AAfLmF.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126027331492044800"
+          ],
+          "media_source_tweet_id": [
+            "2126199843454345431"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "conversation_id": "2126613590543331780",
+        "created_at": "2026-11-28T09:46:05.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T10:46:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126613590543331780"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1465701247021838341",
+              "start": 3,
+              "username": "show5560"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/h8bcApSDid",
+              "end": 49,
+              "expanded_url": "https://x.com/show5560/status/2126199843454345431/photo/1",
+              "media_key": "3_2126027331492044800",
+              "start": 26,
+              "url": "https://t.co/h8bcApSDid"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126613590543331780",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126027331492044800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 137
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126199843454345431",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @show5560: 这是日本教科书里的中国 https://t.co/h8bcApSDid"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126027331492044800"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "conversation_id": "2126199843454345431",
+        "created_at": "2026-11-27T06:22:00.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T07:22:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126199843454345431"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/h8bcApSDid",
+              "end": 35,
+              "expanded_url": "https://x.com/show5560/status/2126199843454345431/photo/1",
+              "media_key": "3_2126027331492044800",
+              "start": 12,
+              "url": "https://t.co/h8bcApSDid"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126199843454345431",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126027331492044800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1162,
+          "impression_count": 1909598,
+          "like_count": 5899,
+          "quote_count": 20,
+          "reply_count": 206,
+          "retweet_count": 137
+        },
+        "reply_settings": "everyone",
+        "text": "这是日本教科书里的中国 https://t.co/h8bcApSDid"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "由爱人❤️@XUEQIUxka/@Xyliaxka接管中\n有事联系小号@JDEIYJ\n24/26BLG\n他的简历是被看完扔进垃圾桶的那一种",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 5,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 25,
+                "start": 16,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 42,
+                "start": 35,
+                "username": "JDEIYJ"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2126613590543331780",
+        "name": "感觉你是大小铨🍥｜雪秋接管中",
+        "pinned_tweet_id": "2126382164522434928",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1795717669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13600,
+          "following_count": 5041,
+          "like_count": 57711,
+          "listed_count": 38,
+          "media_count": 8690,
+          "tweet_count": 21168
+        },
+        "url": "",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126610801591214126",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11077,
+          "following_count": 1722,
+          "like_count": 41899,
+          "listed_count": 22,
+          "media_count": 5812,
+          "tweet_count": 20698
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,534 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544337360801792",
+          "name": "Esports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cloud9 (Esports)",
+          "id": "857294566835183616",
+          "name": "Cloud9"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1272667111932878848",
+          "name": "Esports teams"
+        }
+      },
+      {
+        "domain": {
+          "description": "An electronic sports team like Optic Gaming",
+          "id": "137",
+          "name": "Esports Team"
+        },
+        "entity": {
+          "description": "Cloud9 (Esports)",
+          "id": "857294566835183616",
+          "name": "Cloud9"
+        }
+      }
+    ],
+    "conversation_id": "2111324753281647050",
+    "created_at": "2026-10-17T05:13:42.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T06:13:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111324753281647050"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1707095214702153728",
+          "start": 3,
+          "username": "Sheep_Esports"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111324753281647050",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 81
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111248976007868424",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Sheep_Esports: FURIA 🇧🇷 ELIMINATE CLOUD9 🇺🇸 WITH A 3-1 SERIES WIN! 🔥\n\nThey will face MVK Esports 🇻🇳 for the final spot in the #Worlds20…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2050,
+        "media_key": "3_2111248259737952256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUypGzpXoAAro52.jpg",
+        "width": 1538
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cloud9 (Esports)",
+              "id": "857294566835183616",
+              "name": "Cloud9"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "description": "Cloud9 (Esports)",
+              "id": "857294566835183616",
+              "name": "Cloud9"
+            }
+          }
+        ],
+        "conversation_id": "2111324753281647050",
+        "created_at": "2026-10-17T05:13:42.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T06:13:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111324753281647050"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1707095214702153728",
+              "start": 3,
+              "username": "Sheep_Esports"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111324753281647050",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 81
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111248976007868424",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Sheep_Esports: FURIA 🇧🇷 ELIMINATE CLOUD9 🇺🇸 WITH A 3-1 SERIES WIN! 🔥\n\nThey will face MVK Esports 🇻🇳 for the final spot in the #Worlds20…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111248259737952256"
+          ]
+        },
+        "author_id": "1707095214702153728",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cloud9 (Esports)",
+              "id": "857294566835183616",
+              "name": "Cloud9"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "description": "Cloud9 (Esports)",
+              "id": "857294566835183616",
+              "name": "Cloud9"
+            }
+          }
+        ],
+        "conversation_id": "2111248976007868424",
+        "created_at": "2026-10-17T00:12:35.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T01:12:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111248976007868424"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 122,
+              "start": 111,
+              "tag": "Worlds2026"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yk1wSjPyBP",
+              "end": 172,
+              "expanded_url": "https://x.com/Sheep_Esports/status/2111248976007868424/photo/1",
+              "media_key": "3_2111248259737952256",
+              "start": 149,
+              "url": "https://t.co/yk1wSjPyBP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111248976007868424",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2111248259737952256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 57365,
+          "like_count": 2791,
+          "quote_count": 21,
+          "reply_count": 53,
+          "retweet_count": 81
+        },
+        "reply_settings": "everyone",
+        "text": "FURIA 🇧🇷 ELIMINATE CLOUD9 🇺🇸 WITH A 3-1 SERIES WIN! 🔥\n\nThey will face MVK Esports 🇻🇳 for the final spot in the #Worlds2026 Play-In Qualifying Match! https://t.co/yk1wSjPyBP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "我不审视你 不考核你 我陪着你❤️爱人@XUEQIUxka\n退役铨@1H4teTheWorld DE BI3BXI\n有合作意向的队伍可联系邮箱1@ryq59.com\n#Worlds2026",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 94,
+                "start": 83,
+                "tag": "Worlds2026"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 47,
+                "start": 33,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2111324753281647050",
+        "name": "呆萌铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12890,
+          "following_count": 4925,
+          "like_count": 55250,
+          "listed_count": 42,
+          "media_count": 7507,
+          "tweet_count": 19158
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-27T18:10:11.000Z",
+        "description": "Esports leaks, roster news, highlights, interviews, stats, business & clips! \n\nPowered by @Polymarketlol\nVALORANT: @Sheep_VALORANT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 104,
+                "start": 90,
+                "username": "Polymarketlol"
+              },
+              {
+                "end": 130,
+                "start": 115,
+                "username": "Sheep_VALORANT"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "sheepesports.com",
+                "end": 23,
+                "expanded_url": "https://www.sheepesports.com/",
+                "start": 0,
+                "url": "https://t.co/jT5E7G9z7o"
+              }
+            ]
+          }
+        },
+        "id": "1707095214702153728",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111277397609767309",
+        "name": "Sheep Esports",
+        "pinned_tweet_id": "2111050209211892011",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1707095214702153728/1780341132",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1712839672345350144/Almbh25T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 172357,
+          "following_count": 28,
+          "like_count": 1814,
+          "listed_count": 258,
+          "media_count": 9065,
+          "tweet_count": 13415
+        },
+        "url": "https://t.co/jT5E7G9z7o",
+        "username": "Sheep_Esports",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

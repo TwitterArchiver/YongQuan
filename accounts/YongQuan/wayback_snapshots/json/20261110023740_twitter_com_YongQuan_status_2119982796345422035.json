@@ -1,0 +1,333 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2119761925777076649",
+    "created_at": "2026-11-10T02:37:40.000Z",
+    "display_text_range": [
+      20,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T03:37:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119982796345422035"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1552495562276347904",
+          "start": 0,
+          "username": "shcjy1"
+        },
+        {
+          "end": 19,
+          "id": "1961751762530164736",
+          "start": 8,
+          "username": "imbue_byte"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119982796345422035",
+    "in_reply_to_user_id": "1552495562276347904",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119967137838284875",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@shcjy1 @imbue_byte 我寻思我也不是跨诶🤔"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2119761925777076649",
+        "created_at": "2026-11-10T02:37:40.000Z",
+        "display_text_range": [
+          20,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T03:37:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119982796345422035"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1552495562276347904",
+              "start": 0,
+              "username": "shcjy1"
+            },
+            {
+              "end": 19,
+              "id": "1961751762530164736",
+              "start": 8,
+              "username": "imbue_byte"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119982796345422035",
+        "in_reply_to_user_id": "1552495562276347904",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119967137838284875",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shcjy1 @imbue_byte 我寻思我也不是跨诶🤔"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1552495562276347904",
+        "conversation_id": "2119761925777076649",
+        "created_at": "2026-11-10T01:35:27.000Z",
+        "display_text_range": [
+          22,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T02:35:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119967137838284875"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1961751762530164736",
+              "start": 0,
+              "username": "imbue_byte"
+            },
+            {
+              "end": 21,
+              "id": "1545277694325116928",
+              "start": 12,
+              "username": "YongQuan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119967137838284875",
+        "in_reply_to_user_id": "1961751762530164736",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119793733143253427",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@imbue_byte @YongQuan ？何意味，随便攻击一个人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常在 @1H4teTheWorld\n一般路过Emby🏳️‍⚧️｜不是梗图bot！\n#Worlds2026 #BLGWin #iGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 72,
+                "start": 61,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 80,
+                "start": 73,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 87,
+                "start": 81,
+                "tag": "iGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2119982796345422035",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2119004737848709144",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13621,
+          "following_count": 5014,
+          "like_count": 56683,
+          "listed_count": 38,
+          "media_count": 8262,
+          "tweet_count": 20443
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-28T03:26:14.000Z",
+        "description": "民主宪政就是好，独立工会就是好，和平发展就是好，世俗主义就是好\n剥削压迫就是不对，独裁专制就是不对，民族主义就是不对，宗教保守就是不对。",
+        "id": "1552495562276347904",
+        "is_identity_verified": false,
+        "location": "中华民国沦陷区",
+        "most_recent_tweet_id": "2119968345768513792",
+        "name": "金々瑞希🇹🇼",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552495562276347904/1772105140",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026981850141609984/k6erRTsl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17,
+          "following_count": 120,
+          "like_count": 7841,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 117
+        },
+        "url": "",
+        "username": "shcjy1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-30T11:24:16.000Z",
+        "description": "🧡🤍🩷💜 15岁 | PM@Tsukyomi | AI/ML | DevOps | Quant | https://t.co/GSRfj5l7pR | 论文宣传与工作请看高亮",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "github.com/imbue-bit",
+                "end": 73,
+                "expanded_url": "https://github.com/imbue-bit",
+                "start": 50,
+                "url": "https://t.co/GSRfj5l7pR"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tsukuyomi.fund",
+                "end": 23,
+                "expanded_url": "https://tsukuyomi.fund",
+                "start": 0,
+                "url": "https://t.co/8b4bnsaPBA"
+              }
+            ]
+          }
+        },
+        "id": "1961751762530164736",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2119793733143253427",
+        "name": "Zhiran",
+        "pinned_tweet_id": "2053453153409094058",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1961751762530164736/1794227549",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119770050538418176/nFaOVytn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 184,
+          "following_count": 51,
+          "like_count": 219,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 201
+        },
+        "url": "https://t.co/8b4bnsaPBA",
+        "username": "imbue_byte",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

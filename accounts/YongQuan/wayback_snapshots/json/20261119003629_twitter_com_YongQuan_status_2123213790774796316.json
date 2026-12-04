@@ -1,0 +1,495 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544337360801792",
+          "name": "Esports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1222585775595765760",
+          "name": "Hanwha Life Esports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1272667111932878848",
+          "name": "Esports teams"
+        }
+      },
+      {
+        "domain": {
+          "description": "An electronic sports team like Optic Gaming",
+          "id": "137",
+          "name": "Esports Team"
+        },
+        "entity": {
+          "id": "1222585775595765760",
+          "name": "Hanwha Life Esports"
+        }
+      }
+    ],
+    "conversation_id": "2123213790774796316",
+    "created_at": "2026-11-19T00:36:29.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T01:36:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123213790774796316"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1212980371597299714",
+          "start": 3,
+          "username": "HLEofficial"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123213790774796316",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 5,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1491
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123210041985761285",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @HLEofficial: 𝐓𝐇𝐀𝐍𝐊 𝐘𝐎𝐔, 𝐙𝐄𝐔𝐒\n\n한화생명e스포츠는 ‘Zeus’ 최우제 선수와의 계약을 마무리합니다. 그동안 팀을 위해 활약해 준 최우제 선수에게 감사를 전합니다.\n\nHanwha Life Esports announces t…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1350,
+        "media_key": "3_2123210025325989889",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXcoRM8akAEfLSO.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1222585775595765760",
+              "name": "Hanwha Life Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1222585775595765760",
+              "name": "Hanwha Life Esports"
+            }
+          }
+        ],
+        "conversation_id": "2123213790774796316",
+        "created_at": "2026-11-19T00:36:29.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T01:36:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123213790774796316"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1212980371597299714",
+              "start": 3,
+              "username": "HLEofficial"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123213790774796316",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1491
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123210041985761285",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @HLEofficial: 𝐓𝐇𝐀𝐍𝐊 𝐘𝐎𝐔, 𝐙𝐄𝐔𝐒\n\n한화생명e스포츠는 ‘Zeus’ 최우제 선수와의 계약을 마무리합니다. 그동안 팀을 위해 활약해 준 최우제 선수에게 감사를 전합니다.\n\nHanwha Life Esports announces t…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123210025325989889"
+          ]
+        },
+        "author_id": "1212980371597299714",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1222585775595765760",
+              "name": "Hanwha Life Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1222585775595765760",
+              "name": "Hanwha Life Esports"
+            }
+          }
+        ],
+        "conversation_id": "2123210041985761285",
+        "created_at": "2026-11-19T00:21:36.000Z",
+        "display_text_range": [
+          0,
+          219
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T01:21:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123210041985761285"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/50dIwCYOYg",
+              "end": 243,
+              "expanded_url": "https://x.com/HLEofficial/status/2123210041985761285/photo/1",
+              "media_key": "3_2123210025325989889",
+              "start": 220,
+              "url": "https://t.co/50dIwCYOYg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123210041985761285",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2123210025325989889"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "𝐓𝐇𝐀𝐍𝐊 𝐘𝐎𝐔, 𝐙𝐄𝐔𝐒\n\n한화생명e스포츠는 ‘Zeus’ 최우제 선수와의 계약을 마무리합니다. 그동안 팀을 위해 활약해 준 최우제 선수에게 감사를 전합니다.\n\nHanwha Life Esports announces the conclusion of our contract with Choi ‘Zeus’ Woo-je. We thank Zeus for his contributions to the team."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 98,
+          "impression_count": 88808,
+          "like_count": 3539,
+          "quote_count": 1273,
+          "reply_count": 165,
+          "retweet_count": 1491
+        },
+        "reply_settings": "everyone",
+        "text": "𝐓𝐇𝐀𝐍𝐊 𝐘𝐎𝐔, 𝐙𝐄𝐔𝐒\n\n한화생명e스포츠는 ‘Zeus’ 최우제 선수와의 계약을 마무리합니다. 그동안 팀을 위해 활약해 준 최우제 선수에게 감사를 전합니다.\n\nHanwha Life Esports announces the conclusion of our contract with Choi ‘Zeus’ Woo-je. We thank Zeus for his contributions to the https://t.co/50dIwCYOYg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常牢骚碎碎念在 @1H4teTheWorld\n一般路过Emby🏳️‍⚧️｜Block我就给我挡灾\n#Worlds2026 #BLGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 80,
+                "start": 69,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 88,
+                "start": 81,
+                "tag": "BLGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 42,
+                "start": 28,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2123213790774796316",
+        "name": "呆萌铨🍥 我们是冠军！",
+        "pinned_tweet_id": "2121755648824430909",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13624,
+          "following_count": 5015,
+          "like_count": 57141,
+          "listed_count": 39,
+          "media_count": 8478,
+          "tweet_count": 20820
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-01-03T06:14:00.000Z",
+        "description": "𝐇𝐚𝐧𝐰𝐡𝐚 𝐋𝐢𝐟𝐞 𝐄𝐬𝐩𝐨𝐫𝐭𝐬 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hle.fan/community/boar…",
+                "end": 23,
+                "expanded_url": "https://hle.fan/community/board/6936392836db8475e0bf2183",
+                "start": 0,
+                "url": "https://t.co/EdwKWLjUyQ"
+              }
+            ]
+          }
+        },
+        "id": "1212980371597299714",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123210041985761285",
+        "name": "Hanwha Life Esports",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1212980371597299714/1794993348",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122982086776954880/bTHI7327_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 161199,
+          "following_count": 123,
+          "like_count": 4703,
+          "listed_count": 332,
+          "media_count": 3413,
+          "tweet_count": 5052
+        },
+        "url": "https://t.co/EdwKWLjUyQ",
+        "username": "HLEofficial",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

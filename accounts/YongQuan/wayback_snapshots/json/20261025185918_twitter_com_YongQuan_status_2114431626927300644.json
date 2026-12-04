@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2114431626927300644",
+    "created_at": "2026-10-25T18:59:18.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T19:59:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114431626927300644"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1717647146378530816",
+          "start": 3,
+          "username": "fatalfang"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114431626927300644",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4252
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114192341443707369",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @fatalfang: being a sports fan is about managing your emotions through healthy outlets like harboring hate and nurturing lifelong grudges"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2114431626927300644",
+        "created_at": "2026-10-25T18:59:18.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T19:59:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114431626927300644"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1717647146378530816",
+              "start": 3,
+              "username": "fatalfang"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114431626927300644",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4252
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114192341443707369",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @fatalfang: being a sports fan is about managing your emotions through healthy outlets like harboring hate and nurturing lifelong grudges"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1717647146378530816",
+        "conversation_id": "2114192341443707369",
+        "created_at": "2026-10-25T03:08:28.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T04:08:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114192341443707369"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114192341443707369",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1119,
+          "impression_count": 311828,
+          "like_count": 24075,
+          "quote_count": 194,
+          "reply_count": 33,
+          "retweet_count": 4252
+        },
+        "reply_settings": "everyone",
+        "text": "being a sports fan is about managing your emotions through healthy outlets like harboring hate and nurturing lifelong grudges"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "Lover❤️@XUEQIUxka\nDaily @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜Ham｜邮政｜卡粉｜休学中\n#Worlds2026 #BLGWin #KCWIN #KCORP",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 72,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 91,
+                "start": 84,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 98,
+                "start": 92,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 105,
+                "start": 99,
+                "tag": "KCORP"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 38,
+                "start": 24,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2114431626927300644",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13278,
+          "following_count": 4980,
+          "like_count": 55658,
+          "listed_count": 41,
+          "media_count": 7783,
+          "tweet_count": 19645
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-26T20:59:34.000Z",
+        "description": "not authorized to operate the regalia",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "444.♡",
+                "end": 23,
+                "expanded_url": "http://444.xn--c6h",
+                "start": 0,
+                "url": "https://t.co/QVYTxZ0iFF"
+              }
+            ]
+          }
+        },
+        "id": "1717647146378530816",
+        "is_identity_verified": false,
+        "location": "⠀　⊹　22⠀.⠀she⠀.⠀🎵　⁺⠀✩",
+        "most_recent_tweet_id": "2114198402632487322",
+        "name": "˖ ⭑ gigi .",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1717647146378530816/1779074196",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056170410392367104/SJMGDzK4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3113,
+          "following_count": 861,
+          "like_count": 100140,
+          "listed_count": 20,
+          "media_count": 1625,
+          "tweet_count": 10565
+        },
+        "url": "https://t.co/QVYTxZ0iFF",
+        "username": "fatalfang",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

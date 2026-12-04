@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2107855719597052105",
+    "created_at": "2026-10-08T03:52:09.000Z",
+    "display_text_range": [
+      14,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T04:52:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108042740915212553"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1954601674083053569",
+          "start": 0,
+          "username": "JuSakuyuLime"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108042740915212553",
+    "in_reply_to_user_id": "1954601674083053569",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107855719597052105",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@JuSakuyuLime 看一下制卡商呢🤔"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2107855700550656001",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUCbl30aoAEZcgX.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2107855719597052105",
+        "created_at": "2026-10-08T03:52:09.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T04:52:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108042740915212553"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1954601674083053569",
+              "start": 0,
+              "username": "JuSakuyuLime"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108042740915212553",
+        "in_reply_to_user_id": "1954601674083053569",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107855719597052105",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@JuSakuyuLime 看一下制卡商呢🤔"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107855700550656001"
+          ]
+        },
+        "author_id": "1954601674083053569",
+        "conversation_id": "2107855719597052105",
+        "created_at": "2026-10-07T15:29:00.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T16:29:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107855719597052105"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fK3c8jfD2i",
+              "end": 45,
+              "expanded_url": "https://x.com/JuSakuyuLime/status/2107855719597052105/photo/1",
+              "media_key": "3_2107855700550656001",
+              "start": 22,
+              "url": "https://t.co/fK3c8jfD2i"
+            },
+            {
+              "display_url": "x.com/JuSakuyuLime/s…",
+              "end": 69,
+              "expanded_url": "https://twitter.com/JuSakuyuLime/status/2107774081533989375",
+              "start": 46,
+              "url": "https://t.co/YFc1BJVwP5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107855719597052105",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107855700550656001"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 581,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107774081533989375",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "垂死病中惊坐起\n发现小芯片之间也略有差异） https://t.co/fK3c8jfD2i https://t.co/YFc1BJVwP5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "凛冬散尽 星河长明\n\n爱人❤️@XUEQIUxka/@Xyliaxka\n呆萌铨@1H4teTheWorld",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 15,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 35,
+                "start": 26,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 53,
+                "start": 39,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2108042740915212553",
+        "name": "呆萌铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12486,
+          "following_count": 4902,
+          "like_count": 54873,
+          "listed_count": 43,
+          "media_count": 7225,
+          "tweet_count": 18702
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-10T17:52:21.000Z",
+        "description": "Antipathy World🌏\n光影‖生活‖趣聞‖新思\n攝影專業在讀/琦鏡光影綜合體現主理人\n同位体@SakiYuringOL（互fo only）\n琦鏡官推@SakiPrismOnline\n最喜欢的姐姐@kujirarara_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 64,
+                "start": 51,
+                "username": "SakiYuringOL"
+              },
+              {
+                "end": 95,
+                "start": 79,
+                "username": "SakiPrismOnline"
+              },
+              {
+                "end": 114,
+                "start": 102,
+                "username": "kujirarara_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 23,
+                "expanded_url": "https://x.com/i/chat/group_join/g2078453471729303811/0GDHO7B6kp",
+                "start": 0,
+                "url": "https://t.co/1QxVED8BHb"
+              }
+            ]
+          }
+        },
+        "id": "1954601674083053569",
+        "is_identity_verified": false,
+        "location": "偽物實驗室",
+        "most_recent_tweet_id": "2108018261946409389",
+        "name": "雎咲 柚檸",
+        "pinned_tweet_id": "2095404291125362787",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954601674083053569/1785065577",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101309197048860672/-gx1D6IJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 700,
+          "following_count": 2224,
+          "like_count": 5002,
+          "listed_count": 0,
+          "media_count": 424,
+          "tweet_count": 2515
+        },
+        "url": "https://t.co/1QxVED8BHb",
+        "username": "JuSakuyuLime",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

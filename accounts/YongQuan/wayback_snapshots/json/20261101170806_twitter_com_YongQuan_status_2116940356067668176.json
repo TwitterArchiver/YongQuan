@@ -1,0 +1,548 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+          "id": "10047023523",
+          "name": "League of Legends"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+          "id": "10047023523",
+          "name": "League of Legends"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+          "id": "10047023523",
+          "name": "League of Legends"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544337360801792",
+          "name": "Esports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1219791229052829696",
+          "name": "League of Legends Pro League"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1219800632996982784",
+          "name": "League of Legends Champions Korea"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1272667416061861888",
+          "name": "Esports leagues"
+        }
+      },
+      {
+        "domain": {
+          "description": "An electronic sports league like Overwatch League",
+          "id": "149",
+          "name": "Esports League"
+        },
+        "entity": {
+          "id": "1219791229052829696",
+          "name": "League of Legends Pro League"
+        }
+      },
+      {
+        "domain": {
+          "description": "An electronic sports league like Overwatch League",
+          "id": "149",
+          "name": "Esports League"
+        },
+        "entity": {
+          "id": "1219800632996982784",
+          "name": "League of Legends Champions Korea"
+        }
+      }
+    ],
+    "conversation_id": "2116923452628279517",
+    "created_at": "2026-11-01T17:08:06.000Z",
+    "display_text_range": [
+      10,
+      154
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T18:08:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116940356067668176"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1443345798402506756",
+          "start": 0,
+          "username": "tttttyuc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116940356067668176",
+    "in_reply_to_user_id": "1443345798402506756",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "瑞士轮的安排的确是太拖了 以至于每次3-0晋级的队伍很容易被淘汰 多久没打比赛了手都凉了\n而且既然从去年开始采用全局BP 上来就应该打BO3 不然你全局BP的意义何在呢\n\n但是话又说回来了 瑞士轮出现的目的其实是Riot为了特意设计给LCK LPL之外的赛区捡一两个名额的 如果真要BO3 西方队伍进八强比现在要难得很多\n而且就今年欧美队伍的状态来看 八强完全就是自己拼出来的 你看AL不就是被踢走了嘛\n要是有能力完全不用靠赛制 不然还不如限制LPL LCK参赛数"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116923452628279517",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tttttyuc 瑞士轮的安排的确是太拖了 以至于每次3-0晋级的队伍很容易被淘汰 多久没打比赛了手都凉了\n而且既然从去年开始采用全局BP 上来就应该打BO3 不然你全局BP的意义何在呢\n\n但是话又说回来了 瑞士轮出现的目的其实是Riot为了特意设计给LCK LPL之外的赛区捡一两个名额的 如果真要BO3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1251,
+        "media_key": "3_2116923449193218048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWDSqT3bQAAEJgo.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1219791229052829696",
+              "name": "League of Legends Pro League"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1219800632996982784",
+              "name": "League of Legends Champions Korea"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667416061861888",
+              "name": "Esports leagues"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports league like Overwatch League",
+              "id": "149",
+              "name": "Esports League"
+            },
+            "entity": {
+              "id": "1219791229052829696",
+              "name": "League of Legends Pro League"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports league like Overwatch League",
+              "id": "149",
+              "name": "Esports League"
+            },
+            "entity": {
+              "id": "1219800632996982784",
+              "name": "League of Legends Champions Korea"
+            }
+          }
+        ],
+        "conversation_id": "2116923452628279517",
+        "created_at": "2026-11-01T17:08:06.000Z",
+        "display_text_range": [
+          10,
+          154
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T18:08:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116940356067668176"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1443345798402506756",
+              "start": 0,
+              "username": "tttttyuc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116940356067668176",
+        "in_reply_to_user_id": "1443345798402506756",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "瑞士轮的安排的确是太拖了 以至于每次3-0晋级的队伍很容易被淘汰 多久没打比赛了手都凉了\n而且既然从去年开始采用全局BP 上来就应该打BO3 不然你全局BP的意义何在呢\n\n但是话又说回来了 瑞士轮出现的目的其实是Riot为了特意设计给LCK LPL之外的赛区捡一两个名额的 如果真要BO3 西方队伍进八强比现在要难得很多\n而且就今年欧美队伍的状态来看 八强完全就是自己拼出来的 你看AL不就是被踢走了嘛\n要是有能力完全不用靠赛制 不然还不如限制LPL LCK参赛数"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116923452628279517",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tttttyuc 瑞士轮的安排的确是太拖了 以至于每次3-0晋级的队伍很容易被淘汰 多久没打比赛了手都凉了\n而且既然从去年开始采用全局BP 上来就应该打BO3 不然你全局BP的意义何在呢\n\n但是话又说回来了 瑞士轮出现的目的其实是Riot为了特意设计给LCK LPL之外的赛区捡一两个名额的 如果真要BO3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116923449193218048"
+          ]
+        },
+        "author_id": "1443345798402506756",
+        "conversation_id": "2116923452628279517",
+        "created_at": "2026-11-01T16:00:56.000Z",
+        "display_text_range": [
+          0,
+          280
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T17:00:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116923452628279517"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bAHLlosJUK",
+              "end": 304,
+              "expanded_url": "https://x.com/tttttyuc/status/2116923452628279517/photo/1",
+              "media_key": "3_2116923449193218048",
+              "start": 281,
+              "url": "https://t.co/bAHLlosJUK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116923452628279517",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2116923449193218048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "I think it’s totally okay to have certain complaints about the Swiss format. This is the 4th year Worlds used it and Riot has made modifications of the format before. Swiss is def better than old group stage format imo but it’s also not perfect. \n\nThere are many variations of the Swiss format. CS had Buchholz score to measure the difficulty of opponents a team played against in sum. There could be more BO3s because it’s weird that Worlds is the only international that still have BO1s. The restriction of not allowing to meet the same opponent can be relaxed maybe in the last few rounds. Some kind of power rankings could be used for seeding etc. Not to say all of them are good but just something to consider."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 3295,
+          "like_count": 67,
+          "quote_count": 2,
+          "reply_count": 3,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "I think it’s totally okay to have certain complaints about the Swiss format. This is the 4th year Worlds used it and Riot has made modifications of the format before. Swiss is def better than old group stage format imo but it’s also not perfect. \n\nThere are many variations of the https://t.co/bAHLlosJUK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "Lover❤️@XUEQIUxka\nDaily @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜Ham｜邮政｜卡粉｜休学中\n#Worlds2026 #BLGWin #KCWIN #G2WIN #TLWIN",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 72,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 91,
+                "start": 84,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 98,
+                "start": 92,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 105,
+                "start": 99,
+                "tag": "G2WIN"
+              },
+              {
+                "end": 112,
+                "start": 106,
+                "tag": "TLWIN"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 38,
+                "start": 24,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2116940356067668176",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13524,
+          "following_count": 4988,
+          "like_count": 56004,
+          "listed_count": 41,
+          "media_count": 8010,
+          "tweet_count": 19993
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-29T22:44:04.000Z",
+        "description": "CN/EN, 22JDG/23BLG/ZOFGK/23OMG, LEC LCS enjoyer, She/her/hers",
+        "id": "1443345798402506756",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116940194180116831",
+        "name": "Yuuu",
+        "pinned_tweet_id": "2114942069986996730",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1443345798402506756/1780187682",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987675060681973760/peun9lwj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17066,
+          "following_count": 752,
+          "like_count": 101963,
+          "listed_count": 55,
+          "media_count": 8908,
+          "tweet_count": 54592
+        },
+        "url": "",
+        "username": "tttttyuc",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

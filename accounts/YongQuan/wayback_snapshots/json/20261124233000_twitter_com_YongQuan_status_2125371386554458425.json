@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125251132104806400",
+        "3_2125251132134133760",
+        "3_2125251134193553408",
+        "3_2125251132138414080"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2125371386554458425",
+    "created_at": "2026-11-24T23:30:00.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T00:30:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125371386554458425"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/UxJPnZKl7X",
+          "end": 30,
+          "expanded_url": "https://x.com/YongQuan/status/2125371386554458425/photo/1",
+          "media_key": "3_2125251132104806400",
+          "start": 7,
+          "url": "https://t.co/UxJPnZKl7X"
+        },
+        {
+          "display_url": "pic.x.com/UxJPnZKl7X",
+          "end": 30,
+          "expanded_url": "https://x.com/YongQuan/status/2125371386554458425/photo/2",
+          "media_key": "3_2125251132134133760",
+          "start": 7,
+          "url": "https://t.co/UxJPnZKl7X"
+        },
+        {
+          "display_url": "pic.x.com/UxJPnZKl7X",
+          "end": 30,
+          "expanded_url": "https://x.com/YongQuan/status/2125371386554458425/photo/3",
+          "media_key": "3_2125251134193553408",
+          "start": 7,
+          "url": "https://t.co/UxJPnZKl7X"
+        },
+        {
+          "display_url": "pic.x.com/UxJPnZKl7X",
+          "end": 30,
+          "expanded_url": "https://x.com/YongQuan/status/2125371386554458425/photo/4",
+          "media_key": "3_2125251132138414080",
+          "start": 7,
+          "url": "https://t.co/UxJPnZKl7X"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125371386554458425",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125251132104806400"
+      },
+      {
+        "media_key": "3_2125251132134133760"
+      },
+      {
+        "media_key": "3_2125251134193553408"
+      },
+      {
+        "media_key": "3_2125251132138414080"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "哇什么情况。 https://t.co/UxJPnZKl7X"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1057,
+        "media_key": "3_2125251132104806400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX5opQOakAAAwqZ.jpg",
+        "width": 772
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2125251132134133760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX5opQVaEAAF7K5.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2400,
+        "media_key": "3_2125251134193553408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX5opYAaUAA4f9a.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2400,
+        "media_key": "3_2125251132138414080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX5opQWbYAAhOWi.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125251132104806400",
+            "3_2125251132134133760",
+            "3_2125251134193553408",
+            "3_2125251132138414080"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125371386554458425",
+        "created_at": "2026-11-24T23:30:00.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T00:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125371386554458425"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UxJPnZKl7X",
+              "end": 30,
+              "expanded_url": "https://x.com/YongQuan/status/2125371386554458425/photo/1",
+              "media_key": "3_2125251132104806400",
+              "start": 7,
+              "url": "https://t.co/UxJPnZKl7X"
+            },
+            {
+              "display_url": "pic.x.com/UxJPnZKl7X",
+              "end": 30,
+              "expanded_url": "https://x.com/YongQuan/status/2125371386554458425/photo/2",
+              "media_key": "3_2125251132134133760",
+              "start": 7,
+              "url": "https://t.co/UxJPnZKl7X"
+            },
+            {
+              "display_url": "pic.x.com/UxJPnZKl7X",
+              "end": 30,
+              "expanded_url": "https://x.com/YongQuan/status/2125371386554458425/photo/3",
+              "media_key": "3_2125251134193553408",
+              "start": 7,
+              "url": "https://t.co/UxJPnZKl7X"
+            },
+            {
+              "display_url": "pic.x.com/UxJPnZKl7X",
+              "end": 30,
+              "expanded_url": "https://x.com/YongQuan/status/2125371386554458425/photo/4",
+              "media_key": "3_2125251132138414080",
+              "start": 7,
+              "url": "https://t.co/UxJPnZKl7X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125371386554458425",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125251132104806400"
+          },
+          {
+            "media_key": "3_2125251132134133760"
+          },
+          {
+            "media_key": "3_2125251134193553408"
+          },
+          {
+            "media_key": "3_2125251132138414080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "哇什么情况。 https://t.co/UxJPnZKl7X"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka/@Xyliaxka\n私信已关 有事联系小号@JDEIVJ\n\n有时急 有时宁 有时烦人心",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 28,
+                "start": 19,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 47,
+                "start": 40,
+                "username": "JDEIVJ"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2125371386554458425",
+        "name": "感觉你是大小铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13582,
+          "following_count": 5032,
+          "like_count": 57385,
+          "listed_count": 38,
+          "media_count": 8607,
+          "tweet_count": 21006
+        },
+        "url": "",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2118469270472622197",
+    "created_at": "2026-11-05T22:52:13.000Z",
+    "display_text_range": [
+      10,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T23:52:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118476507375128690"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1560640265433387008",
+          "start": 0,
+          "username": "krimiddd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118476507375128690",
+    "in_reply_to_user_id": "1560640265433387008",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118469270472622197",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@krimiddd 许秀同意BLG进4强了！"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11743,
+        "height": 714,
+        "media_key": "13_2118469224561881088",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118469224561881088/img/T1vGSceb_MBC97UO.jpg",
+        "public_metrics": {
+          "view_count": 14
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118469224561881088/vid/avc1/484x270/sLx4JN65-lB4eztC.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118469224561881088/vid/avc1/644x360/xH2RZTd5pvrivjEz.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118469224561881088/vid/avc1/1280x714/Un79ay_QFGojnupi.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118469224561881088/pl/COQbb8yhy4WRtvHn.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2118469270472622197",
+        "created_at": "2026-11-05T22:52:13.000Z",
+        "display_text_range": [
+          10,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T23:52:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118476507375128690"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1560640265433387008",
+              "start": 0,
+              "username": "krimiddd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118476507375128690",
+        "in_reply_to_user_id": "1560640265433387008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118469270472622197",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@krimiddd 许秀同意BLG进4强了！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118469224561881088"
+          ]
+        },
+        "author_id": "1560640265433387008",
+        "conversation_id": "2118469270472622197",
+        "created_at": "2026-11-05T22:23:27.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T23:23:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118469270472622197"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 45,
+              "start": 38,
+              "tag": "BLGWIN"
+            },
+            {
+              "end": 57,
+              "start": 46,
+              "tag": "Worlds2026"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nEWAp9bGHr",
+              "end": 81,
+              "expanded_url": "https://x.com/krimiddd/status/2118469270472622197/video/1",
+              "media_key": "13_2118469224561881088",
+              "start": 58,
+              "url": "https://t.co/nEWAp9bGHr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118469270472622197",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2118469224561881088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 372,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "BLG.KnightがDK.ShowMakerをソロキル！\n格付け完了✅\n\n#BLGWIN\n#Worlds2026 https://t.co/nEWAp9bGHr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常在 @1H4teTheWorld 雪析 @Starxi114514\n性别是non-binary🏳️‍⚧️｜不是梗图bot！\n#Worlds2026 #BLGWin #iGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 94,
+                "start": 83,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 102,
+                "start": 95,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 109,
+                "start": 103,
+                "tag": "iGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "1H4teTheWorld"
+              },
+              {
+                "end": 54,
+                "start": 41,
+                "username": "Starxi114514"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2118476507375128690",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13554,
+          "following_count": 5003,
+          "like_count": 56319,
+          "listed_count": 38,
+          "media_count": 8138,
+          "tweet_count": 20227
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-19T14:50:18.000Z",
+        "description": "ORIX\"Losing isn't an option.\" ガンダムSEED大好き。20TES/23JDG/24,25,26BLG LPLファン #BLGWIN",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 80,
+                "start": 73,
+                "tag": "BLGWIN"
+              }
+            ]
+          }
+        },
+        "id": "1560640265433387008",
+        "is_identity_verified": false,
+        "location": "Knight fan",
+        "most_recent_tweet_id": "2118472482051215538",
+        "name": "🦖切身🦖",
+        "pinned_tweet_id": "1956467325479367088",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560640265433387008/1790127348",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1957476926148513792/cGFeHPNy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 315,
+          "following_count": 146,
+          "like_count": 50046,
+          "listed_count": 2,
+          "media_count": 1151,
+          "tweet_count": 14904
+        },
+        "url": "",
+        "username": "krimiddd",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

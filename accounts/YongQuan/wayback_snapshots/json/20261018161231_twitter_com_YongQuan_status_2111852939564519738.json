@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2111505518791717292",
+    "created_at": "2026-10-18T16:12:31.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T17:12:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111852939564519738"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1669202375356080128",
+          "start": 0,
+          "username": "ineedonebil"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111852939564519738",
+    "in_reply_to_user_id": "1669202375356080128",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111725997708239007",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ineedonebil 我去不早说"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2111505518791717292",
+        "created_at": "2026-10-18T16:12:31.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T17:12:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111852939564519738"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1669202375356080128",
+              "start": 0,
+              "username": "ineedonebil"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111852939564519738",
+        "in_reply_to_user_id": "1669202375356080128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111725997708239007",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ineedonebil 我去不早说"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1669202375356080128",
+        "conversation_id": "2111505518791717292",
+        "created_at": "2026-10-18T07:48:06.000Z",
+        "display_text_range": [
+          10,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T08:48:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111725997708239007"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1545277694325116928",
+              "start": 0,
+              "username": "YongQuan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111725997708239007",
+        "in_reply_to_user_id": "1545277694325116928",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2547,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111505518791717292",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YongQuan 换算自己出钱买彩票 只有中头等奖给你奖品，但凡二等奖的钱都是人家的，而且不许停 必须买到中头奖"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "我不审视你 不考核你 我陪着你❤️爱人@XUEQIUxka\n日常铨@1H4teTheWorld DE BI3BXI\n有合作意向的队伍可联系邮箱1@ryq59.com\n#Worlds2026",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 94,
+                "start": 83,
+                "tag": "Worlds2026"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 47,
+                "start": 33,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2111852939564519738",
+        "name": "呆萌铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12912,
+          "following_count": 4927,
+          "like_count": 55288,
+          "listed_count": 41,
+          "media_count": 7557,
+          "tweet_count": 19222
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-15T04:37:21.000Z",
+        "description": "想去海边喝亿咖啡\n\n人间观察｜普通入 ｜精彩瞬间\n\n没回就是在cd",
+        "id": "1669202375356080128",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111830184588619860",
+        "name": "超级卡布达 （ fo ）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1669202375356080128/1786437831",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107803245712429056/1UL4BgVq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1969,
+          "following_count": 1956,
+          "like_count": 1240,
+          "listed_count": 1,
+          "media_count": 129,
+          "tweet_count": 4839
+        },
+        "url": "",
+        "username": "ineedonebil",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

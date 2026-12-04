@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119906622688362496"
+      ],
+      "media_source_tweet_id": [
+        "2119906627130187855"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "conversation_id": "2120146404987519287",
+    "created_at": "2026-11-10T13:27:48.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T14:27:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120146404987519287"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "913558551435415552",
+          "start": 3,
+          "username": "YushuangLOL"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HTVSX3nM2M",
+          "end": 43,
+          "expanded_url": "https://x.com/YushuangLOL/status/2119906627130187855/photo/1",
+          "media_key": "3_2119906622688362496",
+          "start": 20,
+          "url": "https://t.co/HTVSX3nM2M"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120146404987519287",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "3_2119906622688362496"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119906627130187855",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @YushuangLOL: NY https://t.co/HTVSX3nM2M"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119906622688362496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWtr13JWgAAZxpg.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119906622688362496"
+          ],
+          "media_source_tweet_id": [
+            "2119906627130187855"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "conversation_id": "2120146404987519287",
+        "created_at": "2026-11-10T13:27:48.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T14:27:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120146404987519287"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "913558551435415552",
+              "start": 3,
+              "username": "YushuangLOL"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HTVSX3nM2M",
+              "end": 43,
+              "expanded_url": "https://x.com/YushuangLOL/status/2119906627130187855/photo/1",
+              "media_key": "3_2119906622688362496",
+              "start": 20,
+              "url": "https://t.co/HTVSX3nM2M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120146404987519287",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2119906622688362496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119906627130187855",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @YushuangLOL: NY https://t.co/HTVSX3nM2M"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119906622688362496"
+          ]
+        },
+        "author_id": "913558551435415552",
+        "conversation_id": "2119906627130187855",
+        "created_at": "2026-11-09T21:35:00.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T22:35:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119906627130187855"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HTVSX3nM2M",
+              "end": 26,
+              "expanded_url": "https://x.com/YushuangLOL/status/2119906627130187855/photo/1",
+              "media_key": "3_2119906622688362496",
+              "start": 3,
+              "url": "https://t.co/HTVSX3nM2M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119906627130187855",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2119906622688362496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 5672,
+          "like_count": 210,
+          "quote_count": 0,
+          "reply_count": 10,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "NY https://t.co/HTVSX3nM2M"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常在 @1H4teTheWorld\n一般路过Emby🏳️‍⚧️｜不是梗图bot！\n#Worlds2026 #BLGWin #iGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 72,
+                "start": 61,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 80,
+                "start": 73,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 87,
+                "start": 81,
+                "tag": "iGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2120146404987519287",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2119004737848709144",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13646,
+          "following_count": 5015,
+          "like_count": 56695,
+          "listed_count": 39,
+          "media_count": 8275,
+          "tweet_count": 20461
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-09-29T00:18:26.000Z",
+        "description": "Hi I'm Yushuang/Currently hosting LPL for Riot games/ Weibo:@余霜YSCandice/ Ins:yushuangys/ if i am not posting here on Twitter you can definitely find me on ins.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "weibo.com/u/1907518591",
+                "end": 23,
+                "expanded_url": "https://weibo.com/u/1907518591",
+                "start": 0,
+                "url": "https://t.co/avAsTDLeZs"
+              }
+            ]
+          }
+        },
+        "id": "913558551435415552",
+        "is_identity_verified": false,
+        "location": "上海",
+        "most_recent_tweet_id": "2119907538414215450",
+        "name": "余霜YSCandice",
+        "pinned_tweet_id": "2036409661084389539",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/913558551435415552/1634418446",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1485481496475742211/o0JnkzSU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 107728,
+          "following_count": 621,
+          "like_count": 2548,
+          "listed_count": 288,
+          "media_count": 698,
+          "tweet_count": 2185
+        },
+        "url": "https://t.co/avAsTDLeZs",
+        "username": "YushuangLOL",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

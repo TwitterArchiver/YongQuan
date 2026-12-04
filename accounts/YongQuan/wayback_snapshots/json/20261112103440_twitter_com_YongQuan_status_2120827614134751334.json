@@ -1,0 +1,525 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "@CaptainFlowers",
+          "id": "1088295193571254272",
+          "name": "CaptainFlowers"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "@CaptainFlowers",
+          "id": "1088295193571254272",
+          "name": "CaptainFlowers"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming Personalities & Esports Players",
+          "id": "1146103171086819328",
+          "name": "Gaming influencers"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1288169409228414976",
+          "name": "Esports casters"
+        }
+      },
+      {
+        "domain": {
+          "description": "",
+          "id": "136",
+          "name": "Video Game Personality "
+        },
+        "entity": {
+          "description": "@CaptainFlowers",
+          "id": "1088295193571254272",
+          "name": "CaptainFlowers"
+        }
+      }
+    ],
+    "conversation_id": "2120827614134751334",
+    "created_at": "2026-11-12T10:34:40.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T11:34:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120827614134751334"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "713862214650867712",
+          "start": 3,
+          "username": "CaptainFlowers"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120827614134751334",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 272
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120566782834745833",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CaptainFlowers: Proud to announce I’ll be doing my third World Finals this Saturday!\n\n10 years ago I had never casted a pro game, and n…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "@CaptainFlowers",
+              "id": "1088295193571254272",
+              "name": "CaptainFlowers"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "@CaptainFlowers",
+              "id": "1088295193571254272",
+              "name": "CaptainFlowers"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming Personalities & Esports Players",
+              "id": "1146103171086819328",
+              "name": "Gaming influencers"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1288169409228414976",
+              "name": "Esports casters"
+            }
+          },
+          {
+            "domain": {
+              "description": "",
+              "id": "136",
+              "name": "Video Game Personality "
+            },
+            "entity": {
+              "description": "@CaptainFlowers",
+              "id": "1088295193571254272",
+              "name": "CaptainFlowers"
+            }
+          }
+        ],
+        "conversation_id": "2120827614134751334",
+        "created_at": "2026-11-12T10:34:40.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T11:34:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120827614134751334"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "713862214650867712",
+              "start": 3,
+              "username": "CaptainFlowers"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120827614134751334",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 272
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120566782834745833",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CaptainFlowers: Proud to announce I’ll be doing my third World Finals this Saturday!\n\n10 years ago I had never casted a pro game, and n…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "713862214650867712",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "@CaptainFlowers",
+              "id": "1088295193571254272",
+              "name": "CaptainFlowers"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "@CaptainFlowers",
+              "id": "1088295193571254272",
+              "name": "CaptainFlowers"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming Personalities & Esports Players",
+              "id": "1146103171086819328",
+              "name": "Gaming influencers"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1288169409228414976",
+              "name": "Esports casters"
+            }
+          },
+          {
+            "domain": {
+              "description": "",
+              "id": "136",
+              "name": "Video Game Personality "
+            },
+            "entity": {
+              "description": "@CaptainFlowers",
+              "id": "1088295193571254272",
+              "name": "CaptainFlowers"
+            }
+          }
+        ],
+        "conversation_id": "2120566782834745833",
+        "created_at": "2026-11-11T17:18:13.000Z",
+        "display_text_range": [
+          0,
+          190
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T18:18:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120566782834745833"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120566782834745833",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 81,
+          "impression_count": 136050,
+          "like_count": 10125,
+          "quote_count": 38,
+          "reply_count": 170,
+          "retweet_count": 272
+        },
+        "reply_settings": "everyone",
+        "text": "Proud to announce I’ll be doing my third World Finals this Saturday!\n\n10 years ago I had never casted a pro game, and now I get to cap off a decade with GenG vs BLG! See you all in New York!"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常在 @1H4teTheWorld\n一般路过Emby🏳️‍⚧️\n#Worlds2026 #BLGWin #iGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 63,
+                "start": 52,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 71,
+                "start": 64,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 78,
+                "start": 72,
+                "tag": "iGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2120827614134751334",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2119004737848709144",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13661,
+          "following_count": 5013,
+          "like_count": 56836,
+          "listed_count": 39,
+          "media_count": 8325,
+          "tweet_count": 20533
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-03-26T22:56:29.000Z",
+        "description": "| Streamer | Entertainer | 2x World Finals Shoutcaster |  \n#LCS since 2017 | Business email: captainflowers22@gmail.com",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 63,
+                "start": 59,
+                "tag": "LCS"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "twitch.tv/captainflowers…",
+                "end": 23,
+                "expanded_url": "https://www.twitch.tv/captainflowers22",
+                "start": 0,
+                "url": "https://t.co/0LYgptVYnE"
+              }
+            ]
+          }
+        },
+        "id": "713862214650867712",
+        "is_identity_verified": false,
+        "location": "Santa Monica, CA",
+        "most_recent_tweet_id": "2120745010870243826",
+        "name": "Clayton Raines",
+        "pinned_tweet_id": "1786543739307180460",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/713862214650867712/1730224510",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1659594327998316547/MVKza_0j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 138097,
+          "following_count": 904,
+          "like_count": 61220,
+          "listed_count": 476,
+          "media_count": 794,
+          "tweet_count": 22898
+        },
+        "url": "https://t.co/0LYgptVYnE",
+        "username": "CaptainFlowers",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

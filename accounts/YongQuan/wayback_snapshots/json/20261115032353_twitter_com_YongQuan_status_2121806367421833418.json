@@ -1,0 +1,594 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597310615553",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597218340864",
+          "name": "Video Games - Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+          "id": "10047023523",
+          "name": "League of Legends"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+          "id": "10047023523",
+          "name": "League of Legends"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      }
+    ],
+    "conversation_id": "2121806367421833418",
+    "created_at": "2026-11-15T03:23:53.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T04:23:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121806367421833418"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2016034624154247169",
+          "start": 3,
+          "username": "bangdreamon_KR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121806367421833418",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 682
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121771523837219060",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bangdreamon_KR: 【전 서버 보상】\n\n빌리빌리가 운영하는 리그 오브 레전드 프로게임단 BLG가 월드 챔피언십에서 우승을 차지했습니다.\n\n이번 우승을 기념하여 「뱅드림! 아워 노트」에서도 뱅드리머 여러분께 기념 보상을 준비했습니다.…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 640,
+        "media_key": "3_2121771512860684289",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXIL8waasAEoF2F.jpg",
+        "width": 1032
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597218340864",
+              "name": "Video Games - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          }
+        ],
+        "conversation_id": "2121806367421833418",
+        "created_at": "2026-11-15T03:23:53.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T04:23:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121806367421833418"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2016034624154247169",
+              "start": 3,
+              "username": "bangdreamon_KR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121806367421833418",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 682
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121771523837219060",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bangdreamon_KR: 【전 서버 보상】\n\n빌리빌리가 운영하는 리그 오브 레전드 프로게임단 BLG가 월드 챔피언십에서 우승을 차지했습니다.\n\n이번 우승을 기념하여 「뱅드림! 아워 노트」에서도 뱅드리머 여러분께 기념 보상을 준비했습니다.…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121771512860684289"
+          ]
+        },
+        "author_id": "2016034624154247169",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597218340864",
+              "name": "Video Games - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable. ",
+              "id": "10047041108",
+              "name": "StarCraft"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable. ",
+              "id": "10047041108",
+              "name": "StarCraft"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1197906382529294337",
+              "name": "Competitive games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491897789013393420",
+              "name": "Strategy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898787358408746",
+              "name": "Sci-fi games"
+            }
+          }
+        ],
+        "conversation_id": "2121771523837219060",
+        "created_at": "2026-11-15T01:05:26.000Z",
+        "display_text_range": [
+          0,
+          169
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T02:05:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121771523837219060"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7jPQi4vjF6",
+              "end": 193,
+              "expanded_url": "https://x.com/bangdreamon_KR/status/2121771523837219060/photo/1",
+              "media_key": "3_2121771512860684289",
+              "start": 170,
+              "url": "https://t.co/7jPQi4vjF6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121771523837219060",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2121771512860684289"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 277,
+                "start": 273,
+                "tag": "뱅드림"
+              },
+              {
+                "end": 283,
+                "start": 278,
+                "tag": "아워노트"
+              }
+            ]
+          },
+          "text": "【전 서버 보상】\n\n빌리빌리가 운영하는 리그 오브 레전드 프로게임단 BLG가 월드 챔피언십에서 우승을 차지했습니다.\n\n이번 우승을 기념하여 「뱅드림! 아워 노트」에서도 뱅드리머 여러분께 기념 보상을 준비했습니다. \n\n전 서버 기념 보상\n보상 내용: 스타 ×2,000\n수령 마감: 11월 25일 23:59\n\n뱅드리머 여러분께서는 이벤트 기간 중 로그인하시어 보상을 꼭 받아 가세요.\n\n언제나 「뱅드림! 아워 노트」를 응원해 주셔서 감사합니다!\n\n「뱅드림! 아워 노트」 글로벌 서버 운영팀\n\n#뱅드림 #아워노트"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 118,
+          "impression_count": 150002,
+          "like_count": 1302,
+          "quote_count": 959,
+          "reply_count": 3,
+          "retweet_count": 682
+        },
+        "reply_settings": "everyone",
+        "text": "【전 서버 보상】\n\n빌리빌리가 운영하는 리그 오브 레전드 프로게임단 BLG가 월드 챔피언십에서 우승을 차지했습니다.\n\n이번 우승을 기념하여 「뱅드림! 아워 노트」에서도 뱅드리머 여러분께 기념 보상을 준비했습니다. \n\n전 서버 기념 보상\n보상 내용: 스타 ×2,000\n수령 마감: 11월 25일 23:59 https://t.co/7jPQi4vjF6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常牢骚碎碎念在 @1H4teTheWorld\n一般路过Emby🏳️‍⚧️｜Block我就给我挡灾\n#Worlds2026 #BLGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 80,
+                "start": 69,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 88,
+                "start": 81,
+                "tag": "BLGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 42,
+                "start": 28,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2121806367421833418",
+        "name": "呆萌铨🍥 我们是冠军！",
+        "pinned_tweet_id": "2121567503285703043",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13654,
+          "following_count": 5015,
+          "like_count": 56986,
+          "listed_count": 39,
+          "media_count": 8383,
+          "tweet_count": 20655
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-27T06:25:02.000Z",
+        "description": "MyGO!!!!!, Ave Mujica에서 시작하는 다섯 밴드의 이야기\n뱅드림! 프로젝트가 선사하는 신작 모바일 게임\n\nhttps://t.co/R04YDBemPJ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "discord.gg/ournotes",
+                "end": 90,
+                "expanded_url": "https://discord.gg/ournotes",
+                "start": 67,
+                "url": "https://t.co/R04YDBemPJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bdon.biligames.com/?lang=ko-kr",
+                "end": 23,
+                "expanded_url": "https://bdon.biligames.com/?lang=ko-kr",
+                "start": 0,
+                "url": "https://t.co/gq29BLSeo4"
+              }
+            ]
+          }
+        },
+        "id": "2016034624154247169",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121771523837219060",
+        "name": "뱅드림! 아워 노트",
+        "pinned_tweet_id": "2119308937795444862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2016034624154247169/1772177183",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099152229601345536/B_n88-fr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20783,
+          "following_count": 39,
+          "like_count": 1,
+          "listed_count": 27,
+          "media_count": 493,
+          "tweet_count": 580
+        },
+        "url": "https://t.co/gq29BLSeo4",
+        "username": "bangdreamon_KR",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

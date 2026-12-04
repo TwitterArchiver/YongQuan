@@ -1,0 +1,1803 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      }
+    ],
+    "conversation_id": "2121683999659544853",
+    "created_at": "2026-11-14T19:17:39.000Z",
+    "display_text_range": [
+      0,
+      233
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T20:17:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121683999659544853"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 29,
+          "id": "1471066327448277002",
+          "start": 20,
+          "username": "Bosonxun"
+        },
+        {
+          "end": 47,
+          "id": "1579344517760946176",
+          "start": 35,
+          "username": "ic_Furencia"
+        },
+        {
+          "end": 59,
+          "id": "1776899022772690944",
+          "start": 49,
+          "username": "suara2363"
+        },
+        {
+          "end": 72,
+          "id": "883290790574792704",
+          "start": 60,
+          "username": "Oriyukiiiii"
+        },
+        {
+          "end": 82,
+          "id": "1560640265433387008",
+          "start": 73,
+          "username": "krimiddd"
+        },
+        {
+          "end": 102,
+          "id": "1992168650015444992",
+          "start": 94,
+          "username": "gx1aoyu"
+        },
+        {
+          "end": 112,
+          "id": "1496395928198078465",
+          "start": 103,
+          "username": "Jostor18"
+        },
+        {
+          "end": 127,
+          "id": "1946219151267422208",
+          "start": 113,
+          "username": "YuhuaiForever"
+        },
+        {
+          "end": 140,
+          "id": "1343151486432399360",
+          "start": 128,
+          "username": "StarryNocts"
+        },
+        {
+          "end": 163,
+          "id": "1954874019947384832",
+          "start": 152,
+          "username": "CuteCatGYH"
+        },
+        {
+          "end": 180,
+          "id": "1862794539305713664",
+          "start": 164,
+          "username": "qnghuynng488681"
+        },
+        {
+          "end": 197,
+          "id": "1905850606813855744",
+          "start": 181,
+          "username": "AIistai33955292"
+        },
+        {
+          "end": 207,
+          "id": "1304732370214371329",
+          "start": 198,
+          "username": "Yirasumi"
+        },
+        {
+          "end": 218,
+          "id": "1887391023976038400",
+          "start": 208,
+          "username": "xiey57828"
+        },
+        {
+          "end": 233,
+          "id": "1465701247021838341",
+          "start": 224,
+          "username": "show5560"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/yongquan/statu…",
+          "end": 257,
+          "expanded_url": "https://twitter.com/yongquan/status/2119004737848709144",
+          "start": 234,
+          "url": "https://t.co/OA74nO6wKh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121683999659544853",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {
+        "mentions": [
+          {
+            "end": 29,
+            "id": "1471066327448277002",
+            "start": 20,
+            "username": "Bosonxun"
+          },
+          {
+            "end": 47,
+            "id": "1579344517760946176",
+            "start": 35,
+            "username": "ic_Furencia"
+          },
+          {
+            "end": 59,
+            "id": "1776899022772690944",
+            "start": 49,
+            "username": "suara2363"
+          },
+          {
+            "end": 72,
+            "id": "883290790574792704",
+            "start": 60,
+            "username": "Oriyukiiiii"
+          },
+          {
+            "end": 82,
+            "id": "1560640265433387008",
+            "start": 73,
+            "username": "krimiddd"
+          },
+          {
+            "end": 102,
+            "id": "1992168650015444992",
+            "start": 94,
+            "username": "gx1aoyu"
+          },
+          {
+            "end": 112,
+            "id": "1496395928198078465",
+            "start": 103,
+            "username": "Jostor18"
+          },
+          {
+            "end": 127,
+            "id": "1946219151267422208",
+            "start": 113,
+            "username": "YuhuaiForever"
+          },
+          {
+            "end": 140,
+            "id": "1343151486432399360",
+            "start": 128,
+            "username": "StarryNocts"
+          },
+          {
+            "end": 163,
+            "id": "1954874019947384832",
+            "start": 152,
+            "username": "CuteCatGYH"
+          },
+          {
+            "end": 180,
+            "id": "1862794539305713664",
+            "start": 164,
+            "username": "qnghuynng488681"
+          },
+          {
+            "end": 197,
+            "id": "1905850606813855744",
+            "start": 181,
+            "username": "AIistai33955292"
+          },
+          {
+            "end": 207,
+            "id": "1304732370214371329",
+            "start": 198,
+            "username": "Yirasumi"
+          },
+          {
+            "end": 218,
+            "id": "1887391023976038400",
+            "start": 208,
+            "username": "xiey57828"
+          },
+          {
+            "end": 233,
+            "id": "1465701247021838341",
+            "start": 224,
+            "username": "show5560"
+          },
+          {
+            "end": 246,
+            "id": "1686652664371937280",
+            "start": 234,
+            "username": "EthenGodqwq"
+          },
+          {
+            "end": 263,
+            "id": "1647170304844914689",
+            "start": 247,
+            "username": "DustSwallo15805"
+          },
+          {
+            "end": 275,
+            "id": "1537858604724015104",
+            "start": 264,
+            "username": "tonghua245"
+          },
+          {
+            "end": 287,
+            "id": "1689547463169015808",
+            "start": 276,
+            "username": "yxx_hikari"
+          },
+          {
+            "end": 304,
+            "id": "1838370893187395584",
+            "start": 288,
+            "username": "Cherry_BombY458"
+          },
+          {
+            "end": 313,
+            "id": "1532663208393117696",
+            "start": 305,
+            "username": "Ziverk2"
+          },
+          {
+            "end": 322,
+            "id": "1546104577161760768",
+            "start": 314,
+            "username": "R0y0o0u"
+          },
+          {
+            "end": 336,
+            "id": "1104332988886597633",
+            "start": 323,
+            "username": "y_yuanzhoulv"
+          },
+          {
+            "end": 344,
+            "id": "1423220645383475200",
+            "start": 337,
+            "username": "sysjf0"
+          },
+          {
+            "end": 353,
+            "id": "1205864971080331264",
+            "start": 345,
+            "username": "cipoda_"
+          },
+          {
+            "end": 368,
+            "id": "2086634750387920896",
+            "start": 354,
+            "username": "feiyingyeiztw"
+          },
+          {
+            "end": 377,
+            "id": "1162990331983360001",
+            "start": 369,
+            "username": "Owl_412"
+          },
+          {
+            "end": 394,
+            "id": "1755503041820938240",
+            "start": 378,
+            "username": "chnzng014673547"
+          },
+          {
+            "end": 409,
+            "id": "1707934556157046784",
+            "start": 395,
+            "username": "fangsan114514"
+          },
+          {
+            "end": 424,
+            "id": "2001098304353132544",
+            "start": 410,
+            "username": "wukong_gogogo"
+          },
+          {
+            "end": 436,
+            "id": "1013526829",
+            "start": 425,
+            "username": "TGbabycost"
+          },
+          {
+            "end": 448,
+            "id": "3209557655",
+            "start": 437,
+            "username": "olegcantor"
+          },
+          {
+            "end": 462,
+            "id": "1757046012047450112",
+            "start": 449,
+            "username": "kranke061031"
+          },
+          {
+            "end": 479,
+            "id": "2090037143972593664",
+            "start": 463,
+            "username": "Acetaffyismymom"
+          },
+          {
+            "end": 491,
+            "id": "1644304313966292995",
+            "start": 480,
+            "username": "xiaobaigah"
+          },
+          {
+            "end": 504,
+            "id": "1820423655979089920",
+            "start": 492,
+            "username": "Fighthawk_3"
+          },
+          {
+            "end": 516,
+            "id": "1400004683612049409",
+            "start": 505,
+            "username": "xialiu2386"
+          },
+          {
+            "end": 524,
+            "id": "1794325015527333889",
+            "start": 517,
+            "username": "kkwhhw"
+          },
+          {
+            "end": 533,
+            "id": "1953121305332785152",
+            "start": 525,
+            "username": "ffxxhhb"
+          },
+          {
+            "end": 548,
+            "id": "1707934556157046784",
+            "start": 534,
+            "username": "fangsan114514"
+          },
+          {
+            "end": 556,
+            "id": "2054486339744415746",
+            "start": 549,
+            "username": "JOsq3d"
+          },
+          {
+            "end": 566,
+            "id": "1838594103438905347",
+            "start": 557,
+            "username": "Exon_awa"
+          },
+          {
+            "end": 578,
+            "id": "1904539885769457665",
+            "start": 567,
+            "username": "yanmin1105"
+          },
+          {
+            "end": 589,
+            "id": "1678655311006273536",
+            "start": 579,
+            "username": "EimeiLait"
+          },
+          {
+            "end": 604,
+            "id": "1368897611672018953",
+            "start": 594,
+            "username": "XUEQIUxka"
+          },
+          {
+            "end": 619,
+            "id": "1759787246587379712",
+            "start": 605,
+            "username": "Cyrussumi2009"
+          }
+        ]
+      },
+      "text": "来让我们开一下四强承诺的奖吧！\n一等奖：@Bosonxun \n二等奖：@ic_Furencia  @suara2363 @Oriyukiiiii @krimiddd \n三等奖（可折现¥7）@gx1aoyu @Jostor18 @YuhuaiForever @StarryNocts \n四等奖（可折现¥5）@CuteCatGYH @qnghuynng488681 @AIistai33955292 @Yirasumi @xiey57828 \n参与奖：@show5560 @EthenGodqwq @DustSwallo15805 @tonghua245 @yxx_hikari @Cherry_BombY458 @Ziverk2 @R0y0o0u @y_yuanzhoulv @sysjf0 @cipoda_ @feiyingyeiztw @Owl_412 @chnzng014673547 @fangsan114514 @wukong_gogogo @TGbabycost @olegcantor @kranke061031 @Acetaffyismymom @xiaobaigah @Fighthawk_3 @xialiu2386 @kkwhhw @ffxxhhb @fangsan114514 @JOsq3d @Exon_awa @yanmin1105 @EimeiLait \n国补：@XUEQIUxka @Cyrussumi2009 \n请以上同学在96小时内私信我！\n风起今朝 决赛见！"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119004737848709144",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "来让我们开一下四强承诺的奖吧！\n一等奖：@Bosonxun \n二等奖：@ic_Furencia  @suara2363 @Oriyukiiiii @krimiddd \n三等奖（可折现¥7）@gx1aoyu @Jostor18 @YuhuaiForever @StarryNocts \n四等奖（可折现¥5）@CuteCatGYH @qnghuynng488681 @AIistai33955292 @Yirasumi @xiey57828 \n参与奖：@show5560 https://t.co/OA74nO6wKh"
+  },
+  "errors": [
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1686652664371937280].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1686652664371937280",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1686652664371937280"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1647170304844914689].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1647170304844914689",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1647170304844914689"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1537858604724015104].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1537858604724015104",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1537858604724015104"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1689547463169015808].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1689547463169015808",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1689547463169015808"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1838370893187395584].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1838370893187395584",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1838370893187395584"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1532663208393117696].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1532663208393117696",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1532663208393117696"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1546104577161760768].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1546104577161760768",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1546104577161760768"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1104332988886597633].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1104332988886597633",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1104332988886597633"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1423220645383475200].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1423220645383475200",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1423220645383475200"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1205864971080331264].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1205864971080331264",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1205864971080331264"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [2086634750387920896].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "2086634750387920896",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "2086634750387920896"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1162990331983360001].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1162990331983360001",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1162990331983360001"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1755503041820938240].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1755503041820938240",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1755503041820938240"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1707934556157046784].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1707934556157046784",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1707934556157046784"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [2001098304353132544].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "2001098304353132544",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "2001098304353132544"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1013526829].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1013526829",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1013526829"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [3209557655].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "3209557655",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "3209557655"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1757046012047450112].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1757046012047450112",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1757046012047450112"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [2090037143972593664].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "2090037143972593664",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "2090037143972593664"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1644304313966292995].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1644304313966292995",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1644304313966292995"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1820423655979089920].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1820423655979089920",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1820423655979089920"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1400004683612049409].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1400004683612049409",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1400004683612049409"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1794325015527333889].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1794325015527333889",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1794325015527333889"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1953121305332785152].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1953121305332785152",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1953121305332785152"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1707934556157046784].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1707934556157046784",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1707934556157046784"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [2054486339744415746].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "2054486339744415746",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "2054486339744415746"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1838594103438905347].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1838594103438905347",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1838594103438905347"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1904539885769457665].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1904539885769457665",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1904539885769457665"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1678655311006273536].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1678655311006273536",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1678655311006273536"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1368897611672018953].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1368897611672018953",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1368897611672018953"
+    },
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [1759787246587379712].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "1759787246587379712",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "1759787246587379712"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 738,
+        "media_key": "3_2119004726540849152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWg3kmLXUAACg-m.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          }
+        ],
+        "conversation_id": "2121683999659544853",
+        "created_at": "2026-11-14T19:17:39.000Z",
+        "display_text_range": [
+          0,
+          233
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T20:17:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121683999659544853"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 29,
+              "id": "1471066327448277002",
+              "start": 20,
+              "username": "Bosonxun"
+            },
+            {
+              "end": 47,
+              "id": "1579344517760946176",
+              "start": 35,
+              "username": "ic_Furencia"
+            },
+            {
+              "end": 59,
+              "id": "1776899022772690944",
+              "start": 49,
+              "username": "suara2363"
+            },
+            {
+              "end": 72,
+              "id": "883290790574792704",
+              "start": 60,
+              "username": "Oriyukiiiii"
+            },
+            {
+              "end": 82,
+              "id": "1560640265433387008",
+              "start": 73,
+              "username": "krimiddd"
+            },
+            {
+              "end": 102,
+              "id": "1992168650015444992",
+              "start": 94,
+              "username": "gx1aoyu"
+            },
+            {
+              "end": 112,
+              "id": "1496395928198078465",
+              "start": 103,
+              "username": "Jostor18"
+            },
+            {
+              "end": 127,
+              "id": "1946219151267422208",
+              "start": 113,
+              "username": "YuhuaiForever"
+            },
+            {
+              "end": 140,
+              "id": "1343151486432399360",
+              "start": 128,
+              "username": "StarryNocts"
+            },
+            {
+              "end": 163,
+              "id": "1954874019947384832",
+              "start": 152,
+              "username": "CuteCatGYH"
+            },
+            {
+              "end": 180,
+              "id": "1862794539305713664",
+              "start": 164,
+              "username": "qnghuynng488681"
+            },
+            {
+              "end": 197,
+              "id": "1905850606813855744",
+              "start": 181,
+              "username": "AIistai33955292"
+            },
+            {
+              "end": 207,
+              "id": "1304732370214371329",
+              "start": 198,
+              "username": "Yirasumi"
+            },
+            {
+              "end": 218,
+              "id": "1887391023976038400",
+              "start": 208,
+              "username": "xiey57828"
+            },
+            {
+              "end": 233,
+              "id": "1465701247021838341",
+              "start": 224,
+              "username": "show5560"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/yongquan/statu…",
+              "end": 257,
+              "expanded_url": "https://twitter.com/yongquan/status/2119004737848709144",
+              "start": 234,
+              "url": "https://t.co/OA74nO6wKh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121683999659544853",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 29,
+                "id": "1471066327448277002",
+                "start": 20,
+                "username": "Bosonxun"
+              },
+              {
+                "end": 47,
+                "id": "1579344517760946176",
+                "start": 35,
+                "username": "ic_Furencia"
+              },
+              {
+                "end": 59,
+                "id": "1776899022772690944",
+                "start": 49,
+                "username": "suara2363"
+              },
+              {
+                "end": 72,
+                "id": "883290790574792704",
+                "start": 60,
+                "username": "Oriyukiiiii"
+              },
+              {
+                "end": 82,
+                "id": "1560640265433387008",
+                "start": 73,
+                "username": "krimiddd"
+              },
+              {
+                "end": 102,
+                "id": "1992168650015444992",
+                "start": 94,
+                "username": "gx1aoyu"
+              },
+              {
+                "end": 112,
+                "id": "1496395928198078465",
+                "start": 103,
+                "username": "Jostor18"
+              },
+              {
+                "end": 127,
+                "id": "1946219151267422208",
+                "start": 113,
+                "username": "YuhuaiForever"
+              },
+              {
+                "end": 140,
+                "id": "1343151486432399360",
+                "start": 128,
+                "username": "StarryNocts"
+              },
+              {
+                "end": 163,
+                "id": "1954874019947384832",
+                "start": 152,
+                "username": "CuteCatGYH"
+              },
+              {
+                "end": 180,
+                "id": "1862794539305713664",
+                "start": 164,
+                "username": "qnghuynng488681"
+              },
+              {
+                "end": 197,
+                "id": "1905850606813855744",
+                "start": 181,
+                "username": "AIistai33955292"
+              },
+              {
+                "end": 207,
+                "id": "1304732370214371329",
+                "start": 198,
+                "username": "Yirasumi"
+              },
+              {
+                "end": 218,
+                "id": "1887391023976038400",
+                "start": 208,
+                "username": "xiey57828"
+              },
+              {
+                "end": 233,
+                "id": "1465701247021838341",
+                "start": 224,
+                "username": "show5560"
+              },
+              {
+                "end": 246,
+                "id": "1686652664371937280",
+                "start": 234,
+                "username": "EthenGodqwq"
+              },
+              {
+                "end": 263,
+                "id": "1647170304844914689",
+                "start": 247,
+                "username": "DustSwallo15805"
+              },
+              {
+                "end": 275,
+                "id": "1537858604724015104",
+                "start": 264,
+                "username": "tonghua245"
+              },
+              {
+                "end": 287,
+                "id": "1689547463169015808",
+                "start": 276,
+                "username": "yxx_hikari"
+              },
+              {
+                "end": 304,
+                "id": "1838370893187395584",
+                "start": 288,
+                "username": "Cherry_BombY458"
+              },
+              {
+                "end": 313,
+                "id": "1532663208393117696",
+                "start": 305,
+                "username": "Ziverk2"
+              },
+              {
+                "end": 322,
+                "id": "1546104577161760768",
+                "start": 314,
+                "username": "R0y0o0u"
+              },
+              {
+                "end": 336,
+                "id": "1104332988886597633",
+                "start": 323,
+                "username": "y_yuanzhoulv"
+              },
+              {
+                "end": 344,
+                "id": "1423220645383475200",
+                "start": 337,
+                "username": "sysjf0"
+              },
+              {
+                "end": 353,
+                "id": "1205864971080331264",
+                "start": 345,
+                "username": "cipoda_"
+              },
+              {
+                "end": 368,
+                "id": "2086634750387920896",
+                "start": 354,
+                "username": "feiyingyeiztw"
+              },
+              {
+                "end": 377,
+                "id": "1162990331983360001",
+                "start": 369,
+                "username": "Owl_412"
+              },
+              {
+                "end": 394,
+                "id": "1755503041820938240",
+                "start": 378,
+                "username": "chnzng014673547"
+              },
+              {
+                "end": 409,
+                "id": "1707934556157046784",
+                "start": 395,
+                "username": "fangsan114514"
+              },
+              {
+                "end": 424,
+                "id": "2001098304353132544",
+                "start": 410,
+                "username": "wukong_gogogo"
+              },
+              {
+                "end": 436,
+                "id": "1013526829",
+                "start": 425,
+                "username": "TGbabycost"
+              },
+              {
+                "end": 448,
+                "id": "3209557655",
+                "start": 437,
+                "username": "olegcantor"
+              },
+              {
+                "end": 462,
+                "id": "1757046012047450112",
+                "start": 449,
+                "username": "kranke061031"
+              },
+              {
+                "end": 479,
+                "id": "2090037143972593664",
+                "start": 463,
+                "username": "Acetaffyismymom"
+              },
+              {
+                "end": 491,
+                "id": "1644304313966292995",
+                "start": 480,
+                "username": "xiaobaigah"
+              },
+              {
+                "end": 504,
+                "id": "1820423655979089920",
+                "start": 492,
+                "username": "Fighthawk_3"
+              },
+              {
+                "end": 516,
+                "id": "1400004683612049409",
+                "start": 505,
+                "username": "xialiu2386"
+              },
+              {
+                "end": 524,
+                "id": "1794325015527333889",
+                "start": 517,
+                "username": "kkwhhw"
+              },
+              {
+                "end": 533,
+                "id": "1953121305332785152",
+                "start": 525,
+                "username": "ffxxhhb"
+              },
+              {
+                "end": 548,
+                "id": "1707934556157046784",
+                "start": 534,
+                "username": "fangsan114514"
+              },
+              {
+                "end": 556,
+                "id": "2054486339744415746",
+                "start": 549,
+                "username": "JOsq3d"
+              },
+              {
+                "end": 566,
+                "id": "1838594103438905347",
+                "start": 557,
+                "username": "Exon_awa"
+              },
+              {
+                "end": 578,
+                "id": "1904539885769457665",
+                "start": 567,
+                "username": "yanmin1105"
+              },
+              {
+                "end": 589,
+                "id": "1678655311006273536",
+                "start": 579,
+                "username": "EimeiLait"
+              },
+              {
+                "end": 604,
+                "id": "1368897611672018953",
+                "start": 594,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 619,
+                "id": "1759787246587379712",
+                "start": 605,
+                "username": "Cyrussumi2009"
+              }
+            ]
+          },
+          "text": "来让我们开一下四强承诺的奖吧！\n一等奖：@Bosonxun \n二等奖：@ic_Furencia  @suara2363 @Oriyukiiiii @krimiddd \n三等奖（可折现¥7）@gx1aoyu @Jostor18 @YuhuaiForever @StarryNocts \n四等奖（可折现¥5）@CuteCatGYH @qnghuynng488681 @AIistai33955292 @Yirasumi @xiey57828 \n参与奖：@show5560 @EthenGodqwq @DustSwallo15805 @tonghua245 @yxx_hikari @Cherry_BombY458 @Ziverk2 @R0y0o0u @y_yuanzhoulv @sysjf0 @cipoda_ @feiyingyeiztw @Owl_412 @chnzng014673547 @fangsan114514 @wukong_gogogo @TGbabycost @olegcantor @kranke061031 @Acetaffyismymom @xiaobaigah @Fighthawk_3 @xialiu2386 @kkwhhw @ffxxhhb @fangsan114514 @JOsq3d @Exon_awa @yanmin1105 @EimeiLait \n国补：@XUEQIUxka @Cyrussumi2009 \n请以上同学在96小时内私信我！\n风起今朝 决赛见！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119004737848709144",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "来让我们开一下四强承诺的奖吧！\n一等奖：@Bosonxun \n二等奖：@ic_Furencia  @suara2363 @Oriyukiiiii @krimiddd \n三等奖（可折现¥7）@gx1aoyu @Jostor18 @YuhuaiForever @StarryNocts \n四等奖（可折现¥5）@CuteCatGYH @qnghuynng488681 @AIistai33955292 @Yirasumi @xiey57828 \n参与奖：@show5560 https://t.co/OA74nO6wKh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119004726540849152"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          }
+        ],
+        "conversation_id": "2119004737848709144",
+        "created_at": "2026-11-07T09:51:13.000Z",
+        "display_text_range": [
+          0,
+          167
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T10:51:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119004737848709144"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QBNlJjV3Vi",
+              "end": 191,
+              "expanded_url": "https://x.com/YongQuan/status/2119004737848709144/photo/1",
+              "media_key": "3_2119004726540849152",
+              "start": 168,
+              "url": "https://t.co/QBNlJjV3Vi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119004737848709144",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119004726540849152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 260,
+                "start": 249,
+                "tag": "Worlds2026"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 189,
+                "id": "1368897611672018953",
+                "start": 179,
+                "username": "XUEQIUxka"
+              }
+            ]
+          },
+          "text": "【互动抽奖】在那天解说完BLG VS DK的比赛后 好久没有这么激动了\n\n我好久没有搞抽奖了 于是我决定\n等到决赛抽一个300元红包和一些其他的3D打印的小东西！\n\n一等奖 45USD（300CNY）\n二等奖 BLG队标模型挂扣（3D打印）*4\n三等奖 英雄联盟桌面标识（3D打印）*5\n四等奖 英雄联盟LOGO钥匙扣（3D打印）*6\n参与奖 一些来自我爱人@XUEQIUxka 的随机小礼物*30\n\n参与条件：赞转评\n开奖条件：达到46次有效参与+11月8日或11月9日有任意一支LPL队伍进入 #Worlds2026 的总决赛\n\n接下来的半决赛和决赛阶段三场比赛\n我会在X进行二路直播\n欢迎大家来玩！\n\n说实话确实有点难打GEN\n肉眼可见今年的GEN比T1强很多很多\n但是IG已经创造这么多奇迹了\n再创造一个和BLG一起打进决赛好吗？相信！！！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 10568,
+          "like_count": 139,
+          "quote_count": 2,
+          "reply_count": 102,
+          "retweet_count": 84
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "【互动抽奖】在那天解说完BLG VS DK的比赛后 好久没有这么激动了\n\n我好久没有搞抽奖了 于是我决定\n等到决赛抽一个300元红包和一些其他的3D打印的小东西！\n\n一等奖 45USD（300CNY）\n二等奖 BLG队标模型挂扣（3D打印）*4\n三等奖 英雄联盟桌面标识（3D打印）*5\n四等奖 英雄联盟LOGO钥匙扣（3D打印）*6 https://t.co/QBNlJjV3Vi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常牢骚碎碎念在 @1H4teTheWorld\n一般路过Emby🏳️‍⚧️｜Block我就给我挡灾\n#Worlds2026 #BLGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 80,
+                "start": 69,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 88,
+                "start": 81,
+                "tag": "BLGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 42,
+                "start": 28,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2121683999659544853",
+        "name": "呆萌铨🍥 #BLGWin",
+        "pinned_tweet_id": "2121547176996225303",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13642,
+          "following_count": 5010,
+          "like_count": 56944,
+          "listed_count": 39,
+          "media_count": 8376,
+          "tweet_count": 20626
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-15T10:35:28.000Z",
+        "description": "innovate",
+        "id": "1471066327448277002",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119638134715740671",
+        "name": "Boson",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119026852836880384/dLv02ywl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 41,
+          "like_count": 21,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 17
+        },
+        "url": "",
+        "username": "Bosonxun",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-10T05:34:24.000Z",
+        "description": "正在研究老派约会",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "google.com",
+                "end": 23,
+                "expanded_url": "http://www.google.com",
+                "start": 0,
+                "url": "https://t.co/PcxANrgVvc"
+              }
+            ]
+          }
+        },
+        "id": "1579344517760946176",
+        "is_identity_verified": false,
+        "location": "Fontaine",
+        "most_recent_tweet_id": "2121555354870018273",
+        "name": "芙",
+        "pinned_tweet_id": "1924507525795430629",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1579344517760946176/1793033226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117463155572150272/lv_b2_wp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 230,
+          "following_count": 319,
+          "like_count": 88906,
+          "listed_count": 3,
+          "media_count": 661,
+          "tweet_count": 10602
+        },
+        "url": "https://t.co/PcxANrgVvc",
+        "username": "ic_Furencia",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-07T09:05:22.000Z",
+        "description": "",
+        "id": "1776899022772690944",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120083808934658500",
+        "name": "飯田桑",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1776899022772690944/1735017025",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1871421735368896513/VCDlu_o9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 64,
+          "following_count": 2654,
+          "like_count": 3371,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 409
+        },
+        "url": "",
+        "username": "suara2363",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-07-07T11:45:10.000Z",
+        "description": "人们总说人过留名雁过留声，可人过总无名，雁过也无声。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "afdian.com/a/Oriyuki",
+                "end": 23,
+                "expanded_url": "http://afdian.com/a/Oriyuki",
+                "start": 0,
+                "url": "https://t.co/N32JJeOSvk"
+              }
+            ]
+          }
+        },
+        "id": "883290790574792704",
+        "is_identity_verified": false,
+        "location": "无处不在",
+        "most_recent_tweet_id": "2119012780078448741",
+        "name": "石獅落麻雀",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/883290790574792704/1751045030",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1938645813762412544/AuPOIeJg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 235,
+          "following_count": 121,
+          "like_count": 1,
+          "listed_count": 1,
+          "media_count": 7,
+          "tweet_count": 10
+        },
+        "url": "https://t.co/N32JJeOSvk",
+        "username": "Oriyukiiiii",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-19T14:50:18.000Z",
+        "description": "ORIX\"Losing isn't an option.\" ガンダムSEED大好き。20TES/23JDG/24,25,26BLG LPLファン #BLGWIN",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 80,
+                "start": 73,
+                "tag": "BLGWIN"
+              }
+            ]
+          }
+        },
+        "id": "1560640265433387008",
+        "is_identity_verified": false,
+        "location": "Knight fan",
+        "most_recent_tweet_id": "2121677102353440900",
+        "name": "🦖切身🦖BLGWIN🦖",
+        "pinned_tweet_id": "1956467325479367088",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560640265433387008/1790127348",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1957476926148513792/cGFeHPNy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 358,
+          "following_count": 145,
+          "like_count": 50633,
+          "listed_count": 2,
+          "media_count": 1168,
+          "tweet_count": 15166
+        },
+        "url": "",
+        "username": "krimiddd",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-22T09:50:43.000Z",
+        "description": "",
+        "id": "1992168650015444992",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119011544822620241",
+        "name": "camellia",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999075124209725440/RpSSr1jD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 11,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 3
+        },
+        "url": "",
+        "username": "gx1aoyu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-23T08:06:17.000Z",
+        "description": "视奸我有什么事吗👁️👁️👁️",
+        "id": "1496395928198078465",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119641059231957472",
+        "name": "方糖",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1496395928198078465/1793782500",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119140393967386624/HhD9CWTT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34,
+          "following_count": 22,
+          "like_count": 306,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 174
+        },
+        "url": "",
+        "username": "Jostor18",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-18T14:43:12.000Z",
+        "description": "",
+        "id": "1946219151267422208",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121421671534092364",
+        "name": "YuHuaiXing",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946219151267422208/1753859900",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1946219419966767105/cM6eeCYq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 111,
+          "like_count": 236,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 160
+        },
+        "url": "",
+        "username": "YuhuaiForever",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-27T11:07:31.000Z",
+        "description": "🏳‍⚧mtx｜备用:@StarryNoct｜姐姐:@smiroyama",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "StarryNoct"
+              },
+              {
+                "end": 35,
+                "start": 25,
+                "username": "smiroyama"
+              }
+            ]
+          }
+        },
+        "id": "1343151486432399360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121617580683075882",
+        "name": "​碎星✨",
+        "pinned_tweet_id": "2037145943125221540",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1343151486432399360/1788007697",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093682145500057600/1ydeUACT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2120,
+          "following_count": 1026,
+          "like_count": 4146,
+          "listed_count": 3,
+          "media_count": 221,
+          "tweet_count": 10214
+        },
+        "url": "",
+        "username": "StarryNocts",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-11T11:54:33.000Z",
+        "description": "08 年小朋友 | 失业ing | 躺平 | 懒癌晚期患者 | 爱好航拍摄影和睡觉 | 喜欢做任何自己喜欢的事 | 住在青青的岛 |🏳️‍⚧️HRT:2025.09.05| 同类互 fo| 中度玉玉\n小朋友：@meow_huan 好朋友：@hry_xsu\n@RainEngine2024 前女友（？\n爱你们喵",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 114,
+                "start": 104,
+                "username": "meow_huan"
+              },
+              {
+                "end": 127,
+                "start": 119,
+                "username": "hry_xsu"
+              },
+              {
+                "end": 143,
+                "start": 128,
+                "username": "RainEngine2024"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/CuteCatGYH",
+                "end": 23,
+                "expanded_url": "http://t.me/CuteCatGYH",
+                "start": 0,
+                "url": "https://t.co/bJZQkP1kAc"
+              }
+            ]
+          }
+        },
+        "id": "1954874019947384832",
+        "is_identity_verified": false,
+        "location": "附近 2000km 内",
+        "most_recent_tweet_id": "2121628390709215385",
+        "name": "憧憬成为魔法少女🍥",
+        "pinned_tweet_id": "2055245713299349599",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1954874019947384832/1792416395",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042964461594775552/XOsYSZFR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 322,
+          "following_count": 103,
+          "like_count": 4229,
+          "listed_count": 0,
+          "media_count": 400,
+          "tweet_count": 936
+        },
+        "url": "https://t.co/bJZQkP1kAc",
+        "username": "CuteCatGYH",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-30T09:43:33.000Z",
+        "description": "intp/泛性恋/无性别认同/柏拉图/想要成为魅魔/享乐主义者",
+        "id": "1862794539305713664",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121474084274131138",
+        "name": "CH4_",
+        "pinned_tweet_id": "2117086584956956936",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009876369811931137/tcFWkGlF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24,
+          "following_count": 1005,
+          "like_count": 2292,
+          "listed_count": 1,
+          "media_count": 6,
+          "tweet_count": 350
+        },
+        "url": "",
+        "username": "qnghuynng488681",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-29T05:13:44.000Z",
+        "description": "餐券丨od丨全性别友好丨欢迎互fo丨希望给我发钱的人永远幸福丨不怕雪兔",
+        "id": "1905850606813855744",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121146659925332277",
+        "name": "一只狸子🌰",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1905850606813855744/1794298619",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120068181641539584/TobvjugP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69,
+          "following_count": 211,
+          "like_count": 305,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 317
+        },
+        "url": "",
+        "username": "AIistai33955292",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-12T10:43:40.000Z",
+        "description": "猫猫罢了｜INFJ-T｜05后｜如果看到你可爱会跟你互fo！🎉在twi上属于只看不发的！会很认真考虑别人对我的看法。｜会一点点Linux CLI｜Phigros rks13.00｜拥有一个10token的GPT｜想学前端但是学不会",
+        "id": "1304732370214371329",
+        "is_identity_verified": false,
+        "location": "1.2km",
+        "most_recent_tweet_id": "2121629695016161569",
+        "name": "^薄荷奶昔^",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1304732370214371329/1700541032",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1886358330643456000/hKW3io-x_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 472,
+          "following_count": 637,
+          "like_count": 37682,
+          "listed_count": 2,
+          "media_count": 211,
+          "tweet_count": 3017
+        },
+        "url": "",
+        "username": "Yirasumi",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-06T06:41:19.000Z",
+        "description": "正常人",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+cNoAJk7k7fExZ…",
+                "end": 23,
+                "expanded_url": "https://t.me/+cNoAJk7k7fExZmI1",
+                "start": 0,
+                "url": "https://t.co/NeunMBSLyk"
+              }
+            ]
+          }
+        },
+        "id": "1887391023976038400",
+        "is_identity_verified": false,
+        "location": "上海 ",
+        "most_recent_tweet_id": "2121582403055718674",
+        "name": "沐桃",
+        "pinned_tweet_id": "2116007564647567829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1887391023976038400/1784021049",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090988151515017216/P8OI2B6l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2224,
+          "following_count": 660,
+          "like_count": 21805,
+          "listed_count": 6,
+          "media_count": 458,
+          "tweet_count": 7804
+        },
+        "url": "https://t.co/NeunMBSLyk",
+        "username": "xiey57828",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121676034986938603",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10394,
+          "following_count": 1734,
+          "like_count": 41250,
+          "listed_count": 21,
+          "media_count": 5556,
+          "tweet_count": 20137
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

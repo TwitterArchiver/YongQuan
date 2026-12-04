@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127532188639932416"
+      ],
+      "media_source_tweet_id": [
+        "2127532194835161527"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "conversation_id": "2128147802694074387",
+    "created_at": "2026-12-02T15:22:29.000Z",
+    "display_text_range": [
+      0,
+      119
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T16:22:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128147802694074387"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1685784710285266944",
+          "start": 3,
+          "username": "mhtqwq"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/SAvYHCOVX0",
+          "end": 119,
+          "expanded_url": "https://x.com/mhtqwq/status/2127532194835161527/photo/1",
+          "media_key": "3_2127532188639932416",
+          "start": 96,
+          "url": "https://t.co/SAvYHCOVX0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128147802694074387",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127532188639932416"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127532194835161527",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mhtqwq: 我没绷住，能不能读本组织行为学再来说话？\n\n认清位置你只是个工程师，没有渗透到相关战略方向制定的部门，不要把组织战略方针和个人意愿混为一谈\n\n毕竟地球离了谁都不会不转 https://t.co/SAvYHCOVX0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1510,
+        "media_key": "3_2127532188639932416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYaDQOAXsAAfESV.jpg",
+        "width": 1049
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127532188639932416"
+          ],
+          "media_source_tweet_id": [
+            "2127532194835161527"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "conversation_id": "2128147802694074387",
+        "created_at": "2026-12-02T15:22:29.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:22:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128147802694074387"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1685784710285266944",
+              "start": 3,
+              "username": "mhtqwq"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SAvYHCOVX0",
+              "end": 119,
+              "expanded_url": "https://x.com/mhtqwq/status/2127532194835161527/photo/1",
+              "media_key": "3_2127532188639932416",
+              "start": 96,
+              "url": "https://t.co/SAvYHCOVX0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128147802694074387",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127532188639932416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127532194835161527",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mhtqwq: 我没绷住，能不能读本组织行为学再来说话？\n\n认清位置你只是个工程师，没有渗透到相关战略方向制定的部门，不要把组织战略方针和个人意愿混为一谈\n\n毕竟地球离了谁都不会不转 https://t.co/SAvYHCOVX0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127532188639932416"
+          ]
+        },
+        "author_id": "1685784710285266944",
+        "conversation_id": "2127532194835161527",
+        "created_at": "2026-11-30T22:36:17.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T23:36:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127532194835161527"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SAvYHCOVX0",
+              "end": 107,
+              "expanded_url": "https://x.com/mhtqwq/status/2127532194835161527/photo/1",
+              "media_key": "3_2127532188639932416",
+              "start": 84,
+              "url": "https://t.co/SAvYHCOVX0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127532194835161527",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127532188639932416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 233,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我没绷住，能不能读本组织行为学再来说话？\n\n认清位置你只是个工程师，没有渗透到相关战略方向制定的部门，不要把组织战略方针和个人意愿混为一谈\n\n毕竟地球离了谁都不会不转 https://t.co/SAvYHCOVX0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "由爱人❤️@XUEQIUxka/@Xyliaxka接管中\n有事联系小号@JDEIYJ\n24/26BLG\n他的简历是被看完扔进垃圾桶的那一种",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 5,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 25,
+                "start": 16,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 42,
+                "start": 35,
+                "username": "JDEIYJ"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "VSPO-Plus",
+        "most_recent_tweet_id": "2128147802694074387",
+        "name": "感觉你是大小铨｜雪秋接管中",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1795717669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13621,
+          "following_count": 5085,
+          "like_count": 58056,
+          "listed_count": 37,
+          "media_count": 8788,
+          "tweet_count": 21354
+        },
+        "url": "",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-30T22:49:53.000Z",
+        "description": "牢东西｜我只想说何意味｜什么都会点什么都做不好的咸鱼｜差点一口气活了，骗你的我没活｜禁止政治话题｜Minecraft｜格雷科寄｜p社战犯｜杂鱼👀@dancingsnow0517｜可爱男娘@Ran_Mitake37 姐姐@starxi114514",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 72,
+                "username": "dancingsnow0517"
+              },
+              {
+                "end": 106,
+                "start": 93,
+                "username": "Ran_Mitake37"
+              },
+              {
+                "end": 122,
+                "start": 109,
+                "username": "starxi114514"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/mhtqwq",
+                "end": 23,
+                "expanded_url": "https://ngl.link/mhtqwq",
+                "start": 0,
+                "url": "https://t.co/cLjIhp3Fve"
+              }
+            ]
+          }
+        },
+        "id": "1685784710285266944",
+        "is_identity_verified": false,
+        "location": "天津四,联合,人类联邦",
+        "most_recent_tweet_id": "2128145197443756170",
+        "name": "🍓草莓棉花糖🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1685784710285266944/1725782078",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1927601749453307904/biDH0_YY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5705,
+          "following_count": 386,
+          "like_count": 9171,
+          "listed_count": 14,
+          "media_count": 2806,
+          "tweet_count": 11055
+        },
+        "url": "https://t.co/cLjIhp3Fve",
+        "username": "mhtqwq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

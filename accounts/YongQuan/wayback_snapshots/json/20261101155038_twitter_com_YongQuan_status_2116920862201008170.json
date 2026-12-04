@@ -1,0 +1,762 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116600464653381632"
+      ],
+      "media_source_tweet_id": [
+        "2116601302490698187"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544337360801792",
+          "name": "Esports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "871727759352938497",
+          "name": "MAD Lions"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1272667111932878848",
+          "name": "Esports teams"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1428037933227941890",
+          "name": "Karmine Corp"
+        }
+      },
+      {
+        "domain": {
+          "description": "An electronic sports team like Optic Gaming",
+          "id": "137",
+          "name": "Esports Team"
+        },
+        "entity": {
+          "id": "871727759352938497",
+          "name": "MAD Lions"
+        }
+      },
+      {
+        "domain": {
+          "description": "An electronic sports team like Optic Gaming",
+          "id": "137",
+          "name": "Esports Team"
+        },
+        "entity": {
+          "id": "1428037933227941890",
+          "name": "Karmine Corp"
+        }
+      }
+    ],
+    "conversation_id": "2116920862201008170",
+    "created_at": "2026-11-01T15:50:38.000Z",
+    "display_text_range": [
+      0,
+      120
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T16:50:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116920862201008170"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1322196660232114177",
+          "start": 3,
+          "username": "KarmineCorp"
+        },
+        {
+          "end": 96,
+          "id": "701712471606824960",
+          "start": 81,
+          "username": "MovistarKOILoL"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dheZQv6Xd3",
+          "end": 120,
+          "expanded_url": "https://x.com/KarmineCorp/status/2116601302490698187/video/1",
+          "media_key": "13_2116600464653381632",
+          "start": 97,
+          "url": "https://t.co/dheZQv6Xd3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116920862201008170",
+    "lang": "fr",
+    "media_metadata": [
+      {
+        "media_key": "13_2116600464653381632"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3581
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116601302490698187",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @KarmineCorp: VOUS ÉTIEZ\nVOUS ÊTES\nET VOUS SEREZ TOUJOURS UNE ÉQUIPE DE MERDE @MovistarKOILoL https://t.co/dheZQv6Xd3"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 49051,
+        "height": 3840,
+        "media_key": "13_2116600464653381632",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116600464653381632/img/ehyOO4KLKmPfwJKE.jpg",
+        "public_metrics": {
+          "view_count": 323528
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116600464653381632/vid/avc1/2160x3840/VgRvWuztsv1Lnq3h.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116600464653381632/vid/avc1/720x1280/wNOyxkCrpfbK3PKF.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116600464653381632/vid/avc1/480x852/hYcDd6EH98oBTwbF.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116600464653381632/vid/avc1/320x568/ar4xWfCHBzhtFROz.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116600464653381632/vid/avc1/1080x1920/jI0QqK2VW7YAqV7g.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116600464653381632/pl/-8O7fMb3j4R4xiVF.m3u8?v=cfc"
+          }
+        ],
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116600464653381632"
+          ],
+          "media_source_tweet_id": [
+            "2116601302490698187"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "871727759352938497",
+              "name": "MAD Lions"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1428037933227941890",
+              "name": "Karmine Corp"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "871727759352938497",
+              "name": "MAD Lions"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1428037933227941890",
+              "name": "Karmine Corp"
+            }
+          }
+        ],
+        "conversation_id": "2116920862201008170",
+        "created_at": "2026-11-01T15:50:38.000Z",
+        "display_text_range": [
+          0,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T16:50:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116920862201008170"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1322196660232114177",
+              "start": 3,
+              "username": "KarmineCorp"
+            },
+            {
+              "end": 96,
+              "id": "701712471606824960",
+              "start": 81,
+              "username": "MovistarKOILoL"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dheZQv6Xd3",
+              "end": 120,
+              "expanded_url": "https://x.com/KarmineCorp/status/2116601302490698187/video/1",
+              "media_key": "13_2116600464653381632",
+              "start": 97,
+              "url": "https://t.co/dheZQv6Xd3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116920862201008170",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "13_2116600464653381632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3581
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116601302490698187",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @KarmineCorp: VOUS ÉTIEZ\nVOUS ÊTES\nET VOUS SEREZ TOUJOURS UNE ÉQUIPE DE MERDE @MovistarKOILoL https://t.co/dheZQv6Xd3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116600464653381632"
+          ]
+        },
+        "author_id": "1322196660232114177",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "871727759352938497",
+              "name": "MAD Lions"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1428037933227941890",
+              "name": "Karmine Corp"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "871727759352938497",
+              "name": "MAD Lions"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1428037933227941890",
+              "name": "Karmine Corp"
+            }
+          }
+        ],
+        "conversation_id": "2116601302490698187",
+        "created_at": "2026-10-31T18:40:49.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T19:40:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116601302490698187"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 79,
+              "id": "701712471606824960",
+              "start": 64,
+              "username": "MovistarKOILoL"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dheZQv6Xd3",
+              "end": 103,
+              "expanded_url": "https://x.com/KarmineCorp/status/2116601302490698187/video/1",
+              "media_key": "13_2116600464653381632",
+              "start": 80,
+              "url": "https://t.co/dheZQv6Xd3"
+            },
+            {
+              "display_url": "x.com/ibaillanos/sta…",
+              "end": 127,
+              "expanded_url": "https://twitter.com/ibaillanos/status/2101366901733548541",
+              "start": 104,
+              "url": "https://t.co/M6nYRO2Eu8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116601302490698187",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "13_2116600464653381632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 463,
+          "impression_count": 605443,
+          "like_count": 32506,
+          "quote_count": 67,
+          "reply_count": 151,
+          "retweet_count": 3581
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101366901733548541",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "VOUS ÉTIEZ\nVOUS ÊTES\nET VOUS SEREZ TOUJOURS UNE ÉQUIPE DE MERDE @MovistarKOILoL https://t.co/dheZQv6Xd3 https://t.co/M6nYRO2Eu8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "Lover❤️@XUEQIUxka\nDaily @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜Ham｜邮政｜卡粉｜休学中\n#Worlds2026 #BLGWin #KCWIN #G2WIN #TLWIN",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 72,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 91,
+                "start": 84,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 98,
+                "start": 92,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 105,
+                "start": 99,
+                "tag": "G2WIN"
+              },
+              {
+                "end": 112,
+                "start": 106,
+                "tag": "TLWIN"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 38,
+                "start": 24,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2116920862201008170",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13524,
+          "following_count": 4986,
+          "like_count": 55996,
+          "listed_count": 41,
+          "media_count": 8009,
+          "tweet_count": 19992
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-30T15:20:34.000Z",
+        "description": "La très prestigieuse. #KCORP",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 28,
+                "start": 22,
+                "tag": "KCORP"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "karminecorp.fr",
+                "end": 23,
+                "expanded_url": "http://karminecorp.fr",
+                "start": 0,
+                "url": "https://t.co/rbrtiLse2n"
+              }
+            ]
+          }
+        },
+        "id": "1322196660232114177",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116825574111117516",
+        "name": "Karmine Corp",
+        "pinned_tweet_id": "2116614269231939606",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1322196660232114177/1793293910",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096286199811883008/yiyzny1e_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 570882,
+          "following_count": 238,
+          "like_count": 4769,
+          "listed_count": 525,
+          "media_count": 14822,
+          "tweet_count": 23921
+        },
+        "url": "https://t.co/rbrtiLse2n",
+        "username": "KarmineCorp",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2063202011462488064/_g3tkCWL_bigger.jpg",
+          "description": "Movistar KOI",
+          "url": "https://twitter.com/MovistarKOI",
+          "user_id": [
+            "1458399612226650114"
+          ]
+        },
+        "created_at": "2016-02-22T10:17:45.000Z",
+        "description": "Soñemos a lo grande.\n\nEnglish: @MovistarKOI_en\n\n#goMKOI #MKOIWIN",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 55,
+                "start": 48,
+                "tag": "goMKOI"
+              },
+              {
+                "end": 64,
+                "start": 56,
+                "tag": "MKOIWIN"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 46,
+                "start": 31,
+                "username": "MovistarKOI_en"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "shop.movistarkoi.gg/es/",
+                "end": 23,
+                "expanded_url": "https://shop.movistarkoi.gg/es/",
+                "start": 0,
+                "url": "https://t.co/XaJtcvOEgc"
+              }
+            ]
+          }
+        },
+        "id": "701712471606824960",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116610523341131940",
+        "name": "Movistar KOI League of Legends",
+        "pinned_tweet_id": "2116600076831170914",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/701712471606824960/1789241927",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1992998285636665344/9QWXgkpA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 209560,
+          "following_count": 502,
+          "like_count": 21884,
+          "listed_count": 379,
+          "media_count": 14617,
+          "tweet_count": 30326
+        },
+        "url": "https://t.co/XaJtcvOEgc",
+        "username": "MovistarKOILoL",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

@@ -1,0 +1,508 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2115297528472342689",
+    "created_at": "2026-10-28T16:36:16.000Z",
+    "display_text_range": [
+      18,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T17:36:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115482794021589044"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1844296703282925568",
+          "start": 0,
+          "username": "xupaopaogm"
+        },
+        {
+          "end": 17,
+          "id": "1720665183188922368",
+          "start": 12,
+          "username": "grok"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115482794021589044",
+    "in_reply_to_user_id": "1844296703282925568",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115297528472342689",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xupaopaogm @grok 已三连 看来这下玩的感觉比tim还要大 羡慕了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1528,
+        "media_key": "3_2115297517789437952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVsL4pYa4AAj7UG.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2115297528472342689",
+        "created_at": "2026-10-28T16:36:16.000Z",
+        "display_text_range": [
+          18,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T17:36:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115482794021589044"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1844296703282925568",
+              "start": 0,
+              "username": "xupaopaogm"
+            },
+            {
+              "end": 17,
+              "id": "1720665183188922368",
+              "start": 12,
+              "username": "grok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115482794021589044",
+        "in_reply_to_user_id": "1844296703282925568",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115297528472342689",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xupaopaogm @grok 已三连 看来这下玩的感觉比tim还要大 羡慕了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115297517789437952"
+          ]
+        },
+        "author_id": "1844296703282925568",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10024011738",
+              "name": "Apple - iPhone"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          }
+        ],
+        "conversation_id": "2115297528472342689",
+        "created_at": "2026-10-28T04:20:05.000Z",
+        "display_text_range": [
+          0,
+          154
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T05:20:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115297528472342689"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 137,
+              "id": "1720665183188922368",
+              "start": 132,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jLBa1cCrun",
+              "end": 178,
+              "expanded_url": "https://x.com/xupaopaogm/status/2115297528472342689/photo/1",
+              "media_key": "3_2115297517789437952",
+              "start": 155,
+              "url": "https://t.co/jLBa1cCrun"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115297528472342689",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115297517789437952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 137,
+                "id": "1720665183188922368",
+                "start": 132,
+                "username": "grok"
+              }
+            ]
+          },
+          "text": "Tim的100台iphone抽奖活动感觉大家都没中🎁\n\n那跑跑也给我的粉丝朋友发个福利，本次抽10台iPhone Duo，颜色随便，2T！\n\n人人都有机会，不看粉丝多少，不看影响力大小\n\n参与方式：\n\n关注我，一键三连本帖\n\n留下你的评论区💬\n\n24h以后我会让@grok 来给我抽奖🎟️，保证公平公正公开\n\n不要等别人抽到了，才后悔没有参加，抽10个粉丝送给我，人人都有机会哦"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2526,
+          "impression_count": 396468,
+          "like_count": 6097,
+          "quote_count": 253,
+          "reply_count": 6886,
+          "retweet_count": 4434
+        },
+        "reply_settings": "everyone",
+        "text": "Tim的100台iphone抽奖活动感觉大家都没中🎁\n\n那跑跑也给我的粉丝朋友发个福利，本次抽10台iPhone Duo，颜色随便，2T！\n\n人人都有机会，不看粉丝多少，不看影响力大小\n\n参与方式：\n\n关注我，一键三连本帖\n\n留下你的评论区💬\n\n24h以后我会让@grok 来给我抽奖🎟️，保证公平公正公开 https://t.co/jLBa1cCrun"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "Lover❤️@XUEQIUxka\nDaily @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜Ham｜邮政｜卡粉｜休学中\n#Worlds2026 #BLGWin #KCWIN #G2WIN #TLWIN",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 72,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 91,
+                "start": 84,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 98,
+                "start": 92,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 105,
+                "start": 99,
+                "tag": "G2WIN"
+              },
+              {
+                "end": 112,
+                "start": 106,
+                "tag": "TLWIN"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 38,
+                "start": 24,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2115482794021589044",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13314,
+          "following_count": 4977,
+          "like_count": 55756,
+          "listed_count": 41,
+          "media_count": 7882,
+          "tweet_count": 19804
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1925123366492745729/NGDodCQg_bigger.jpg",
+          "description": "BiyaPay 中文",
+          "url": "https://twitter.com/BIYAPAYOFFICIAL",
+          "user_id": [
+            "1404674977866018816"
+          ]
+        },
+        "created_at": "2024-10-10T08:39:40.000Z",
+        "description": "图源网络｜不讨论政治｜喜欢就点关注\nAI 会员性价比小店：https://t.co/5Mpa3Ztw2P",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "paocn.com",
+                "end": 52,
+                "expanded_url": "https://paocn.com/",
+                "start": 29,
+                "url": "https://t.co/5Mpa3Ztw2P"
+              }
+            ]
+          }
+        },
+        "id": "1844296703282925568",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115482388860133528",
+        "name": "徐跑跑",
+        "pinned_tweet_id": "2112890916344401997",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1844296703282925568/1788329744",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087195072202981376/a5vvH7bW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 88150,
+          "following_count": 8123,
+          "like_count": 51519,
+          "listed_count": 166,
+          "media_count": 2304,
+          "tweet_count": 49245
+        },
+        "url": "",
+        "username": "xupaopaogm",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115482808944677122",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9250220,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 7969,
+          "media_count": 4042463,
+          "tweet_count": 144425811
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

@@ -1,0 +1,636 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120116598908608512"
+      ],
+      "media_source_tweet_id": [
+        "2120116606693261803"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544337360801792",
+          "name": "Esports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1222582498145656832",
+          "name": "Gen.G"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1272667111932878848",
+          "name": "Esports teams"
+        }
+      },
+      {
+        "domain": {
+          "description": "An electronic sports team like Optic Gaming",
+          "id": "137",
+          "name": "Esports Team"
+        },
+        "entity": {
+          "id": "1222582498145656832",
+          "name": "Gen.G"
+        }
+      }
+    ],
+    "conversation_id": "2120176059891261807",
+    "created_at": "2026-11-10T15:25:38.000Z",
+    "display_text_range": [
+      0,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T16:25:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120176059891261807"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 42,
+          "start": 34,
+          "tag": "GENGWIN"
+        },
+        {
+          "end": 50,
+          "start": 43,
+          "tag": "GENWIN"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1517765794616078336",
+          "start": 3,
+          "username": "iihcnom"
+        },
+        {
+          "end": 78,
+          "id": "2469359521",
+          "start": 62,
+          "username": "AngryDaenjangny"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/H5lVLyPRNs",
+          "end": 132,
+          "expanded_url": "https://x.com/iihcnom/status/2120116606693261803/photo/1",
+          "media_key": "3_2120116598908608512",
+          "start": 109,
+          "url": "https://t.co/H5lVLyPRNs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120176059891261807",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2120116598908608512"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 37
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120116606693261803",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @iihcnom: Welcome to New York!\n#GENGWIN #GENWIN\n\nThank you @AngryDaenjangny for commissioning me again!🥹💛 https://t.co/H5lVLyPRNs"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2120116598908608512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWwq0FhbYAA7XH2.jpg",
+        "width": 930
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120116598908608512"
+          ],
+          "media_source_tweet_id": [
+            "2120116606693261803"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1222582498145656832",
+              "name": "Gen.G"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1222582498145656832",
+              "name": "Gen.G"
+            }
+          }
+        ],
+        "conversation_id": "2120176059891261807",
+        "created_at": "2026-11-10T15:25:38.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T16:25:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120176059891261807"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 42,
+              "start": 34,
+              "tag": "GENGWIN"
+            },
+            {
+              "end": 50,
+              "start": 43,
+              "tag": "GENWIN"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1517765794616078336",
+              "start": 3,
+              "username": "iihcnom"
+            },
+            {
+              "end": 78,
+              "id": "2469359521",
+              "start": 62,
+              "username": "AngryDaenjangny"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/H5lVLyPRNs",
+              "end": 132,
+              "expanded_url": "https://x.com/iihcnom/status/2120116606693261803/photo/1",
+              "media_key": "3_2120116598908608512",
+              "start": 109,
+              "url": "https://t.co/H5lVLyPRNs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120176059891261807",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2120116598908608512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120116606693261803",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @iihcnom: Welcome to New York!\n#GENGWIN #GENWIN\n\nThank you @AngryDaenjangny for commissioning me again!🥹💛 https://t.co/H5lVLyPRNs"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120116598908608512"
+          ]
+        },
+        "author_id": "1517765794616078336",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1222582498145656832",
+              "name": "Gen.G"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1222582498145656832",
+              "name": "Gen.G"
+            }
+          }
+        ],
+        "conversation_id": "2120116606693261803",
+        "created_at": "2026-11-10T11:29:23.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T12:29:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120116606693261803"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 29,
+              "start": 21,
+              "tag": "GENGWIN"
+            },
+            {
+              "end": 37,
+              "start": 30,
+              "tag": "GENWIN"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 65,
+              "id": "2469359521",
+              "start": 49,
+              "username": "AngryDaenjangny"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/H5lVLyPRNs",
+              "end": 119,
+              "expanded_url": "https://x.com/iihcnom/status/2120116606693261803/photo/1",
+              "media_key": "3_2120116598908608512",
+              "start": 96,
+              "url": "https://t.co/H5lVLyPRNs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120116606693261803",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2120116598908608512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 3482,
+          "like_count": 128,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "Welcome to New York!\n#GENGWIN #GENWIN\n\nThank you @AngryDaenjangny for commissioning me again!🥹💛 https://t.co/H5lVLyPRNs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常在 @1H4teTheWorld\n一般路过Emby🏳️‍⚧️｜不是梗图bot！\n#Worlds2026 #BLGWin #iGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 72,
+                "start": 61,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 80,
+                "start": 73,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 87,
+                "start": 81,
+                "tag": "iGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2120176059891261807",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2119004737848709144",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13659,
+          "following_count": 5018,
+          "like_count": 56708,
+          "listed_count": 39,
+          "media_count": 8278,
+          "tweet_count": 20464
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-23T07:22:48.000Z",
+        "description": "#GENGWIN | 24-26 GEN and Faker | 🚫 NO RE-UPLOAD/RE-POST ALLOWED 🚫 | DM for permission |",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 8,
+                "start": 0,
+                "tag": "GENGWIN"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "artistree.io/iihcnom",
+                "end": 23,
+                "expanded_url": "https://artistree.io/iihcnom",
+                "start": 0,
+                "url": "https://t.co/6snhFwZArd"
+              }
+            ]
+          }
+        },
+        "id": "1517765794616078336",
+        "is_identity_verified": false,
+        "location": "Church of Chovy",
+        "most_recent_tweet_id": "2120167831849549942",
+        "name": "yume",
+        "pinned_tweet_id": "2099058840771961279",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1517765794616078336/1789345954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004955043175563264/XRed09Gv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 914,
+          "following_count": 156,
+          "like_count": 22865,
+          "listed_count": 6,
+          "media_count": 854,
+          "tweet_count": 11101
+        },
+        "url": "https://t.co/6snhFwZArd",
+        "username": "iihcnom",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-04-29T14:20:30.000Z",
+        "description": "this is a personal account, expect randomness she/her 独身中年アイドルヲタヽ(´ー`)ノフォエバー / Current OJS48 member / (ง ˙ω˙)ว(ง ˙ω˙)ว(ง ˙ω˙)ว♪",
+        "id": "2469359521",
+        "is_identity_verified": false,
+        "location": "Manhattan, NY",
+        "most_recent_tweet_id": "2120173138373681594",
+        "name": "Angry Daenjangnyuh | #GENWIN",
+        "pinned_tweet_id": "2108216485898240365",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2469359521/1783967265",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1963970369229893632/BvNsFgV7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1022,
+          "following_count": 5943,
+          "like_count": 707721,
+          "listed_count": 8,
+          "media_count": 5582,
+          "tweet_count": 131718
+        },
+        "url": "",
+        "username": "AngryDaenjangny",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

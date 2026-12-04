@@ -1,0 +1,433 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544337360801792",
+          "name": "Esports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1221666525255364608",
+          "name": "TOP ESPORTS"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1272667111932878848",
+          "name": "Esports teams"
+        }
+      },
+      {
+        "domain": {
+          "description": "An electronic sports team like Optic Gaming",
+          "id": "137",
+          "name": "Esports Team"
+        },
+        "entity": {
+          "id": "1221666525255364608",
+          "name": "TOP ESPORTS"
+        }
+      }
+    ],
+    "conversation_id": "2107343524270404027",
+    "created_at": "2026-10-07T05:14:42.000Z",
+    "display_text_range": [
+      20,
+      137
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T06:14:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107701125537513612"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "4084730134",
+          "start": 0,
+          "username": "delirianty"
+        },
+        {
+          "end": 19,
+          "id": "274961402",
+          "start": 12,
+          "username": "razlol"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107701125537513612",
+    "in_reply_to_user_id": "4084730134",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107358566822838511",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@delirianty @razlol 事实上 Riot其实已经和移民局打过招呼可以拿P-1A签证而不用去申请B1/B2\n只是P-1A 加急处理需要几万人民币 而B1/B2会很便宜\n所以现在 LPL观众有人认为是郭皓（TES的经理）可能吃回扣了\n\n369上场未尝不是一件坏事"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1221666525255364608",
+              "name": "TOP ESPORTS"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1221666525255364608",
+              "name": "TOP ESPORTS"
+            }
+          }
+        ],
+        "conversation_id": "2107343524270404027",
+        "created_at": "2026-10-07T05:14:42.000Z",
+        "display_text_range": [
+          20,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T06:14:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107701125537513612"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "4084730134",
+              "start": 0,
+              "username": "delirianty"
+            },
+            {
+              "end": 19,
+              "id": "274961402",
+              "start": 12,
+              "username": "razlol"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107701125537513612",
+        "in_reply_to_user_id": "4084730134",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107358566822838511",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@delirianty @razlol 事实上 Riot其实已经和移民局打过招呼可以拿P-1A签证而不用去申请B1/B2\n只是P-1A 加急处理需要几万人民币 而B1/B2会很便宜\n所以现在 LPL观众有人认为是郭皓（TES的经理）可能吃回扣了\n\n369上场未尝不是一件坏事"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "4084730134",
+        "conversation_id": "2107343524270404027",
+        "created_at": "2026-10-06T06:33:29.000Z",
+        "display_text_range": [
+          8,
+          197
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T07:33:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107358566822838511"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "274961402",
+              "start": 0,
+              "username": "razlol"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107358566822838511",
+        "in_reply_to_user_id": "274961402",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3854,
+          "like_count": 128,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107343524270404027",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@razlol i think riot should reconsider doing worlds in na if thats the issue a lot of players are encountering, it is just crazy to me that riot doesnt have any connections to get them visas easier"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "Queer/MtX🏳️‍⚧️｜reHRT：2026.9.5｜大证：2026.7.31｜电竞从业者｜\n本账号由爱人❤️@XUEQIUxka代管\n日常@1H4teTheWorld｜#Worlds2026",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 99,
+                "start": 88,
+                "tag": "Worlds2026"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 68,
+                "start": 58,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 87,
+                "start": 73,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2107701125537513612",
+        "name": "呆萌铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12442,
+          "following_count": 4898,
+          "like_count": 54840,
+          "listed_count": 42,
+          "media_count": 7197,
+          "tweet_count": 18635
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-10-31T19:32:26.000Z",
+        "description": "",
+        "id": "4084730134",
+        "is_identity_verified": false,
+        "location": ";p",
+        "most_recent_tweet_id": "2107539873896804761",
+        "name": "aleks",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1977082519464939520/BdzpFNut_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 155,
+          "like_count": 778,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 693
+        },
+        "url": "",
+        "username": "delirianty",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-03-31T10:57:12.000Z",
+        "description": "Resident Lucian. LCS & LPL guy💫 🇨🇦 黑人总统",
+        "id": "274961402",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2107537497844785520",
+        "name": "Barento",
+        "pinned_tweet_id": "2010632494866210947",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/274961402/1691604391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099180016819187712/uJnatjw9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 48250,
+          "following_count": 2196,
+          "like_count": 99171,
+          "listed_count": 304,
+          "media_count": 14159,
+          "tweet_count": 82905
+        },
+        "url": "",
+        "username": "razlol",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

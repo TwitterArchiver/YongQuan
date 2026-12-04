@@ -1,0 +1,464 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114164630730022912",
+        "3_2114164630679695360"
+      ],
+      "media_source_tweet_id": [
+        "2114164637105303725",
+        "2114164637105303725"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2114172785832673364",
+    "created_at": "2026-10-25T01:50:46.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T02:50:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114172785832673364"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 46,
+          "start": 35,
+          "tag": "Worlds2026"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1560640265433387008",
+          "start": 3,
+          "username": "krimiddd"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nhCv92HcfZ",
+          "end": 70,
+          "expanded_url": "https://x.com/krimiddd/status/2114164637105303725/photo/1",
+          "media_key": "3_2114164630730022912",
+          "start": 47,
+          "url": "https://t.co/nhCv92HcfZ"
+        },
+        {
+          "display_url": "pic.x.com/nhCv92HcfZ",
+          "end": 70,
+          "expanded_url": "https://x.com/krimiddd/status/2114164637105303725/photo/1",
+          "media_key": "3_2114164630679695360",
+          "start": 47,
+          "url": "https://t.co/nhCv92HcfZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114172785832673364",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2114164630730022912"
+      },
+      {
+        "media_key": "3_2114164630679695360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114164637105303725",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @krimiddd: 当たり前のPOG\nBLG.Knight\n\n#Worlds2026 https://t.co/nhCv92HcfZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1150,
+        "media_key": "3_2114164630730022912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVcFh8NboAAWifV.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1154,
+        "media_key": "3_2114164630679695360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVcFh8BbsAAA0Mb.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114164630730022912",
+            "3_2114164630679695360"
+          ],
+          "media_source_tweet_id": [
+            "2114164637105303725",
+            "2114164637105303725"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2114172785832673364",
+        "created_at": "2026-10-25T01:50:46.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T02:50:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114172785832673364"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 46,
+              "start": 35,
+              "tag": "Worlds2026"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1560640265433387008",
+              "start": 3,
+              "username": "krimiddd"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nhCv92HcfZ",
+              "end": 70,
+              "expanded_url": "https://x.com/krimiddd/status/2114164637105303725/photo/1",
+              "media_key": "3_2114164630730022912",
+              "start": 47,
+              "url": "https://t.co/nhCv92HcfZ"
+            },
+            {
+              "display_url": "pic.x.com/nhCv92HcfZ",
+              "end": 70,
+              "expanded_url": "https://x.com/krimiddd/status/2114164637105303725/photo/1",
+              "media_key": "3_2114164630679695360",
+              "start": 47,
+              "url": "https://t.co/nhCv92HcfZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114172785832673364",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114164630730022912"
+          },
+          {
+            "media_key": "3_2114164630679695360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114164637105303725",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @krimiddd: 当たり前のPOG\nBLG.Knight\n\n#Worlds2026 https://t.co/nhCv92HcfZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114164630730022912",
+            "3_2114164630679695360"
+          ]
+        },
+        "author_id": "1560640265433387008",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2114164637105303725",
+        "created_at": "2026-10-25T01:18:23.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T02:18:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114164637105303725"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 21,
+              "tag": "Worlds2026"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nhCv92HcfZ",
+              "end": 56,
+              "expanded_url": "https://x.com/krimiddd/status/2114164637105303725/photo/1",
+              "media_key": "3_2114164630730022912",
+              "start": 33,
+              "url": "https://t.co/nhCv92HcfZ"
+            },
+            {
+              "display_url": "pic.x.com/nhCv92HcfZ",
+              "end": 56,
+              "expanded_url": "https://x.com/krimiddd/status/2114164637105303725/photo/1",
+              "media_key": "3_2114164630679695360",
+              "start": 33,
+              "url": "https://t.co/nhCv92HcfZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114164637105303725",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114164630730022912"
+          },
+          {
+            "media_key": "3_2114164630679695360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 466,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "当たり前のPOG\nBLG.Knight\n\n#Worlds2026 https://t.co/nhCv92HcfZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "Lover❤️@XUEQIUxka\nDaily @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜Ham｜邮政｜卡粉｜休学中\n#Worlds2026 #BLGWin #KCWIN #KCORP",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 72,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 91,
+                "start": 84,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 98,
+                "start": 92,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 105,
+                "start": 99,
+                "tag": "KCORP"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 38,
+                "start": 24,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2114172785832673364",
+        "name": "呆萌铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13256,
+          "following_count": 4973,
+          "like_count": 55413,
+          "listed_count": 41,
+          "media_count": 7758,
+          "tweet_count": 19554
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-19T14:50:18.000Z",
+        "description": "ORIX\"Losing isn't an option.\" ガンダムSEED大好き。20TES/23JDG/24,25,26BLG LPLファン #BLGWIN",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 80,
+                "start": 73,
+                "tag": "BLGWIN"
+              }
+            ]
+          }
+        },
+        "id": "1560640265433387008",
+        "is_identity_verified": false,
+        "location": "Knight fan",
+        "most_recent_tweet_id": "2114172598208868457",
+        "name": "🦖切身🦖",
+        "pinned_tweet_id": "1956467325479367088",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560640265433387008/1790127348",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1957476926148513792/cGFeHPNy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 295,
+          "following_count": 145,
+          "like_count": 49175,
+          "listed_count": 1,
+          "media_count": 1132,
+          "tweet_count": 14595
+        },
+        "url": "",
+        "username": "krimiddd",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

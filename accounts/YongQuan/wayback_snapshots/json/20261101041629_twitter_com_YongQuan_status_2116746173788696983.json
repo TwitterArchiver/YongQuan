@@ -1,0 +1,558 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116746165714575360"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544337360801792",
+          "name": "Esports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1222585775595765760",
+          "name": "Hanwha Life Esports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1272667111932878848",
+          "name": "Esports teams"
+        }
+      },
+      {
+        "domain": {
+          "description": "An electronic sports team like Optic Gaming",
+          "id": "137",
+          "name": "Esports Team"
+        },
+        "entity": {
+          "id": "1222585775595765760",
+          "name": "Hanwha Life Esports"
+        }
+      }
+    ],
+    "conversation_id": "2116678910809448891",
+    "created_at": "2026-11-01T04:16:29.000Z",
+    "display_text_range": [
+      13,
+      118
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T05:16:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116746173788696983"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1212980371597299714",
+          "start": 0,
+          "username": "HLEofficial"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/OFcqGZuO5W",
+          "end": 142,
+          "expanded_url": "https://x.com/YongQuan/status/2116746173788696983/photo/1",
+          "media_key": "3_2116746165714575360",
+          "start": 119,
+          "url": "https://t.co/OFcqGZuO5W"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116746173788696983",
+    "in_reply_to_user_id": "1212980371597299714",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116746165714575360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116678910809448891",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HLEofficial 盘点那些历史上存在时间最短的王朝：\n1.阿布扎比等七个酋长国（1971年，约27小时）：1971年12月，七个酋长国曾短暂组成联邦，但仅27小时后便因政体分歧而解散，随即成立了延续至今的阿拉伯联合酋长国。\n2. https://t.co/OFcqGZuO5W"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 970,
+        "media_key": "3_2116746165714575360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWAxbDcWYAAVG42.jpg",
+        "width": 960
+      },
+      {
+        "height": 1350,
+        "media_key": "3_2116678564322152448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV_z8IobEAAPvtJ.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116746165714575360"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1222585775595765760",
+              "name": "Hanwha Life Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1222585775595765760",
+              "name": "Hanwha Life Esports"
+            }
+          }
+        ],
+        "conversation_id": "2116678910809448891",
+        "created_at": "2026-11-01T04:16:29.000Z",
+        "display_text_range": [
+          13,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T05:16:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116746173788696983"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1212980371597299714",
+              "start": 0,
+              "username": "HLEofficial"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OFcqGZuO5W",
+              "end": 142,
+              "expanded_url": "https://x.com/YongQuan/status/2116746173788696983/photo/1",
+              "media_key": "3_2116746165714575360",
+              "start": 119,
+              "url": "https://t.co/OFcqGZuO5W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116746173788696983",
+        "in_reply_to_user_id": "1212980371597299714",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116746165714575360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116678910809448891",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HLEofficial 盘点那些历史上存在时间最短的王朝：\n1.阿布扎比等七个酋长国（1971年，约27小时）：1971年12月，七个酋长国曾短暂组成联邦，但仅27小时后便因政体分歧而解散，随即成立了延续至今的阿拉伯联合酋长国。\n2. https://t.co/OFcqGZuO5W"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116678564322152448"
+          ]
+        },
+        "author_id": "1212980371597299714",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1222585775595765760",
+              "name": "Hanwha Life Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1222585775595765760",
+              "name": "Hanwha Life Esports"
+            }
+          }
+        ],
+        "conversation_id": "2116678910809448891",
+        "created_at": "2026-10-31T23:49:12.000Z",
+        "display_text_range": [
+          0,
+          156
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T00:49:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116678910809448891"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eC3J3ElMIh",
+              "end": 180,
+              "expanded_url": "https://x.com/HLEofficial/status/2116678910809448891/photo/1",
+              "media_key": "3_2116678564322152448",
+              "start": 157,
+              "url": "https://t.co/eC3J3ElMIh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116678910809448891",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2116678564322152448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "한화생명e스포츠의 2026 월즈 여정을 마무리합니다. 간절히 바라왔던 끝에 닿지는 못했지만, 마지막 순간까지 저희에게 보내주신 응원과 마음을 잊지 않겠습니다. 먼 곳에서 펼쳐진 경기에도 늦은 밤과 이른 새벽을 함께하며, 변함없는 믿음과 뜨거운 응원을 보내주신 팬 여러분께 진심으로 감사드립니다. \n\nHanwha Life Esports’ journey at Worlds 2026 comes to an end. Though we fell short of the finish we had hoped for, we will never forget the love and support you showed us until the very last moment. To all our fans who stayed with us through late nights and early mornings as we competed far from home, thank you for your unwavering belief and passionate support."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 148,
+          "impression_count": 398072,
+          "like_count": 7021,
+          "quote_count": 1922,
+          "reply_count": 546,
+          "retweet_count": 1717
+        },
+        "reply_settings": "everyone",
+        "text": "한화생명e스포츠의 2026 월즈 여정을 마무리합니다. 간절히 바라왔던 끝에 닿지는 못했지만, 마지막 순간까지 저희에게 보내주신 응원과 마음을 잊지 않겠습니다. 먼 곳에서 펼쳐진 경기에도 늦은 밤과 이른 새벽을 함께하며, 변함없는 믿음과 뜨거운 응원을 보내주신 팬 여러분께 진심으로 https://t.co/eC3J3ElMIh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "Lover❤️@XUEQIUxka\nDaily @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜Ham｜邮政｜卡粉｜休学中\n#Worlds2026 #BLGWin #KCWIN #G2WIN #TLWIN",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 72,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 91,
+                "start": 84,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 98,
+                "start": 92,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 105,
+                "start": 99,
+                "tag": "G2WIN"
+              },
+              {
+                "end": 112,
+                "start": 106,
+                "tag": "TLWIN"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 38,
+                "start": 24,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2116746173788696983",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13527,
+          "following_count": 4982,
+          "like_count": 55911,
+          "listed_count": 41,
+          "media_count": 7994,
+          "tweet_count": 19965
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-01-03T06:14:00.000Z",
+        "description": "𝐇𝐚𝐧𝐰𝐡𝐚 𝐋𝐢𝐟𝐞 𝐄𝐬𝐩𝐨𝐫𝐭𝐬 𝐎𝐟𝐟𝐢𝐜𝐢𝐚𝐥",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hle.fan/community/boar…",
+                "end": 23,
+                "expanded_url": "https://hle.fan/community/board/6936392836db8475e0bf2183",
+                "start": 0,
+                "url": "https://t.co/EdwKWLksoo"
+              }
+            ]
+          }
+        },
+        "id": "1212980371597299714",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116678910809448891",
+        "name": "Hanwha Life Esports",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1212980371597299714/1791709280",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110253364827275264/6yTeW_nh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 153645,
+          "following_count": 123,
+          "like_count": 4716,
+          "listed_count": 308,
+          "media_count": 3408,
+          "tweet_count": 5047
+        },
+        "url": "https://t.co/EdwKWLksoo",
+        "username": "HLEofficial",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

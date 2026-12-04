@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2127628765492879739",
+    "created_at": "2026-12-01T10:00:14.000Z",
+    "display_text_range": [
+      14,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T11:00:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127704317172003263"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1559966903069601793",
+          "start": 0,
+          "username": "Starxi114514"
+        },
+        {
+          "end": 27,
+          "id": "1671144316734169088",
+          "start": 14,
+          "username": "KazamaHanaka"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127704317172003263",
+    "in_reply_to_user_id": "1559966903069601793",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127628765492879739",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Starxi114514 @KazamaHanaka 你别说还真是"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1570,
+        "media_key": "3_2127466196257611776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZHO9OWIAAEO7z.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2127628765492879739",
+        "created_at": "2026-12-01T10:00:14.000Z",
+        "display_text_range": [
+          14,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T11:00:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127704317172003263"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1559966903069601793",
+              "start": 0,
+              "username": "Starxi114514"
+            },
+            {
+              "end": 27,
+              "id": "1671144316734169088",
+              "start": 14,
+              "username": "KazamaHanaka"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127704317172003263",
+        "in_reply_to_user_id": "1559966903069601793",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127628765492879739",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Starxi114514 @KazamaHanaka 你别说还真是"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127466196257611776"
+          ]
+        },
+        "author_id": "1559966903069601793",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2127628765492879739",
+        "created_at": "2026-12-01T05:00:01.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T06:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127628765492879739"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zWhWMPSBx8",
+              "end": 36,
+              "expanded_url": "https://x.com/Starxi114514/status/2127628765492879739/photo/1",
+              "media_key": "3_2127466196257611776",
+              "start": 13,
+              "url": "https://t.co/zWhWMPSBx8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127628765492879739",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127466196257611776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 408,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "海底捞已对我下达逐客令🤣 https://t.co/zWhWMPSBx8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "由爱人❤️@XUEQIUxka/@Xyliaxka接管中\n有事联系小号@JDEIYJ\n24/26BLG\n他的简历是被看完扔进垃圾桶的那一种",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 5,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 25,
+                "start": 16,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 42,
+                "start": 35,
+                "username": "JDEIYJ"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "VSPO-Plus",
+        "most_recent_tweet_id": "2127704317172003263",
+        "name": "感觉你是大小铨｜雪秋接管中",
+        "pinned_tweet_id": "2126382164522434928",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1795717669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13593,
+          "following_count": 5047,
+          "like_count": 57881,
+          "listed_count": 37,
+          "media_count": 8763,
+          "tweet_count": 21285
+        },
+        "url": "",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-17T18:14:47.000Z",
+        "description": "好姐姐@0Rinouo\n一个尝试靠X活下去的家暴党天残党MtX🏳️‍⚧️ 会发meme和电竞新闻！\n希望大家多多来我的帖子下玩\n这样我才能有饭吃呜呜\n妹妹@mhtqwq 最爱磕的小情侣@XUEQIUxka & @YongQuan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 3,
+                "username": "0Rinouo"
+              },
+              {
+                "end": 84,
+                "start": 77,
+                "username": "mhtqwq"
+              },
+              {
+                "end": 102,
+                "start": 92,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 114,
+                "start": 105,
+                "username": "YongQuan"
+              }
+            ]
+          }
+        },
+        "id": "1559966903069601793",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2127704272166920451",
+        "name": "星析BlinkyZz🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2125438541635223758",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1559966903069601793/1786850277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080935349145018368/FtJClhkc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12392,
+          "following_count": 685,
+          "like_count": 9219,
+          "listed_count": 53,
+          "media_count": 454,
+          "tweet_count": 802
+        },
+        "url": "",
+        "username": "Starxi114514",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-06-20T13:14:02.000Z",
+        "description": "风间花咏 | 风间花奈 (かざまはなか)\n\n「风起隙间，花音无奈」 \n游于风间 @OriyukiAkari \n花亦無奈 @SakuraizumiSayo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 40,
+                "username": "OriyukiAkari"
+              },
+              {
+                "end": 76,
+                "start": 60,
+                "username": "SakuraizumiSayo"
+              }
+            ]
+          }
+        },
+        "id": "1671144316734169088",
+        "is_identity_verified": false,
+        "location": "1 Queen’s Road Central",
+        "most_recent_tweet_id": "2127653947376906608",
+        "name": "风间花奈",
+        "pinned_tweet_id": "2082797554975334848",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1671144316734169088/1793069468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124928875285417984/9NYZd32l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 493,
+          "following_count": 749,
+          "like_count": 2287,
+          "listed_count": 2,
+          "media_count": 41,
+          "tweet_count": 193
+        },
+        "url": "",
+        "username": "KazamaHanaka",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

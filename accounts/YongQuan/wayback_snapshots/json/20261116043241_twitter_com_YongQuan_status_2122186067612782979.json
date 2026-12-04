@@ -1,0 +1,611 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2122186067612782979",
+    "created_at": "2026-11-16T04:32:41.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T05:32:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122186067612782979"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1443345798402506756",
+          "start": 3,
+          "username": "tttttyuc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122186067612782979",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 11
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122158885230321874",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tttttyuc: THANK YOU WORLDS 2026💙\n\nHad so many crazy things happened this time but I’m glad things work out in the end. I finally got to…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2122158746088402944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXNsIsmWcAAxbDB.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122158745991929856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXNsIsPWYAAfZQI.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122158746117779457",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXNsIstWsAEzOyB.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122158746033856513",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXNsIsZWIAEY0na.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2122158746063282176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXNsIsgXIAAp4QU.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122158746033926144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXNsIsZXMAACiK9.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122158746080071680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXNsIskXUAAgIYq.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2122186067612782979",
+        "created_at": "2026-11-16T04:32:41.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T05:32:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122186067612782979"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1443345798402506756",
+              "start": 3,
+              "username": "tttttyuc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122186067612782979",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122158885230321874",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tttttyuc: THANK YOU WORLDS 2026💙\n\nHad so many crazy things happened this time but I’m glad things work out in the end. I finally got to…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122158746088402944",
+            "3_2122158745991929856",
+            "3_2122158746117779457",
+            "3_2122158746033856513",
+            "3_2122158746063282176",
+            "3_2122158746033926144",
+            "3_2122158746080071680"
+          ]
+        },
+        "author_id": "1443345798402506756",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597218340864",
+              "name": "Video Games - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1219791229052829696",
+              "name": "League of Legends Pro League"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1221666525255364608",
+              "name": "TOP ESPORTS"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667416061861888",
+              "name": "Esports leagues"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1394789549163782147",
+              "name": "League of Legends World Championship"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1221666525255364608",
+              "name": "TOP ESPORTS"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports league like Overwatch League",
+              "id": "149",
+              "name": "Esports League"
+            },
+            "entity": {
+              "id": "1219791229052829696",
+              "name": "League of Legends Pro League"
+            }
+          }
+        ],
+        "conversation_id": "2122158885230321874",
+        "created_at": "2026-11-16T02:44:40.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T03:44:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122158885230321874"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qyZNCggPEh",
+              "end": 302,
+              "expanded_url": "https://x.com/tttttyuc/status/2122158885230321874/photo/1",
+              "media_key": "3_2122158746088402944",
+              "start": 279,
+              "url": "https://t.co/qyZNCggPEh"
+            },
+            {
+              "display_url": "pic.x.com/qyZNCggPEh",
+              "end": 302,
+              "expanded_url": "https://x.com/tttttyuc/status/2122158885230321874/photo/2",
+              "media_key": "3_2122158745991929856",
+              "start": 279,
+              "url": "https://t.co/qyZNCggPEh"
+            },
+            {
+              "display_url": "pic.x.com/qyZNCggPEh",
+              "end": 302,
+              "expanded_url": "https://x.com/tttttyuc/status/2122158885230321874/photo/3",
+              "media_key": "3_2122158746117779457",
+              "start": 279,
+              "url": "https://t.co/qyZNCggPEh"
+            },
+            {
+              "display_url": "pic.x.com/qyZNCggPEh",
+              "end": 302,
+              "expanded_url": "https://x.com/tttttyuc/status/2122158885230321874/photo/4",
+              "media_key": "3_2122158746033856513",
+              "start": 279,
+              "url": "https://t.co/qyZNCggPEh"
+            },
+            {
+              "display_url": "pic.x.com/qyZNCggPEh",
+              "end": 302,
+              "expanded_url": "https://x.com/tttttyuc/status/2122158885230321874/photo/5",
+              "media_key": "3_2122158746063282176",
+              "start": 279,
+              "url": "https://t.co/qyZNCggPEh"
+            },
+            {
+              "display_url": "pic.x.com/qyZNCggPEh",
+              "end": 302,
+              "expanded_url": "https://x.com/tttttyuc/status/2122158885230321874/photo/6",
+              "media_key": "3_2122158746033926144",
+              "start": 279,
+              "url": "https://t.co/qyZNCggPEh"
+            },
+            {
+              "display_url": "pic.x.com/qyZNCggPEh",
+              "end": 302,
+              "expanded_url": "https://x.com/tttttyuc/status/2122158885230321874/photo/7",
+              "media_key": "3_2122158746080071680",
+              "start": 279,
+              "url": "https://t.co/qyZNCggPEh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122158885230321874",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2122158746088402944"
+          },
+          {
+            "media_key": "3_2122158745991929856"
+          },
+          {
+            "media_key": "3_2122158746117779457"
+          },
+          {
+            "media_key": "3_2122158746033856513"
+          },
+          {
+            "media_key": "3_2122158746063282176"
+          },
+          {
+            "media_key": "3_2122158746033926144"
+          },
+          {
+            "media_key": "3_2122158746080071680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 518,
+                "start": 504,
+                "tag": "WorldsFanCafe"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 724,
+                "id": "1113112011775397888",
+                "start": 714,
+                "username": "millietxt"
+              },
+              {
+                "end": 858,
+                "id": "1592768112687951872",
+                "start": 845,
+                "username": "NAmenCentral"
+              }
+            ]
+          },
+          "text": "THANK YOU WORLDS 2026💙\n\nHad so many crazy things happened this time but I’m glad things work out in the end. I finally got to watch TES in person, seeing 369 after MSI2023. Cheered for LYON, witnessed LPL taking down T1, watched Ruler at international finals the 3rd time…It was an amazing experience (but would much prefer if HLE could be there 🤗\n\nThank you to everyone who came to pick up my HLE freebies and shoutout to the amazing artists contributed to this project. Thank you all for coming to the #WorldsFanCafe. Did my best to recruit some Chinese artists and we got to have fan artists all around the world to participate in this. It really is a beautiful testament to our community. Biggest shout out to @millietxt. She really done so much work and all out of her own pocket. It would be so great if you can donate to help 🙏 Thank you @NAmenCentral for giving me this opportunity to help with interview. Had an incredible time doing TheShy Isles Keria interview🥹\n\nIt was so nice hanging out with oomfs (sry I can’t tag all of you: Glad I finally get to see some of you for the first time and I hope we can meet up again 🙏 Finally had Texas BBQ, went to a Buc-ee’s, took so many photobooth pictures together, spent a whole day at MoMA…I will cherish this memory ❤️\n\nUntil next time 🫡"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 3187,
+          "like_count": 169,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "THANK YOU WORLDS 2026💙\n\nHad so many crazy things happened this time but I’m glad things work out in the end. I finally got to watch TES in person, seeing 369 after MSI2023. Cheered for LYON, witnessed LPL taking down T1, watched Ruler at international finals the 3rd time…It was https://t.co/qyZNCggPEh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常牢骚碎碎念在 @1H4teTheWorld\n一般路过Emby🏳️‍⚧️｜Block我就给我挡灾\n#Worlds2026 #BLGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 80,
+                "start": 69,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 88,
+                "start": 81,
+                "tag": "BLGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 42,
+                "start": 28,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2122186067612782979",
+        "name": "呆萌铨🍥 我们是冠军！",
+        "pinned_tweet_id": "2121755648824430909",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13643,
+          "following_count": 5017,
+          "like_count": 57012,
+          "listed_count": 39,
+          "media_count": 8407,
+          "tweet_count": 20693
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-29T22:44:04.000Z",
+        "description": "CN/EN, 22JDG/23BLG/ZOFGK/23OMG, LEC LCS enjoyer, She/her/hers",
+        "id": "1443345798402506756",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122185214160204210",
+        "name": "Yuuu",
+        "pinned_tweet_id": "2121415606700298560",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1443345798402506756/1780187682",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987675060681973760/peun9lwj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17198,
+          "following_count": 757,
+          "like_count": 103378,
+          "listed_count": 57,
+          "media_count": 9001,
+          "tweet_count": 55606
+        },
+        "url": "",
+        "username": "tttttyuc",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

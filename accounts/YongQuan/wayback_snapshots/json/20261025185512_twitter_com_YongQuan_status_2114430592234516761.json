@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2114430592234516761",
+    "created_at": "2026-10-25T18:55:12.000Z",
+    "display_text_range": [
+      0,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T19:55:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114430592234516761"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1487590649457418240",
+          "start": 3,
+          "username": "basedhutao"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114430592234516761",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114428399624290454",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @basedhutao: hle really saw the 17 kills zeka carry game and said yea put him on taliyah liss"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2114430592234516761",
+        "created_at": "2026-10-25T18:55:12.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T19:55:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114430592234516761"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1487590649457418240",
+              "start": 3,
+              "username": "basedhutao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114430592234516761",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114428399624290454",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @basedhutao: hle really saw the 17 kills zeka carry game and said yea put him on taliyah liss"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1487590649457418240",
+        "conversation_id": "2114428399624290454",
+        "created_at": "2026-10-25T18:46:29.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T19:46:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114428399624290454"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114428399624290454",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 342,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "hle really saw the 17 kills zeka carry game and said yea put him on taliyah liss"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "Lover❤️@XUEQIUxka\nDaily @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜Ham｜邮政｜卡粉｜休学中\n#Worlds2026 #BLGWin #KCWIN #KCORP",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 72,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 91,
+                "start": 84,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 98,
+                "start": 92,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 105,
+                "start": 99,
+                "tag": "KCORP"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 38,
+                "start": 24,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2114430592234516761",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13278,
+          "following_count": 4980,
+          "like_count": 55641,
+          "listed_count": 41,
+          "media_count": 7783,
+          "tweet_count": 19642
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-30T00:57:16.000Z",
+        "description": "just another random girl on the internet;",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "unfpa.org/donate/Gaza",
+                "end": 23,
+                "expanded_url": "https://www.unfpa.org/donate/Gaza",
+                "start": 0,
+                "url": "https://t.co/WBRVvIoPGs"
+              }
+            ]
+          }
+        },
+        "id": "1487590649457418240",
+        "is_identity_verified": false,
+        "location": "AR59 | lolesports; she/her",
+        "most_recent_tweet_id": "2114430344103612563",
+        "name": "karina 🍂",
+        "pinned_tweet_id": "1610612044654600192",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1487590649457418240/1711139831",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1554694448910835713/_NJJli4N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2452,
+          "following_count": 491,
+          "like_count": 155804,
+          "listed_count": 22,
+          "media_count": 2247,
+          "tweet_count": 106672
+        },
+        "url": "https://t.co/WBRVvIoPGs",
+        "username": "basedhutao",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

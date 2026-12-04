@@ -1,0 +1,421 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2117128998614708224"
+      ],
+      "media_source_tweet_id": [
+        "2117129046664663466"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2118243879480938502",
+    "created_at": "2026-11-05T07:27:50.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T08:27:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118243879480938502"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 62,
+          "start": 51,
+          "tag": "Worlds2026"
+        },
+        {
+          "end": 71,
+          "start": 64,
+          "tag": "BLGWIN"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1560640265433387008",
+          "start": 3,
+          "username": "krimiddd"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/T7unCYd4Ae",
+          "end": 95,
+          "expanded_url": "https://x.com/krimiddd/status/2117129046664663466/video/1",
+          "media_key": "13_2117128998614708224",
+          "start": 72,
+          "url": "https://t.co/T7unCYd4Ae"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118243879480938502",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2117128998614708224"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117129046664663466",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @krimiddd: 2026全球总决赛瑞士轮第八日TOP5：Knight魔偶冲击，聚斩四敌\n\n#Worlds2026 \n#BLGWIN https://t.co/T7unCYd4Ae"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 127033,
+        "height": 720,
+        "media_key": "13_2117128998614708224",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117128998614708224/img/XOUZ0R1AOiSF8wlV.jpg",
+        "public_metrics": {
+          "view_count": 482
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117128998614708224/vid/avc1/480x270/JEUqu7etO_72NItX.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117128998614708224/vid/avc1/640x360/4vkzwaG_o2rf-Fuo.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117128998614708224/vid/avc1/1280x720/Ss9Ou_Vs_0mx_VAI.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117128998614708224/pl/yZmQujbkGDFerXqc.m3u8?v=473"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117128998614708224"
+          ],
+          "media_source_tweet_id": [
+            "2117129046664663466"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118243879480938502",
+        "created_at": "2026-11-05T07:27:50.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T08:27:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118243879480938502"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 62,
+              "start": 51,
+              "tag": "Worlds2026"
+            },
+            {
+              "end": 71,
+              "start": 64,
+              "tag": "BLGWIN"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1560640265433387008",
+              "start": 3,
+              "username": "krimiddd"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/T7unCYd4Ae",
+              "end": 95,
+              "expanded_url": "https://x.com/krimiddd/status/2117129046664663466/video/1",
+              "media_key": "13_2117128998614708224",
+              "start": 72,
+              "url": "https://t.co/T7unCYd4Ae"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118243879480938502",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2117128998614708224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117129046664663466",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @krimiddd: 2026全球总决赛瑞士轮第八日TOP5：Knight魔偶冲击，聚斩四敌\n\n#Worlds2026 \n#BLGWIN https://t.co/T7unCYd4Ae"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117128998614708224"
+          ]
+        },
+        "author_id": "1560640265433387008",
+        "conversation_id": "2117129046664663466",
+        "created_at": "2026-11-02T05:37:53.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T06:37:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117129046664663466"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 48,
+              "start": 37,
+              "tag": "Worlds2026"
+            },
+            {
+              "end": 57,
+              "start": 50,
+              "tag": "BLGWIN"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/T7unCYd4Ae",
+              "end": 81,
+              "expanded_url": "https://x.com/krimiddd/status/2117129046664663466/video/1",
+              "media_key": "13_2117128998614708224",
+              "start": 58,
+              "url": "https://t.co/T7unCYd4Ae"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117129046664663466",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2117128998614708224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1536,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "2026全球总决赛瑞士轮第八日TOP5：Knight魔偶冲击，聚斩四敌\n\n#Worlds2026 \n#BLGWIN https://t.co/T7unCYd4Ae"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常在 @1H4teTheWorld\n雪析 @Starxi114514\n性别是non-binary🏳️‍⚧️｜不是梗图bot！\n#Worlds2026 #BLGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 94,
+                "start": 83,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 102,
+                "start": 95,
+                "tag": "BLGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "1H4teTheWorld"
+              },
+              {
+                "end": 54,
+                "start": 41,
+                "username": "Starxi114514"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2118243879480938502",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13542,
+          "following_count": 4996,
+          "like_count": 56239,
+          "listed_count": 38,
+          "media_count": 8118,
+          "tweet_count": 20180
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-19T14:50:18.000Z",
+        "description": "ORIX\"Losing isn't an option.\" ガンダムSEED大好き。20TES/23JDG/24,25,26BLG LPLファン #BLGWIN",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 80,
+                "start": 73,
+                "tag": "BLGWIN"
+              }
+            ]
+          }
+        },
+        "id": "1560640265433387008",
+        "is_identity_verified": false,
+        "location": "Knight fan",
+        "most_recent_tweet_id": "2118116018610696268",
+        "name": "🦖切身🦖",
+        "pinned_tweet_id": "1956467325479367088",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1560640265433387008/1790127348",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1957476926148513792/cGFeHPNy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 315,
+          "following_count": 146,
+          "like_count": 50007,
+          "listed_count": 2,
+          "media_count": 1149,
+          "tweet_count": 14895
+        },
+        "url": "",
+        "username": "krimiddd",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

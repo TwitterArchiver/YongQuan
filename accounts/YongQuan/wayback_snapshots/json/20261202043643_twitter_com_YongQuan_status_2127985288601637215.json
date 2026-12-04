@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2127931221145776170",
+    "created_at": "2026-12-02T04:36:43.000Z",
+    "display_text_range": [
+      10,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T05:36:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127985288601637215"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1247054463329656832",
+          "start": 0,
+          "username": "quasarne"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127985288601637215",
+    "in_reply_to_user_id": "1247054463329656832",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127931221145776170",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@quasarne 少在哪🤔之前大规模收不到通知的时候我看讨论的人不少"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2127931221145776170",
+        "created_at": "2026-12-02T04:36:43.000Z",
+        "display_text_range": [
+          10,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T05:36:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127985288601637215"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1247054463329656832",
+              "start": 0,
+              "username": "quasarne"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127985288601637215",
+        "in_reply_to_user_id": "1247054463329656832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127931221145776170",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@quasarne 少在哪🤔之前大规模收不到通知的时候我看讨论的人不少"
+      },
+      {
+        "article": {
+          "entities": {
+            "code": [
+              {
+                "code": "",
+                "content": "| 类别 | 具体受影响的通知 / 应用 | 实际表现 | 核心原因 |\n| --- | --- | --- | --- |\n| 1. 系统级通话通知(政策明确禁用) | CallKit + PushKit（VoIP 锁屏来电） | 无法像系统电话一样弹出全屏锁屏接听界面，只能降级为普通横幅通知。 | 2018 年起应工信部对互联网语音通话（VoIP）的合规要求，苹果要求中国大陆区上架 App 禁用 CallKit。 |\n| 2. 境外即时通讯与加密软件(重灾区，尤其 2026 年5月起) | Telegram（官方版）、Signal、WhatsApp、LINE、Messenger | 在国内网络直连（或代理未接管系统 APNs）时，锁屏完全静默无推送，必须点开 App 挂代理才能刷出消息。 | APNs 区域连接策略过滤（识别大陆 IP + 特定 Bundle ID）叠加端到端加密扩展二次拉取超时。 |\n| 3. 境外社交媒体与内容平台(高频受限) | X (Twitter)、Instagram、Threads、YouTube、Discord | 直连状态下后台推送大面积丢失、严重延迟或彻底静默；富媒体通知（带图推文/头像）无法加载。 | 同上，特定未在国区合规备案的热门境外 App Bundle ID 在国内直连通道下被选择性丢弃或拦截。 |\n| 4. 静默后台唤醒与交互验证(部分受限) | `content-available: 1` 静默推送、部分 Google 登录验证提示 (Google Prompt)、部分境外金融/加密平台提醒 | 后台自动同步失效，安全弹窗偶发收不到或严重延迟。 | 静默唤醒后 App 无法直连境外业务服务器拉取数据，导致超时。 |\n| 5. 正常不受影响的通知| 国内合规 App（微信、支付宝、银行、Bark 等）、常规邮件客户端、改包名的第三方客户端（如 Swiftgram） | 直连网络下秒推、完全正常。 | 国内合规 Bundle ID 走正常分发；第三方客户端（如 Swiftgram）因拥有独立 Bundle ID 绕过了针对官方包名的限制。 |",
+                "language": "none"
+              }
+            ],
+            "urls": [
+              {
+                "text": "push.apple.com"
+              },
+              {
+                "text": "init.push.apple.com"
+              },
+              {
+                "text": "init.push.apple.com"
+              },
+              {
+                "text": "akadns.net"
+              },
+              {
+                "text": "push.apple.com"
+              },
+              {
+                "text": "init.push.apple.com"
+              },
+              {
+                "text": "akadns.net"
+              },
+              {
+                "text": "apple.com.edgekey.net"
+              },
+              {
+                "text": "https://raw.githubusercontent.com/ttyyss2233/Tool/main/shadowrocket/mokuai/Apns.module"
+              }
+            ]
+          },
+          "plain_text": "一、 哪些通知在中国大陆被屏蔽或受限？\n \n二、 底层技术原理：通知是怎么被“精准屏蔽”的？\niOS 所有应用的系统推送都复用系统守护进程 apsd 与苹果服务器（*.courier.push.apple.com，端口 5223 或 443）建立的单条全局 TLS 加密长连接。既然通道是加密的，为什么会出现“微信能收到，Telegram / X 收不到”的精准屏蔽？主要由以下 3 个层面的机制共同导致：\n1. APNs 后端基于「大陆出口 IP + App Bundle ID」的区域性过滤（核心机制）\n2024 年苹果应网信办（CAC）合规要求从国区下架 WhatsApp、Telegram、Threads、Signal 等未备案应用后，过去“不挂梯子也能靠苹果 APNs 收到海外软件文字弹窗”的现象逐渐终结；尤其在 2026 年 5 月前后，技术社区（V2EX、NodeSeek、Reddit 等）实测确认了大面积的定向静默现象：\n为什么不是 GFW 直接拆包拦截？ APNs 流量全程 TLS 加密，中间网络设备（GFW）无法在不破坏整条 TLS 连接的前提下单独剔除某一个 App 的数据包；若直接阻断连接，同手机上的微信、政务、银行通知会全部瘫痪。\n两项关键交叉验证：换 IP 即恢复：即使 App 本身已走代理，只要系统级 push.apple.com 仍走国内直连（DIRECT），Telegram 和 X 依然没有推送；一旦强制将 APNs 域名及 IP 段改走海外代理节点，推送立刻恢复。\n换 Bundle ID 即恢复：在国内直连 APNs 环境下，Telegram 官方客户端（ph.telegra.Telegraph）收不到推送，但基于同套源码编译、仅更换了开发者签名和独立 Bundle ID 的第三方客户端（如 Swiftgram）却能正常收到推送。\n结论指向：当 iOS 设备使用中国大陆 IP 向 init.push.apple.com 拉取配置包（Config Bag）并接入对应的 courier 推送网关时，服务端结合客户端 IP 归属地与目标应用的 Bundle ID 对特定未合规/受监管境外应用执行了不予下发策略。\n2. Notification Service Extension（加密与富媒体二次拉取）被 GFW 阻断\n对于 Signal、WhatsApp 等端到端加密应用，或携带图片/头像的社交通知：\n服务器发给苹果 APNs 的 Payload 里并不包含明文消息（或仅含唤醒标识，带有 \"mutable-content\": 1），以防苹果服务端看到聊天明文。\niOS 收到该信令后，会在后台唤醒应用自带的 Notification Service Extension 扩展进程（限时约 30 秒），由手机直接连接该应用自己的海外服务器拉取并解密消息内容。\n阻断点：如果手机未开启常驻 TUN/全局分流代理，该扩展进程直连海外服务器会被 GFW 直接阻断超时，导致最终完全不弹窗（静默丢弃）。\n3. 国内运营商网络对跨境 APNs 网关的干扰与断连\n除了针对特定应用的过滤外，国内三大运营商网络在访问 init.push.apple.com、akadns.net 及苹果 17.0.0.0/8 旗下的海外推送网段时，偶发存在 DNS 解析异常、5223 端口 QoS 限流或 NAT 会话超时踢出，导致长连接处于“假死”状态，使跨境通知整体延迟偏高。\n三、 开发者与技术用户的验证及应对方式\n在网络排查与代理工具（如 Surge、Stash、Loon、Shadowrocket）的实践中，目前通用的验证与恢复手段是将 APNs 流量从默认的 DIRECT 改为走海外代理（需重启飞行模式以重置 apsd 长连接）：\n涉及的核心域名：push.apple.com（含 init.push.apple.com、*.courier.push.apple.com）、akadns.net、apple.com.edgekey.net\n苹果官方公布的 APNs 核心网段：IPv4：17.249.0.0/16、17.252.0.0/16、17.57.144.0/22、17.188.128.0/18、17.188.20.0/23\nIPv6：2620:149:a44::/48、2403:300:a42::/48、2403:300:a51::/48、2a01:b740:a42::/48\n蜂窝网络限制：在移动数据网络下，iOS 默认会让 apsd 绕过普通 VPN 隧道直连基站网关，因此客户端通常还需开启系统级 包括apns / 包括所有网络 选项才能真正接管。在Wi-Fi下也适用。\n已知副作用：强行将全局 APNs 走海外代理后，一旦代理节点断联，国内所有 App 的离线推送也会随之中断，且开启底层全网络接管可能干扰有线 CarPlay、个人热点或 iCloud 的本地高速同步。\n我目前用的推送修复模块（推特上有人分享过）：https://raw.githubusercontent.com/ttyyss2233/Tool/main/shadowrocket/mokuai/Apns.module\n",
+          "preview_text": "一、 哪些通知在中国大陆被屏蔽或受限？\n \n二、 底层技术原理：通知是怎么被“精准屏蔽”的？\niOS 所有应用的系统推送都复用系统守护进程 apsd 与苹果服务器（*.courier.push.apple.com，端口 5223 或",
+          "title": "中国境内APNs屏蔽通知分析"
+        },
+        "attachments": {},
+        "author_id": "1247054463329656832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          }
+        ],
+        "conversation_id": "2127931221145776170",
+        "created_at": "2026-12-02T01:01:52.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T02:01:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127931221145776170"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/article/2127…",
+              "end": 57,
+              "expanded_url": "https://x.com/i/article/2127923492587016192",
+              "start": 34,
+              "status": 404,
+              "unwound_url": "https://x.com/i/article/2127923492587016192",
+              "url": "https://t.co/t8gWaqik8K"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127931221145776170",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 104,
+          "impression_count": 8335,
+          "like_count": 133,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "你推很少人聊APN（苹果推送服务）对境外app通知的屏蔽。那我说。 https://t.co/t8gWaqik8K"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "由爱人❤️@XUEQIUxka/@Xyliaxka接管中\n有事联系小号@JDEIYJ\n24/26BLG\n他的简历是被看完扔进垃圾桶的那一种",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 5,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 25,
+                "start": 16,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 42,
+                "start": 35,
+                "username": "JDEIYJ"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "VSPO-Plus",
+        "most_recent_tweet_id": "2127985288601637215",
+        "name": "感觉你是大小铨｜雪秋接管中",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1795717669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13591,
+          "following_count": 5052,
+          "like_count": 57955,
+          "listed_count": 37,
+          "media_count": 8780,
+          "tweet_count": 21325
+        },
+        "url": "",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-04-06T07:01:04.000Z",
+        "description": "extraSAD 中抑中焦 🏳️‍🌈pan-gay｜Wikipedist 社會主義者｜Stellaris/Splatoon 萌新找搭子/舞萌拼机｜絕望商科牲 想留德｜漢 (吳&普)/Eng/Deu｜QQ空間｜自介@亮點｜🟡推找我要\nYAA @kyrinxo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 128,
+                "start": 120,
+                "username": "kyrinxo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/quasarne43490",
+                "end": 23,
+                "expanded_url": "http://ngl.link/quasarne43490",
+                "start": 0,
+                "url": "https://t.co/hCT4tNg1E7"
+              }
+            ]
+          }
+        },
+        "id": "1247054463329656832",
+        "is_identity_verified": false,
+        "location": "北京市西城区长安街174号",
+        "most_recent_tweet_id": "2127968357551063416",
+        "name": "неⒶστήρ 星ない",
+        "pinned_tweet_id": "2127931221145776170",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1247054463329656832/1793555816",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101611099238158336/H-lUo0Nz_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1758,
+          "following_count": 1140,
+          "like_count": 96950,
+          "listed_count": 7,
+          "media_count": 2233,
+          "tweet_count": 26774
+        },
+        "url": "https://t.co/hCT4tNg1E7",
+        "username": "quasarne",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

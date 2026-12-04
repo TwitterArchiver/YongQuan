@@ -1,0 +1,573 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+          "id": "1557696848252391426",
+          "name": "Financial Services Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974596148793345",
+          "name": "Business & finance"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596807368705",
+          "name": "Credit Cards - Business & finance"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026294986",
+          "name": "MasterCard"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026294986",
+          "name": "MasterCard"
+        }
+      }
+    ],
+    "conversation_id": "2110753130967421171",
+    "created_at": "2026-10-15T15:22:16.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T16:22:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110753130967421171"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1368897611672018953",
+          "start": 3,
+          "username": "XUEQIUxka"
+        },
+        {
+          "end": 129,
+          "id": "2028747604956450816",
+          "start": 118,
+          "username": "Starryblu_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110753130967421171",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110738978978906506",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @XUEQIUxka: 最近又在折腾一些奇奇怪怪的东西.jpg\n\n不是，谁懂啊，现在人在国内，居然不用出国就能申请新加坡的多币种账户，还能搞一张 Mastercard 实体卡？？\n\n前段时间发现了一个新加坡的 Starryblu @Starryblu_ \n先说最吸引我的地…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2110738947001483264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUrZ452bAAA7ftL.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596807368705",
+              "name": "Credit Cards - Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026294986",
+              "name": "MasterCard"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026294986",
+              "name": "MasterCard"
+            }
+          }
+        ],
+        "conversation_id": "2110753130967421171",
+        "created_at": "2026-10-15T15:22:16.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T16:22:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110753130967421171"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1368897611672018953",
+              "start": 3,
+              "username": "XUEQIUxka"
+            },
+            {
+              "end": 129,
+              "id": "2028747604956450816",
+              "start": 118,
+              "username": "Starryblu_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110753130967421171",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110738978978906506",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @XUEQIUxka: 最近又在折腾一些奇奇怪怪的东西.jpg\n\n不是，谁懂啊，现在人在国内，居然不用出国就能申请新加坡的多币种账户，还能搞一张 Mastercard 实体卡？？\n\n前段时间发现了一个新加坡的 Starryblu @Starryblu_ \n先说最吸引我的地…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110738947001483264"
+          ]
+        },
+        "author_id": "1368897611672018953",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596807368705",
+              "name": "Credit Cards - Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026294986",
+              "name": "MasterCard"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026294986",
+              "name": "MasterCard"
+            }
+          }
+        ],
+        "conversation_id": "2110738978978906506",
+        "created_at": "2026-10-15T14:26:02.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T15:26:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110738978978906506"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 114,
+              "id": "2028747604956450816",
+              "start": 103,
+              "username": "Starryblu_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JEN8G9Kqy1",
+              "end": 166,
+              "expanded_url": "https://x.com/XUEQIUxka/status/2110738978978906506/photo/1",
+              "media_key": "3_2110738947001483264",
+              "start": 143,
+              "url": "https://t.co/JEN8G9Kqy1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110738978978906506",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110738947001483264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 114,
+                "id": "2028747604956450816",
+                "start": 103,
+                "username": "Starryblu_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "starryblu.com/launchIndex?in…",
+                "end": 713,
+                "expanded_url": "https://www.starryblu.com/launchIndex?inviteCode=MPFK02M",
+                "start": 690,
+                "url": "https://t.co/XRoTemvnVS"
+              }
+            ]
+          },
+          "text": "最近又在折腾一些奇奇怪怪的东西.jpg\n\n不是，谁懂啊，现在人在国内，居然不用出国就能申请新加坡的多币种账户，还能搞一张 Mastercard 实体卡？？\n\n前段时间发现了一个新加坡的 Starryblu @Starryblu_ \n先说最吸引我的地方：\n\n中国大陆用户，拿中国护照 + 大陆手机号就能线上申请，不用飞新加坡，也不用专门跑香港。\n\n开户之后可以使用多币种账户，管理 SGD、USD、EUR、HKD 等不同币种，还能申请 Mastercard 虚拟卡和实体卡。\n\n而且它家的卡片颜值真的还不错\n\n虚拟卡、实体卡都有，卡面可以折腾，实体卡还能直接邮寄到国内，不需要自己找转运。\n\n对于我这种喜欢研究各种银行卡的人来说，真的很难忍住不办一张……\n\n不过比起卡片颜值，我后来发现它实际能用到的地方还挺多。\n\n比如：\n\n- 平时订阅 ChatGPT、Claude、Cursor 这些海外 AI 工具\n- 海外网站购物、日常境外消费\n- 多币种换汇、跨境汇款\n- 管理不同币种的资金，不用来回切换好几个账户\n\n相当于一个 App，把海外账户、多币种管理和 Mastercard 支付卡都整合到一起了。\n\n而且 Starryblu 背后是做跨境汇款的熊猫速汇同集团，持有新加坡 MAS 大型支付机构牌照，用户资金按要求隔离存管在 OCBC。\n\n这一点我研究的时候也专门看了一下，毕竟涉及资金的东西，还是得了解清楚。\n\n唯一比较麻烦的是，现在普通注册有时候需要排队，开卡入口也不一定马上开放。\n\n不过我这边有一个邀请通道，目前可以优先处理注册和开卡资格，不用一直等普通队列。\n\n🔗 https://t.co/XRoTemvnVS\n\n邀请码：MPFK02M\n\n之前我自己折腾的时候也踩过一些坑，比如注册完下一步怎么操作、为什么没有开卡入口、审核卡住怎么办、实体卡怎么填写国内地址等等。\n\n这些问题我基本都研究过一遍，有需要的可以直接来问我，知道的都会尽量解答。\n\n当然，也不是说所有人都需要办。\n\n但如果你本来就有海外支付需求，经常订阅 AI 工具，或者一直想搞一个新加坡多币种账户，那 Starryblu 确实值得研究一下。\n\n毕竟不用出国就能线上申请，还能顺便搞张挺好看的 Mastercard。\n\n对于喜欢折腾的人来说，这谁忍得住啊\n若有所思.jpg"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 118,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "最近又在折腾一些奇奇怪怪的东西.jpg\n\n不是，谁懂啊，现在人在国内，居然不用出国就能申请新加坡的多币种账户，还能搞一张 Mastercard 实体卡？？\n\n前段时间发现了一个新加坡的 Starryblu @Starryblu_ \n先说最吸引我的地方：\n\n中国大陆用户，拿中国护照 + https://t.co/JEN8G9Kqy1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "我不审视你 不考核你 我陪着你❤️爱人@XUEQIUxka\n退役铨@1H4teTheWorld DE BI3BXI\n有合作意向的队伍可联系邮箱1@ryq59.com\n#Worlds2026",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 94,
+                "start": 83,
+                "tag": "Worlds2026"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 47,
+                "start": 33,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2110753130967421171",
+        "name": "呆萌铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12817,
+          "following_count": 4920,
+          "like_count": 55199,
+          "listed_count": 41,
+          "media_count": 7457,
+          "tweet_count": 19078
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@yongquan\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "yongquan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2110739668715413696",
+        "name": "雪秋",
+        "pinned_tweet_id": "2086069162305335385",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10141,
+          "following_count": 2322,
+          "like_count": 33441,
+          "listed_count": 27,
+          "media_count": 1771,
+          "tweet_count": 6292
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-03T08:21:58.000Z",
+        "description": "Starryblu, your best choice for global payment.\nQuestions or support? Reach out to @StarONET001 anytime. 💙",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 95,
+                "start": 83,
+                "username": "StarONET001"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "starryblu.com",
+                "end": 23,
+                "expanded_url": "https://www.starryblu.com/",
+                "start": 0,
+                "url": "https://t.co/3YHcWYOAMS"
+              }
+            ]
+          }
+        },
+        "id": "2028747604956450816",
+        "is_identity_verified": false,
+        "location": "Singapore",
+        "most_recent_tweet_id": "2110681669292409176",
+        "name": "Starryblu",
+        "pinned_tweet_id": "2108835928391532760",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2028747604956450816/1789097652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099681001060634624/rAPr2saM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4279,
+          "following_count": 14,
+          "like_count": 41,
+          "listed_count": 4,
+          "media_count": 328,
+          "tweet_count": 705
+        },
+        "url": "https://t.co/3YHcWYOAMS",
+        "username": "Starryblu_",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

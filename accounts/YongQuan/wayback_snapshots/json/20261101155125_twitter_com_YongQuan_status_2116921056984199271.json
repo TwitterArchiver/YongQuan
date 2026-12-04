@@ -1,0 +1,1189 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1512067520252940297",
+          "name": "Kacper Słoma (Inspired)"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "839544337360801792",
+          "name": "Esports"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1272667111932878848",
+          "name": "Esports teams"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming Personalities & Esports Players",
+          "id": "1146103171086819328",
+          "name": "Gaming influencers"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1288168909422518272",
+          "name": "Esports players"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1305560217837473792",
+          "name": "Rainbow7"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1408058792051318785",
+          "name": "Los Grandes"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1512067520252940297",
+          "name": "Kacper Słoma (Inspired)"
+        }
+      },
+      {
+        "domain": {
+          "description": "An electronic sports team like Optic Gaming",
+          "id": "137",
+          "name": "Esports Team"
+        },
+        "entity": {
+          "id": "1305560217837473792",
+          "name": "Rainbow7"
+        }
+      },
+      {
+        "domain": {
+          "description": "An electronic sports team like Optic Gaming",
+          "id": "137",
+          "name": "Esports Team"
+        },
+        "entity": {
+          "id": "1408058792051318785",
+          "name": "Los Grandes"
+        }
+      },
+      {
+        "domain": {
+          "description": "An electronic sports player like Optic Scump",
+          "id": "138",
+          "name": "Esports Player"
+        },
+        "entity": {
+          "id": "1512067520252940297",
+          "name": "Kacper Słoma (Inspired)"
+        }
+      }
+    ],
+    "conversation_id": "2116921056984199271",
+    "created_at": "2026-11-01T15:51:25.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T16:51:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116921056984199271"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 30,
+          "start": 19,
+          "tag": "Worlds2026"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1908086926391033856",
+          "start": 3,
+          "username": "1H4teTheWorld"
+        },
+        {
+          "end": 42,
+          "id": "769928063773736964",
+          "start": 32,
+          "username": "LyonLATAM"
+        },
+        {
+          "end": 58,
+          "id": "1240034327234334720",
+          "start": 45,
+          "username": "losgrandesgg"
+        },
+        {
+          "end": 94,
+          "id": "821033469115592704",
+          "start": 82,
+          "username": "Inspiredlol"
+        },
+        {
+          "end": 104,
+          "id": "1886234616744275968",
+          "start": 95,
+          "username": "SaintL0L"
+        },
+        {
+          "end": 121,
+          "id": "1368897611672018953",
+          "start": 111,
+          "username": "XUEQIUxka"
+        },
+        {
+          "end": 131,
+          "id": "1545277694325116928",
+          "start": 122,
+          "username": "YongQuan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116921056984199271",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116913421774127337",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @1H4teTheWorld: #Worlds2026\n看@LyonLATAM 战胜@losgrandesgg有感\n-你是世界第一好老婆\n-你也是\n\n原图出自@Inspiredlol @SaintL0L \n图中OC @XUEQIUxka @YongQuan https:/…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1448,
+        "media_key": "3_2116913409736548352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWDJh7-boAAgFd4.jpg",
+        "width": 1086
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1512067520252940297",
+              "name": "Kacper Słoma (Inspired)"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming Personalities & Esports Players",
+              "id": "1146103171086819328",
+              "name": "Gaming influencers"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1288168909422518272",
+              "name": "Esports players"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1305560217837473792",
+              "name": "Rainbow7"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1408058792051318785",
+              "name": "Los Grandes"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1512067520252940297",
+              "name": "Kacper Słoma (Inspired)"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1305560217837473792",
+              "name": "Rainbow7"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1408058792051318785",
+              "name": "Los Grandes"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports player like Optic Scump",
+              "id": "138",
+              "name": "Esports Player"
+            },
+            "entity": {
+              "id": "1512067520252940297",
+              "name": "Kacper Słoma (Inspired)"
+            }
+          }
+        ],
+        "conversation_id": "2116921056984199271",
+        "created_at": "2026-11-01T15:51:25.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T16:51:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116921056984199271"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 30,
+              "start": 19,
+              "tag": "Worlds2026"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1908086926391033856",
+              "start": 3,
+              "username": "1H4teTheWorld"
+            },
+            {
+              "end": 42,
+              "id": "769928063773736964",
+              "start": 32,
+              "username": "LyonLATAM"
+            },
+            {
+              "end": 58,
+              "id": "1240034327234334720",
+              "start": 45,
+              "username": "losgrandesgg"
+            },
+            {
+              "end": 94,
+              "id": "821033469115592704",
+              "start": 82,
+              "username": "Inspiredlol"
+            },
+            {
+              "end": 104,
+              "id": "1886234616744275968",
+              "start": 95,
+              "username": "SaintL0L"
+            },
+            {
+              "end": 121,
+              "id": "1368897611672018953",
+              "start": 111,
+              "username": "XUEQIUxka"
+            },
+            {
+              "end": 131,
+              "id": "1545277694325116928",
+              "start": 122,
+              "username": "YongQuan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116921056984199271",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116913421774127337",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @1H4teTheWorld: #Worlds2026\n看@LyonLATAM 战胜@losgrandesgg有感\n-你是世界第一好老婆\n-你也是\n\n原图出自@Inspiredlol @SaintL0L \n图中OC @XUEQIUxka @YongQuan https:/…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116913409736548352"
+          ]
+        },
+        "author_id": "1908086926391033856",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1512067520252940297",
+              "name": "Kacper Słoma (Inspired)"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming Personalities & Esports Players",
+              "id": "1146103171086819328",
+              "name": "Gaming influencers"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1288168909422518272",
+              "name": "Esports players"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1305560217837473792",
+              "name": "Rainbow7"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1408058792051318785",
+              "name": "Los Grandes"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1512067520252940297",
+              "name": "Kacper Słoma (Inspired)"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1305560217837473792",
+              "name": "Rainbow7"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "id": "1408058792051318785",
+              "name": "Los Grandes"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports player like Optic Scump",
+              "id": "138",
+              "name": "Esports Player"
+            },
+            "entity": {
+              "id": "1512067520252940297",
+              "name": "Kacper Słoma (Inspired)"
+            }
+          }
+        ],
+        "conversation_id": "2116913421774127337",
+        "created_at": "2026-11-01T15:21:04.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T16:21:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116913421774127337"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 11,
+              "start": 0,
+              "tag": "Worlds2026"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 23,
+              "id": "769928063773736964",
+              "start": 13,
+              "username": "LyonLATAM"
+            },
+            {
+              "end": 39,
+              "id": "1240034327234334720",
+              "start": 26,
+              "username": "losgrandesgg"
+            },
+            {
+              "end": 75,
+              "id": "821033469115592704",
+              "start": 63,
+              "username": "Inspiredlol"
+            },
+            {
+              "end": 85,
+              "id": "1886234616744275968",
+              "start": 76,
+              "username": "SaintL0L"
+            },
+            {
+              "end": 102,
+              "id": "1368897611672018953",
+              "start": 92,
+              "username": "XUEQIUxka"
+            },
+            {
+              "end": 112,
+              "id": "1545277694325116928",
+              "start": 103,
+              "username": "YongQuan"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Yxx0zpuN4D",
+              "end": 136,
+              "expanded_url": "https://x.com/1H4teTheWorld/status/2116913421774127337/photo/1",
+              "media_key": "3_2116913409736548352",
+              "start": 113,
+              "url": "https://t.co/Yxx0zpuN4D"
+            },
+            {
+              "display_url": "x.com/LyonLATAM/stat…",
+              "end": 160,
+              "expanded_url": "https://twitter.com/LyonLATAM/status/2116657535667015965",
+              "start": 137,
+              "url": "https://t.co/XPhelivdtk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116913421774127337",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116913409736548352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 49,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116657535667015965",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "#Worlds2026\n看@LyonLATAM 战胜@losgrandesgg有感\n-你是世界第一好老婆\n-你也是\n\n原图出自@Inspiredlol @SaintL0L \n图中OC @XUEQIUxka @YongQuan https://t.co/Yxx0zpuN4D https://t.co/XPhelivdtk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "Lover❤️@XUEQIUxka\nDaily @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜Ham｜邮政｜卡粉｜休学中\n#Worlds2026 #BLGWin #KCWIN #G2WIN #TLWIN",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 72,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 91,
+                "start": 84,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 98,
+                "start": 92,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 105,
+                "start": 99,
+                "tag": "G2WIN"
+              },
+              {
+                "end": 112,
+                "start": 106,
+                "tag": "TLWIN"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 38,
+                "start": 24,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2116921056984199271",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13524,
+          "following_count": 4986,
+          "like_count": 55997,
+          "listed_count": 41,
+          "media_count": 8009,
+          "tweet_count": 19992
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-04T09:20:08.000Z",
+        "description": "大号@YongQuan 对象@XUEQIUxka\n\n他的简历是被看完丢进垃圾桶的那一种",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "YongQuan"
+              },
+              {
+                "end": 24,
+                "start": 14,
+                "username": "XUEQIUxka"
+              }
+            ]
+          }
+        },
+        "id": "1908086926391033856",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2116913421774127337",
+        "name": "你是想气死铨酱么🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908086926391033856/1779854425",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063651629354917889/qg4SJRc1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2017,
+          "following_count": 866,
+          "like_count": 11294,
+          "listed_count": 2,
+          "media_count": 156,
+          "tweet_count": 784
+        },
+        "url": "",
+        "username": "1H4teTheWorld",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-08-28T16:02:09.000Z",
+        "description": "Esports Club | League of Legends + TFT | 18 🏆 | From 🇲🇽 to #LCS | Valorant: @LyonValorant | #SomosLAN",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 63,
+                "start": 59,
+                "tag": "LCS"
+              },
+              {
+                "end": 101,
+                "start": 92,
+                "tag": "SomosLAN"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 89,
+                "start": 76,
+                "username": "LyonValorant"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lyongaming.gg",
+                "end": 23,
+                "expanded_url": "https://lyongaming.gg/",
+                "start": 0,
+                "url": "https://t.co/d20iOL3lAa"
+              }
+            ]
+          }
+        },
+        "id": "769928063773736964",
+        "is_identity_verified": false,
+        "location": "From Mexico to the World",
+        "most_recent_tweet_id": "2116739823587168688",
+        "name": "LYON",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/769928063773736964/1792190042",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116622065016950784/_afHZ-HB_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 85707,
+          "following_count": 165,
+          "like_count": 36075,
+          "listed_count": 176,
+          "media_count": 7673,
+          "tweet_count": 22220
+        },
+        "url": "https://t.co/d20iOL3lAa",
+        "username": "LyonLATAM",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-17T21:56:48.000Z",
+        "description": "Casa da Onda Laranja \nLOL - R6 - FREE FIRE - HOK - MLBB\n@NGCASH_ @spunmidia @allu_oficial\nCompre a sua Jersey: https://t.co/tbJ0LxMoRu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 64,
+                "start": 56,
+                "username": "NGCASH_"
+              },
+              {
+                "end": 75,
+                "start": 65,
+                "username": "spunmidia"
+              },
+              {
+                "end": 89,
+                "start": 76,
+                "username": "allu_oficial"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "shop.losgrandes.gg",
+                "end": 134,
+                "expanded_url": "http://shop.losgrandes.gg/",
+                "start": 111,
+                "url": "https://t.co/tbJ0LxMoRu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bio.losgrandes.com.br",
+                "end": 23,
+                "expanded_url": "http://bio.losgrandes.com.br/",
+                "start": 0,
+                "url": "https://t.co/r9aWwTi9qZ"
+              }
+            ]
+          }
+        },
+        "id": "1240034327234334720",
+        "is_identity_verified": false,
+        "location": "São Paulo, Brasil",
+        "most_recent_tweet_id": "2116908188159344680",
+        "name": "LØS",
+        "pinned_tweet_id": "2109027494338990541",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1240034327234334720/1791854450",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039661646235201536/-hgi2jFK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 364909,
+          "following_count": 258,
+          "like_count": 7330,
+          "listed_count": 118,
+          "media_count": 12024,
+          "tweet_count": 28537
+        },
+        "url": "https://t.co/r9aWwTi9qZ",
+        "username": "losgrandesgg",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-01-16T16:36:47.000Z",
+        "description": "🇵🇱24yo jungler for @LyonLATAM LEC&LCS&LTA MVP😎 SofM jr. Business inquiries: Inspired@prodigy-agency.gg",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "LyonLATAM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "konect.gg/inspired",
+                "end": 23,
+                "expanded_url": "https://konect.gg/inspired",
+                "start": 0,
+                "url": "https://t.co/8H3j69vy8U"
+              }
+            ]
+          }
+        },
+        "id": "821033469115592704",
+        "is_identity_verified": false,
+        "location": "Białystok, Polska",
+        "most_recent_tweet_id": "2116651842973090296",
+        "name": "Inspired",
+        "pinned_tweet_id": "2066316689743163793",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/821033469115592704/1764928637",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066329779163590656/VgPvguBy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 76458,
+          "following_count": 392,
+          "like_count": 5496,
+          "listed_count": 262,
+          "media_count": 190,
+          "tweet_count": 1910
+        },
+        "url": "https://t.co/8H3j69vy8U",
+        "username": "Inspiredlol",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-03T02:05:57.000Z",
+        "description": "Mid for @LyonLATAM ,2X LCS champion",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "LyonLATAM"
+              }
+            ]
+          }
+        },
+        "id": "1886234616744275968",
+        "is_identity_verified": false,
+        "location": "Los Angeles",
+        "most_recent_tweet_id": "2116695568743309456",
+        "name": "LYON Saint",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886234616744275968/1792191025",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2029761967087570945/o4Q3FHvx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4869,
+          "following_count": 210,
+          "like_count": 886,
+          "listed_count": 13,
+          "media_count": 23,
+          "tweet_count": 189
+        },
+        "url": "",
+        "username": "SaintL0L",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-08T12:13:29.000Z",
+        "description": "原：雪秋小可爱，看简介&日常@Xyliaxka\n爱人：@yongquan\n全平台账号名称：雪秋小可爱\n全平台账号ID：XUEQIUxka\n会分享一些奇奇怪怪的东西\n欢迎访问我的网页↓",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 14,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 36,
+                "start": 27,
+                "username": "yongquan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xueqiuxka.com",
+                "end": 23,
+                "expanded_url": "http://xueqiuxka.com",
+                "start": 0,
+                "url": "https://t.co/vOIvxkqVXT"
+              }
+            ]
+          }
+        },
+        "id": "1368897611672018953",
+        "is_identity_verified": false,
+        "location": "雪球工业园",
+        "most_recent_tweet_id": "2116843692619358661",
+        "name": "雪秋",
+        "pinned_tweet_id": "2086069162305335385",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1368897611672018953/1774177998",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054858765954850816/zwnegy8n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10104,
+          "following_count": 2318,
+          "like_count": 33419,
+          "listed_count": 27,
+          "media_count": 1775,
+          "tweet_count": 6324
+        },
+        "url": "https://t.co/vOIvxkqVXT",
+        "username": "XUEQIUxka",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

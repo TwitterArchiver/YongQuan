@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127457562341654528"
+      ],
+      "media_source_tweet_id": [
+        "2127583465357070464"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "conversation_id": "2127767330163982479",
+    "created_at": "2026-12-01T14:10:38.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T15:10:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127767330163982479"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1559966903069601793",
+          "start": 3,
+          "username": "Starxi114514"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/bcSRqtLUob",
+          "end": 56,
+          "expanded_url": "https://x.com/Starxi114514/status/2127583465357070464/photo/1",
+          "media_key": "3_2127457562341654528",
+          "start": 33,
+          "url": "https://t.co/bcSRqtLUob"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127767330163982479",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127457562341654528"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127583465357070464",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Starxi114514: 我是瞎了吗，那行字居然没看见 https://t.co/bcSRqtLUob"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1393,
+        "media_key": "3_2127457562341654528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYY_YZYXwAA50mW.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127457562341654528"
+          ],
+          "media_source_tweet_id": [
+            "2127583465357070464"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "conversation_id": "2127767330163982479",
+        "created_at": "2026-12-01T14:10:38.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T15:10:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127767330163982479"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1559966903069601793",
+              "start": 3,
+              "username": "Starxi114514"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/bcSRqtLUob",
+              "end": 56,
+              "expanded_url": "https://x.com/Starxi114514/status/2127583465357070464/photo/1",
+              "media_key": "3_2127457562341654528",
+              "start": 33,
+              "url": "https://t.co/bcSRqtLUob"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127767330163982479",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127457562341654528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127583465357070464",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Starxi114514: 我是瞎了吗，那行字居然没看见 https://t.co/bcSRqtLUob"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127457562341654528"
+          ]
+        },
+        "author_id": "1559966903069601793",
+        "conversation_id": "2127583465357070464",
+        "created_at": "2026-12-01T02:00:01.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T03:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127583465357070464"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bcSRqtLUob",
+              "end": 38,
+              "expanded_url": "https://x.com/Starxi114514/status/2127583465357070464/photo/1",
+              "media_key": "3_2127457562341654528",
+              "start": 15,
+              "url": "https://t.co/bcSRqtLUob"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127583465357070464",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127457562341654528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 281,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我是瞎了吗，那行字居然没看见 https://t.co/bcSRqtLUob"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "由爱人❤️@XUEQIUxka/@Xyliaxka接管中\n有事联系小号@JDEIYJ\n24/26BLG\n他的简历是被看完扔进垃圾桶的那一种",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 5,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 25,
+                "start": 16,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 42,
+                "start": 35,
+                "username": "JDEIYJ"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "VSPO-Plus",
+        "most_recent_tweet_id": "2127767330163982479",
+        "name": "感觉你是大小铨｜雪秋接管中",
+        "pinned_tweet_id": "2126382164522434928",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1795717669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13592,
+          "following_count": 5048,
+          "like_count": 57913,
+          "listed_count": 37,
+          "media_count": 8767,
+          "tweet_count": 21298
+        },
+        "url": "",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-17T18:14:47.000Z",
+        "description": "老婆～@0Rinouo\n一个尝试靠X活下去的家暴党天残党MtX🏳️‍⚧️ 会发meme和电竞新闻！\n希望大家多多来我的帖子下玩\n这样我才能有饭吃呜呜\n妹妹@mhtqwq\n最爱磕的小情侣@XUEQIUxka & @YongQuan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 3,
+                "username": "0Rinouo"
+              },
+              {
+                "end": 84,
+                "start": 77,
+                "username": "mhtqwq"
+              },
+              {
+                "end": 102,
+                "start": 92,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 114,
+                "start": 105,
+                "username": "YongQuan"
+              }
+            ]
+          }
+        },
+        "id": "1559966903069601793",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2127764670102769936",
+        "name": "星析BlinkyZz🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2125438541635223758",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1559966903069601793/1786850277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080935349145018368/FtJClhkc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12393,
+          "following_count": 684,
+          "like_count": 9223,
+          "listed_count": 53,
+          "media_count": 458,
+          "tweet_count": 807
+        },
+        "url": "",
+        "username": "Starxi114514",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

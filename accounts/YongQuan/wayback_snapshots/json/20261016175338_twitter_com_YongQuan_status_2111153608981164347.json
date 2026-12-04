@@ -1,0 +1,649 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111148584145977344"
+      ],
+      "media_source_tweet_id": [
+        "2111151807586267419"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597310615553",
+          "name": "Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597218340864",
+          "name": "Video Games - Entertainment"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+          "id": "130",
+          "name": "Multimedia Franchise"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+          "id": "10047023523",
+          "name": "League of Legends"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+          "id": "10047023523",
+          "name": "League of Legends"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      }
+    ],
+    "conversation_id": "2111153608981164347",
+    "created_at": "2026-10-16T17:53:38.000Z",
+    "display_text_range": [
+      0,
+      118
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T18:53:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111153608981164347"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 57,
+          "start": 46,
+          "tag": "Worlds2026"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "614754689",
+          "start": 3,
+          "username": "lolesports"
+        }
+      ],
+      "urls": [
+        {
+          "description": "The best place to watch LoL Esports and earn rewards!",
+          "display_url": "lolesports.com/live/Worlds",
+          "end": 94,
+          "expanded_url": "https://lolesports.com/live/Worlds",
+          "start": 71,
+          "status": 200,
+          "title": "LoL Esports | Worlds",
+          "unwound_url": "https://lolesports.com/en-US/live/worlds/116893992024861908",
+          "url": "https://t.co/C2VEMG0yj0"
+        },
+        {
+          "display_url": "pic.x.com/zVm6zx66HC",
+          "end": 118,
+          "expanded_url": "https://x.com/lolesports/status/2111151807586267419/photo/1",
+          "media_key": "3_2111148584145977344",
+          "start": 95,
+          "url": "https://t.co/zVm6zx66HC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111153608981164347",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2111148584145977344"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111151807586267419",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lolesports: We are now LIVE with day 2 of #Worlds2026 Play-Ins!\n\n📺 https://t.co/C2VEMG0yj0 https://t.co/zVm6zx66HC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111148584145977344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUxOc7IXAAAghYK.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111148584145977344"
+          ],
+          "media_source_tweet_id": [
+            "2111151807586267419"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597218340864",
+              "name": "Video Games - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          }
+        ],
+        "conversation_id": "2111153608981164347",
+        "created_at": "2026-10-16T17:53:38.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T18:53:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111153608981164347"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 57,
+              "start": 46,
+              "tag": "Worlds2026"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "614754689",
+              "start": 3,
+              "username": "lolesports"
+            }
+          ],
+          "urls": [
+            {
+              "description": "The best place to watch LoL Esports and earn rewards!",
+              "display_url": "lolesports.com/live/Worlds",
+              "end": 94,
+              "expanded_url": "https://lolesports.com/live/Worlds",
+              "start": 71,
+              "status": 200,
+              "title": "LoL Esports | Worlds",
+              "unwound_url": "https://lolesports.com/en-US/live/worlds/116893992024861908",
+              "url": "https://t.co/C2VEMG0yj0"
+            },
+            {
+              "display_url": "pic.x.com/zVm6zx66HC",
+              "end": 118,
+              "expanded_url": "https://x.com/lolesports/status/2111151807586267419/photo/1",
+              "media_key": "3_2111148584145977344",
+              "start": 95,
+              "url": "https://t.co/zVm6zx66HC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111153608981164347",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2111148584145977344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111151807586267419",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lolesports: We are now LIVE with day 2 of #Worlds2026 Play-Ins!\n\n📺 https://t.co/C2VEMG0yj0 https://t.co/zVm6zx66HC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111148584145977344"
+          ]
+        },
+        "author_id": "614754689",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597218340864",
+              "name": "Video Games - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the entire League of Legends universe.\n\t\nNOTE: Following the release of Arcane, Video Game (domain 71) annotations were halted on 12/3/2021.",
+              "id": "10047023523",
+              "name": "League of Legends"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "La gran final del Mid Season Invitational 2022 se llevó a cabo este 29 de mayo. RNG triunfó 3-2 sobre T1 para llevarse su tercera victoria en este campeonato.\n\nAquí puedes seguir todas las novedad a través de Tweets de medios de videojuegos, periodistas y gamers ⬇️ ",
+              "id": "1523957230462111744",
+              "name": "MSI2022: RNG vence a T1 y se convierte en tricampeón del torneo 🏆"
+            }
+          }
+        ],
+        "conversation_id": "2111151807586267419",
+        "created_at": "2026-10-16T17:46:28.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T18:46:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111151807586267419"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 41,
+              "start": 30,
+              "tag": "Worlds2026"
+            }
+          ],
+          "urls": [
+            {
+              "description": "The best place to watch LoL Esports and earn rewards!",
+              "display_url": "lolesports.com/live/Worlds",
+              "end": 78,
+              "expanded_url": "https://lolesports.com/live/Worlds",
+              "start": 55,
+              "status": 200,
+              "title": "LoL Esports | Worlds",
+              "unwound_url": "https://lolesports.com/en-US/live/worlds/116893992024861908",
+              "url": "https://t.co/C2VEMG0yj0"
+            },
+            {
+              "display_url": "pic.x.com/zVm6zx66HC",
+              "end": 102,
+              "expanded_url": "https://x.com/lolesports/status/2111151807586267419/photo/1",
+              "media_key": "3_2111148584145977344",
+              "start": 79,
+              "url": "https://t.co/zVm6zx66HC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111151807586267419",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2111148584145977344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4702,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "We are now LIVE with day 2 of #Worlds2026 Play-Ins!\n\n📺 https://t.co/C2VEMG0yj0 https://t.co/zVm6zx66HC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "我不审视你 不考核你 我陪着你❤️爱人@XUEQIUxka\n退役铨@1H4teTheWorld DE BI3BXI\n有合作意向的队伍可联系邮箱1@ryq59.com\n#Worlds2026",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 94,
+                "start": 83,
+                "tag": "Worlds2026"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 47,
+                "start": 33,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2111153608981164347",
+        "name": "呆萌铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12885,
+          "following_count": 4926,
+          "like_count": 55204,
+          "listed_count": 42,
+          "media_count": 7492,
+          "tweet_count": 19122
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1867739479605489664/NsdJSu3f_bigger.jpg",
+          "description": "Riot Games",
+          "url": "https://twitter.com/riotgames",
+          "user_id": [
+            "20523846"
+          ]
+        },
+        "created_at": "2012-06-22T01:55:13.000Z",
+        "description": "Coming up next at #Worlds2026:\nKC vs MVK\nC9 vs FUR\n\nWatch on https://t.co/RwFjaL9WKY",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 29,
+                "start": 18,
+                "tag": "Worlds2026"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "lolesports.com",
+                "end": 84,
+                "expanded_url": "http://lolesports.com",
+                "start": 61,
+                "url": "https://t.co/RwFjaL9WKY"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lolesports.com",
+                "end": 23,
+                "expanded_url": "http://www.lolesports.com",
+                "start": 0,
+                "url": "https://t.co/7dbNykDdJk"
+              }
+            ]
+          }
+        },
+        "id": "614754689",
+        "is_identity_verified": false,
+        "location": "Worldwide",
+        "most_recent_tweet_id": "2111151807586267419",
+        "name": "LoL Esports",
+        "pinned_tweet_id": "2110911474801496168",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/614754689/1791212408",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107123670766239745/kTXRGZFD_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2561711,
+          "following_count": 613,
+          "like_count": 7859,
+          "listed_count": 4405,
+          "media_count": 40714,
+          "tweet_count": 77185
+        },
+        "url": "https://t.co/7dbNykDdJk",
+        "username": "lolesports",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2109103552379707728",
+    "created_at": "2026-10-12T03:48:20.000Z",
+    "display_text_range": [
+      14,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T04:48:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109491331295002964"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1649949305674018817",
+          "start": 0,
+          "username": "alinluckydog"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109491331295002964",
+    "in_reply_to_user_id": "1649949305674018817",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109103552379707728",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@alinluckydog 《付费上班》"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2109103552379707728",
+        "created_at": "2026-10-12T03:48:20.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T04:48:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109491331295002964"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1649949305674018817",
+              "start": 0,
+              "username": "alinluckydog"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109491331295002964",
+        "in_reply_to_user_id": "1649949305674018817",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109103552379707728",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@alinluckydog 《付费上班》"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1649949305674018817",
+        "conversation_id": "2109103552379707728",
+        "created_at": "2026-10-11T02:07:26.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T03:07:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109103552379707728"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109103552379707728",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 263,
+          "impression_count": 535555,
+          "like_count": 2455,
+          "quote_count": 17,
+          "reply_count": 211,
+          "retweet_count": 84
+        },
+        "reply_settings": "everyone",
+        "text": "说个事实\n\n 北京社保2026 年九月上调后，最低缴纳费用为每月 2707.44 元\n\n与此同时，北京现行法定最低工资为每月 2540元"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "我不审视你 不考核你 我陪着你❤️爱人@XUEQIUxka\n\n退役铨@1H4teTheWorld\n#Worlds2026",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 60,
+                "start": 49,
+                "tag": "Worlds2026"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 48,
+                "start": 34,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2109491331295002964",
+        "name": "呆萌铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12663,
+          "following_count": 4911,
+          "like_count": 55050,
+          "listed_count": 43,
+          "media_count": 7344,
+          "tweet_count": 18889
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-23T01:32:33.000Z",
+        "description": "民俗文化｜读史明智｜美食不负｜生活杂谈",
+        "id": "1649949305674018817",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2109488072429859041",
+        "name": "阿麒 LuckyCat",
+        "pinned_tweet_id": "2079407196769800633",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1649949305674018817/1782996602",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064349838909767680/SeiRJ5RB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4649,
+          "following_count": 3993,
+          "like_count": 2386,
+          "listed_count": 14,
+          "media_count": 2072,
+          "tweet_count": 9030
+        },
+        "url": "",
+        "username": "alinluckydog",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

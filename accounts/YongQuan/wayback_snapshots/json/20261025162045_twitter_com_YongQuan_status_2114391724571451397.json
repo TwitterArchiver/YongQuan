@@ -1,0 +1,432 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114263313286877184",
+        "3_2114263313278537728"
+      ],
+      "media_source_tweet_id": [
+        "2114263331926315064",
+        "2114263331926315064"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "conversation_id": "2114391724571451397",
+    "created_at": "2026-10-25T16:20:45.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T17:20:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114391724571451397"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1845674780416208897",
+          "start": 3,
+          "username": "magosgo"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BAqT3JoPdI",
+          "end": 76,
+          "expanded_url": "https://x.com/magosgo/status/2114263331926315064/photo/1",
+          "media_key": "3_2114263313286877184",
+          "start": 53,
+          "url": "https://t.co/BAqT3JoPdI"
+        },
+        {
+          "display_url": "pic.x.com/BAqT3JoPdI",
+          "end": 76,
+          "expanded_url": "https://x.com/magosgo/status/2114263331926315064/photo/1",
+          "media_key": "3_2114263313278537728",
+          "start": 53,
+          "url": "https://t.co/BAqT3JoPdI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114391724571451397",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114263313286877184"
+      },
+      {
+        "media_key": "3_2114263313278537728"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114263331926315064",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @magosgo: 最近刷到很多这种展示自己的推特账号来表达自己是很小众很忧郁的人，有点搞笑了哈哈 https://t.co/BAqT3JoPdI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114263313286877184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdfSBYa0AA3GsV.jpg",
+        "width": 946
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2114263313278537728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdfSBWbkAAEr_o.jpg",
+        "width": 946
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114263313286877184",
+            "3_2114263313278537728"
+          ],
+          "media_source_tweet_id": [
+            "2114263331926315064",
+            "2114263331926315064"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "conversation_id": "2114391724571451397",
+        "created_at": "2026-10-25T16:20:45.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T17:20:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114391724571451397"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1845674780416208897",
+              "start": 3,
+              "username": "magosgo"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BAqT3JoPdI",
+              "end": 76,
+              "expanded_url": "https://x.com/magosgo/status/2114263331926315064/photo/1",
+              "media_key": "3_2114263313286877184",
+              "start": 53,
+              "url": "https://t.co/BAqT3JoPdI"
+            },
+            {
+              "display_url": "pic.x.com/BAqT3JoPdI",
+              "end": 76,
+              "expanded_url": "https://x.com/magosgo/status/2114263331926315064/photo/1",
+              "media_key": "3_2114263313278537728",
+              "start": 53,
+              "url": "https://t.co/BAqT3JoPdI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114391724571451397",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114263313286877184"
+          },
+          {
+            "media_key": "3_2114263313278537728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114263331926315064",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @magosgo: 最近刷到很多这种展示自己的推特账号来表达自己是很小众很忧郁的人，有点搞笑了哈哈 https://t.co/BAqT3JoPdI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114263313286877184",
+            "3_2114263313278537728"
+          ]
+        },
+        "author_id": "1845674780416208897",
+        "conversation_id": "2114263331926315064",
+        "created_at": "2026-10-25T07:50:34.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T08:50:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114263331926315064"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BAqT3JoPdI",
+              "end": 63,
+              "expanded_url": "https://x.com/magosgo/status/2114263331926315064/photo/1",
+              "media_key": "3_2114263313286877184",
+              "start": 40,
+              "url": "https://t.co/BAqT3JoPdI"
+            },
+            {
+              "display_url": "pic.x.com/BAqT3JoPdI",
+              "end": 63,
+              "expanded_url": "https://x.com/magosgo/status/2114263331926315064/photo/1",
+              "media_key": "3_2114263313278537728",
+              "start": 40,
+              "url": "https://t.co/BAqT3JoPdI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114263331926315064",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114263313286877184"
+          },
+          {
+            "media_key": "3_2114263313278537728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 938,
+          "like_count": 39,
+          "quote_count": 3,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "最近刷到很多这种展示自己的推特账号来表达自己是很小众很忧郁的人，有点搞笑了哈哈 https://t.co/BAqT3JoPdI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "Lover❤️@XUEQIUxka\nDaily @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜Ham｜邮政｜卡粉｜休学中\n#Worlds2026 #BLGWin #KCWIN #KCORP",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 72,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 91,
+                "start": 84,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 98,
+                "start": 92,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 105,
+                "start": 99,
+                "tag": "KCORP"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 38,
+                "start": 24,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2114391724571451397",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13275,
+          "following_count": 4981,
+          "like_count": 55510,
+          "listed_count": 41,
+          "media_count": 7780,
+          "tweet_count": 19615
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-14T03:55:43.000Z",
+        "description": "已去势MTF🏳️‍⚧️会自己找糖吃的xyn🍥｜自宅警備員〜にゃー｜抑郁，解离，蔚蓝档案，柚子厨，偶尔od，喜欢喝果酒｜回关建议私讯 よろしくお願いします🐾\ncrush:@GanYuluo @ganyuluo2\n好朋友：@jyz86663912 @Lbgwanli @jinshu_0822",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 93,
+                "start": 84,
+                "username": "GanYuluo"
+              },
+              {
+                "end": 104,
+                "start": 94,
+                "username": "ganyuluo2"
+              },
+              {
+                "end": 121,
+                "start": 109,
+                "username": "jyz86663912"
+              },
+              {
+                "end": 131,
+                "start": 122,
+                "username": "Lbgwanli"
+              },
+              {
+                "end": 144,
+                "start": 132,
+                "username": "jinshu_0822"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "transnav.org/#",
+                "end": 23,
+                "expanded_url": "https://www.transnav.org/#",
+                "start": 0,
+                "url": "https://t.co/i1HGsDKVXQ"
+              }
+            ]
+          }
+        },
+        "id": "1845674780416208897",
+        "is_identity_verified": true,
+        "location": "東亞",
+        "most_recent_tweet_id": "2114317751426986133",
+        "name": "芒果西米露🍥",
+        "pinned_tweet_id": "2113900445626454045",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1845674780416208897/1791285664",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112731778947670016/UfkgvuXv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7926,
+          "following_count": 1165,
+          "like_count": 5396,
+          "listed_count": 7,
+          "media_count": 372,
+          "tweet_count": 2009
+        },
+        "url": "https://t.co/i1HGsDKVXQ",
+        "username": "magosgo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

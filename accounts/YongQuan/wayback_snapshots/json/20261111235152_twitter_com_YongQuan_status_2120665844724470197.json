@@ -1,0 +1,478 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120468417501388801",
+        "3_2120468428310155264",
+        "3_2120468440410734592"
+      ],
+      "media_source_tweet_id": [
+        "2120468449516491114",
+        "2120468449516491114",
+        "2120468449516491114"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2120665844724470197",
+    "created_at": "2026-11-11T23:51:52.000Z",
+    "display_text_range": [
+      0,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T00:51:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120665844724470197"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1886054681635704832",
+          "start": 3,
+          "username": "Manglesuki"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/bOcDF4Mrrg",
+          "end": 89,
+          "expanded_url": "https://x.com/Manglesuki/status/2120468449516491114/photo/1",
+          "media_key": "3_2120468417501388801",
+          "start": 66,
+          "url": "https://t.co/bOcDF4Mrrg"
+        },
+        {
+          "display_url": "pic.x.com/bOcDF4Mrrg",
+          "end": 89,
+          "expanded_url": "https://x.com/Manglesuki/status/2120468449516491114/photo/1",
+          "media_key": "3_2120468428310155264",
+          "start": 66,
+          "url": "https://t.co/bOcDF4Mrrg"
+        },
+        {
+          "display_url": "pic.x.com/bOcDF4Mrrg",
+          "end": 89,
+          "expanded_url": "https://x.com/Manglesuki/status/2120468449516491114/photo/1",
+          "media_key": "3_2120468440410734592",
+          "start": 66,
+          "url": "https://t.co/bOcDF4Mrrg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120665844724470197",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120468417501388801"
+      },
+      {
+        "media_key": "3_2120468428310155264"
+      },
+      {
+        "media_key": "3_2120468440410734592"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 67
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120468449516491114",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Manglesuki: 摩的司机徐师傅你掉钱眼里了？拿你亲妈换的，我老弟沐雨的遗言到你这成了付费充电才能看的视频，你妈死了 https://t.co/bOcDF4Mrrg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2264,
+        "media_key": "3_2120468417501388801",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW1qyn6a4AE9CtE.jpg",
+        "width": 1264
+      },
+      {
+        "height": 2780,
+        "media_key": "3_2120468428310155264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW1qzQLbkAADSh6.jpg",
+        "width": 1264
+      },
+      {
+        "height": 2780,
+        "media_key": "3_2120468440410734592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW1qz9QbwAANgAD.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120468417501388801",
+            "3_2120468428310155264",
+            "3_2120468440410734592"
+          ],
+          "media_source_tweet_id": [
+            "2120468449516491114",
+            "2120468449516491114",
+            "2120468449516491114"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120665844724470197",
+        "created_at": "2026-11-11T23:51:52.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T00:51:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120665844724470197"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1886054681635704832",
+              "start": 3,
+              "username": "Manglesuki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/bOcDF4Mrrg",
+              "end": 89,
+              "expanded_url": "https://x.com/Manglesuki/status/2120468449516491114/photo/1",
+              "media_key": "3_2120468417501388801",
+              "start": 66,
+              "url": "https://t.co/bOcDF4Mrrg"
+            },
+            {
+              "display_url": "pic.x.com/bOcDF4Mrrg",
+              "end": 89,
+              "expanded_url": "https://x.com/Manglesuki/status/2120468449516491114/photo/1",
+              "media_key": "3_2120468428310155264",
+              "start": 66,
+              "url": "https://t.co/bOcDF4Mrrg"
+            },
+            {
+              "display_url": "pic.x.com/bOcDF4Mrrg",
+              "end": 89,
+              "expanded_url": "https://x.com/Manglesuki/status/2120468449516491114/photo/1",
+              "media_key": "3_2120468440410734592",
+              "start": 66,
+              "url": "https://t.co/bOcDF4Mrrg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120665844724470197",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120468417501388801"
+          },
+          {
+            "media_key": "3_2120468428310155264"
+          },
+          {
+            "media_key": "3_2120468440410734592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 67
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120468449516491114",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Manglesuki: 摩的司机徐师傅你掉钱眼里了？拿你亲妈换的，我老弟沐雨的遗言到你这成了付费充电才能看的视频，你妈死了 https://t.co/bOcDF4Mrrg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120468417501388801",
+            "3_2120468428310155264",
+            "3_2120468440410734592"
+          ]
+        },
+        "author_id": "1886054681635704832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120468449516491114",
+        "created_at": "2026-11-11T10:47:29.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T11:47:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120468449516491114"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bOcDF4Mrrg",
+              "end": 73,
+              "expanded_url": "https://x.com/Manglesuki/status/2120468449516491114/photo/1",
+              "media_key": "3_2120468417501388801",
+              "start": 50,
+              "url": "https://t.co/bOcDF4Mrrg"
+            },
+            {
+              "display_url": "pic.x.com/bOcDF4Mrrg",
+              "end": 73,
+              "expanded_url": "https://x.com/Manglesuki/status/2120468449516491114/photo/1",
+              "media_key": "3_2120468428310155264",
+              "start": 50,
+              "url": "https://t.co/bOcDF4Mrrg"
+            },
+            {
+              "display_url": "pic.x.com/bOcDF4Mrrg",
+              "end": 73,
+              "expanded_url": "https://x.com/Manglesuki/status/2120468449516491114/photo/1",
+              "media_key": "3_2120468440410734592",
+              "start": 50,
+              "url": "https://t.co/bOcDF4Mrrg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120468449516491114",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120468417501388801"
+          },
+          {
+            "media_key": "3_2120468428310155264"
+          },
+          {
+            "media_key": "3_2120468440410734592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 274,
+          "impression_count": 592024,
+          "like_count": 2288,
+          "quote_count": 9,
+          "reply_count": 263,
+          "retweet_count": 67
+        },
+        "reply_settings": "everyone",
+        "text": "摩的司机徐师傅你掉钱眼里了？拿你亲妈换的，我老弟沐雨的遗言到你这成了付费充电才能看的视频，你妈死了 https://t.co/bOcDF4Mrrg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常在 @1H4teTheWorld\n一般路过Emby🏳️‍⚧️｜不是梗图bot！\n#Worlds2026 #BLGWin #iGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 72,
+                "start": 61,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 80,
+                "start": 73,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 87,
+                "start": 81,
+                "tag": "iGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2120665844724470197",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2119004737848709144",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13667,
+          "following_count": 5012,
+          "like_count": 56785,
+          "listed_count": 39,
+          "media_count": 8315,
+          "tweet_count": 20516
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-02T14:11:02.000Z",
+        "description": "我是Onyxx/小鸮｜ENTP｜女生｜泛性恋｜药物百科wiki主@yaowubaike｜鸦鸦叫Gavin｜边缘型BPD｜DJ/调酒师/王者代练/底层画画的/coser/🏍️凯越525X｜171cm/51kg｜请找我玩！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 32,
+                "username": "yaowubaike"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yaowubaike.ca",
+                "end": 23,
+                "expanded_url": "https://yaowubaike.ca/",
+                "start": 0,
+                "url": "https://t.co/iv2t87QHvr"
+              }
+            ]
+          }
+        },
+        "id": "1886054681635704832",
+        "is_identity_verified": false,
+        "location": "Night city",
+        "most_recent_tweet_id": "2120595362738241569",
+        "name": "OnyxxOwl",
+        "pinned_tweet_id": "2024365569395642508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1886054681635704832/1784149743",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102001327647973376/wuZgpELz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1057,
+          "following_count": 116,
+          "like_count": 888,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 688
+        },
+        "url": "https://t.co/iv2t87QHvr",
+        "username": "Manglesuki",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

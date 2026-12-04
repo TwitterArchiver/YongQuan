@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109284221650935808"
+      ],
+      "media_source_tweet_id": [
+        "2109284262604153217"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "conversation_id": "2109308474803069366",
+    "created_at": "2026-10-11T15:41:44.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T16:41:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109308474803069366"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1597201653463191552",
+          "start": 3,
+          "username": "G2VALORANT"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/QGbb8XuRSA",
+          "end": 39,
+          "expanded_url": "https://x.com/G2VALORANT/status/2109284262604153217/photo/1",
+          "media_key": "3_2109284221650935808",
+          "start": 16,
+          "url": "https://t.co/QGbb8XuRSA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109308474803069366",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2109284221650935808"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 122
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109284262604153217",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @G2VALORANT: https://t.co/QGbb8XuRSA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 732,
+        "media_key": "3_2109284221650935808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWu0vnXIAA4ITz.jpg",
+        "width": 1721
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109284221650935808"
+          ],
+          "media_source_tweet_id": [
+            "2109284262604153217"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "conversation_id": "2109308474803069366",
+        "created_at": "2026-10-11T15:41:44.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T16:41:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109308474803069366"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1597201653463191552",
+              "start": 3,
+              "username": "G2VALORANT"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QGbb8XuRSA",
+              "end": 39,
+              "expanded_url": "https://x.com/G2VALORANT/status/2109284262604153217/photo/1",
+              "media_key": "3_2109284221650935808",
+              "start": 16,
+              "url": "https://t.co/QGbb8XuRSA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109308474803069366",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2109284221650935808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 122
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109284262604153217",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @G2VALORANT: https://t.co/QGbb8XuRSA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109284221650935808"
+          ]
+        },
+        "author_id": "1597201653463191552",
+        "conversation_id": "2109284262604153217",
+        "created_at": "2026-10-11T14:05:31.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:05:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109284262604153217"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QGbb8XuRSA",
+              "end": 23,
+              "expanded_url": "https://x.com/G2VALORANT/status/2109284262604153217/photo/1",
+              "media_key": "3_2109284221650935808",
+              "start": 0,
+              "url": "https://t.co/QGbb8XuRSA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109284262604153217",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2109284221650935808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 29023,
+          "like_count": 1793,
+          "quote_count": 49,
+          "reply_count": 36,
+          "retweet_count": 122
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/QGbb8XuRSA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "我不审视你 不考核你 我陪着你❤️@XUEQIUxka\n\n呆萌铨@1H4teTheWorld",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 27,
+                "start": 17,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 46,
+                "start": 32,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2109308474803069366",
+        "name": "呆萌铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12666,
+          "following_count": 4912,
+          "like_count": 55019,
+          "listed_count": 43,
+          "media_count": 7329,
+          "tweet_count": 18867
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2070212777734725632/z39ICAuS_bigger.jpg",
+          "description": "G2 Esports",
+          "url": "https://twitter.com/G2esports",
+          "user_id": [
+            "1124722303"
+          ]
+        },
+        "created_at": "2022-11-28T12:12:43.000Z",
+        "description": "鸡兔瓦队的家 #G2ARMY",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 14,
+                "start": 7,
+                "tag": "G2ARMY"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/g2esports",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/g2esports",
+                "start": 0,
+                "url": "https://t.co/xJK4JTMx4B"
+              }
+            ]
+          }
+        },
+        "id": "1597201653463191552",
+        "is_identity_verified": false,
+        "location": "上海",
+        "most_recent_tweet_id": "2109301056593137775",
+        "name": "G2 VALORANT (Ji Tu)",
+        "pinned_tweet_id": "2102813011429769294",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1597201653463191552/1791644813",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102814906667958272/7oaTAyAf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 94375,
+          "following_count": 82,
+          "like_count": 14832,
+          "listed_count": 133,
+          "media_count": 9645,
+          "tweet_count": 22327
+        },
+        "url": "https://t.co/xJK4JTMx4B",
+        "username": "G2VALORANT",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

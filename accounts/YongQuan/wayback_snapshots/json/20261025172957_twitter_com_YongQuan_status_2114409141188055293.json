@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2114409141188055293",
+    "created_at": "2026-10-25T17:29:57.000Z",
+    "display_text_range": [
+      0,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T18:29:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114409141188055293"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "49079131",
+          "start": 3,
+          "username": "ericat_lol"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114409141188055293",
+    "lang": "ht",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114409068395667760",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ericat_lol: TheShy é o GOAT"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2114409141188055293",
+        "created_at": "2026-10-25T17:29:57.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T18:29:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114409141188055293"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "49079131",
+              "start": 3,
+              "username": "ericat_lol"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114409141188055293",
+        "lang": "ht",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114409068395667760",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ericat_lol: TheShy é o GOAT"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "49079131",
+        "conversation_id": "2114409068395667760",
+        "created_at": "2026-10-25T17:29:40.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T18:29:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114409068395667760"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114409068395667760",
+        "lang": "ht",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 51,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "TheShy é o GOAT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "Lover❤️@XUEQIUxka\nDaily @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜Ham｜邮政｜卡粉｜休学中\n#Worlds2026 #BLGWin #KCWIN #KCORP",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 72,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 91,
+                "start": 84,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 98,
+                "start": 92,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 105,
+                "start": 99,
+                "tag": "KCORP"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 38,
+                "start": 24,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2114409141188055293",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13275,
+          "following_count": 4982,
+          "like_count": 55584,
+          "listed_count": 41,
+          "media_count": 7781,
+          "tweet_count": 19625
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1973419652345671680/Gwjy7c-Y_bigger.png",
+          "description": "Mais Esports",
+          "url": "https://twitter.com/maisesportsbr",
+          "user_id": [
+            "3643068928"
+          ]
+        },
+        "created_at": "2009-06-20T18:41:01.000Z",
+        "description": "Owner @maisesportsbr; Business: eric@maisesports.com.br Instagram: https://t.co/xOLHTHVfEc",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 6,
+                "username": "maisesportsbr"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "instagram.com/ericat_lol",
+                "end": 90,
+                "expanded_url": "http://instagram.com/ericat_lol",
+                "start": 67,
+                "url": "https://t.co/xOLHTHVfEc"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "twitch.tv/ericatlol",
+                "end": 23,
+                "expanded_url": "http://twitch.tv/ericatlol",
+                "start": 0,
+                "url": "https://t.co/kf2doJBBaw"
+              }
+            ]
+          }
+        },
+        "id": "49079131",
+        "is_identity_verified": false,
+        "location": "Belo Horizonte, Brasil",
+        "most_recent_tweet_id": "2114409068395667760",
+        "name": "Eric Teixeira 🦊",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/49079131/1757681766",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1876264815775100928/hWpaw_v6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 118171,
+          "following_count": 5567,
+          "like_count": 196868,
+          "listed_count": 235,
+          "media_count": 16563,
+          "tweet_count": 159182
+        },
+        "url": "https://t.co/kf2doJBBaw",
+        "username": "ericat_lol",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

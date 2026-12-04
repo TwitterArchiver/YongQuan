@@ -1,0 +1,487 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2111420872216981504"
+      ],
+      "media_source_tweet_id": [
+        "2111420975220691181"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2111502274216558802",
+    "created_at": "2026-10-17T16:59:06.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T17:59:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111502274216558802"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1002867314570813440",
+          "start": 3,
+          "username": "namisylee"
+        },
+        {
+          "end": 76,
+          "id": "2550658262",
+          "start": 68,
+          "username": "Nymaera"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/0aB0EdvvNt",
+          "end": 107,
+          "expanded_url": "https://x.com/namisylee/status/2111420975220691181/video/1",
+          "media_key": "13_2111420872216981504",
+          "start": 84,
+          "url": "https://t.co/0aB0EdvvNt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111502274216558802",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2111420872216981504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 86
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111420975220691181",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @namisylee: no but why is demacia cup soundtrack so BANGER?\n\nvia @Nymaera stream https://t.co/0aB0EdvvNt"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 28019,
+        "height": 1080,
+        "media_key": "13_2111420872216981504",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111420872216981504/img/S46BDN8no4gOVLYC.jpg",
+        "public_metrics": {
+          "view_count": 11369
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111420872216981504/vid/avc1/480x270/a_Iq7GUN6ER2OQDL.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111420872216981504/vid/avc1/640x360/DaHlHNnTfg8u7vx-.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111420872216981504/vid/avc1/1280x720/pdmgSIH6U1M6CRp0.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111420872216981504/pl/fDl54RffhKeygu6N.m3u8?tag=14&v=468"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111420872216981504"
+          ],
+          "media_source_tweet_id": [
+            "2111420975220691181"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111502274216558802",
+        "created_at": "2026-10-17T16:59:06.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:59:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111502274216558802"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1002867314570813440",
+              "start": 3,
+              "username": "namisylee"
+            },
+            {
+              "end": 76,
+              "id": "2550658262",
+              "start": 68,
+              "username": "Nymaera"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0aB0EdvvNt",
+              "end": 107,
+              "expanded_url": "https://x.com/namisylee/status/2111420975220691181/video/1",
+              "media_key": "13_2111420872216981504",
+              "start": 84,
+              "url": "https://t.co/0aB0EdvvNt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111502274216558802",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2111420872216981504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 86
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111420975220691181",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @namisylee: no but why is demacia cup soundtrack so BANGER?\n\nvia @Nymaera stream https://t.co/0aB0EdvvNt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111420872216981504"
+          ]
+        },
+        "author_id": "1002867314570813440",
+        "conversation_id": "2111420975220691181",
+        "created_at": "2026-10-17T11:36:03.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T12:36:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111420975220691181"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 61,
+              "id": "2550658262",
+              "start": 53,
+              "username": "Nymaera"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0aB0EdvvNt",
+              "end": 92,
+              "expanded_url": "https://x.com/namisylee/status/2111420975220691181/video/1",
+              "media_key": "13_2111420872216981504",
+              "start": 69,
+              "url": "https://t.co/0aB0EdvvNt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111420975220691181",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2111420872216981504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 100,
+          "impression_count": 19771,
+          "like_count": 723,
+          "quote_count": 7,
+          "reply_count": 7,
+          "retweet_count": 86
+        },
+        "reply_settings": "everyone",
+        "text": "no but why is demacia cup soundtrack so BANGER?\n\nvia @Nymaera stream https://t.co/0aB0EdvvNt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "我不审视你 不考核你 我陪着你❤️爱人@XUEQIUxka\n退役铨@1H4teTheWorld DE BI3BXI\n有合作意向的队伍可联系邮箱1@ryq59.com\n#Worlds2026",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 94,
+                "start": 83,
+                "tag": "Worlds2026"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 47,
+                "start": 33,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2111502274216558802",
+        "name": "呆萌铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12887,
+          "following_count": 4923,
+          "like_count": 55248,
+          "listed_count": 42,
+          "media_count": 7524,
+          "tweet_count": 19176
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-06-02T10:59:34.000Z",
+        "description": "i translate stuff in 🇫🇷🇨🇳🇺🇸 and I cover the LPL\n\nTES20 JDG23 and BLG\n\n diamond akali otp \n\n@raph_jp3 ♡",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 100,
+                "start": 91,
+                "username": "raph_jp3"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/namisylee?utm_…",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/namisylee?utm_source=linktree_admin_share",
+                "start": 0,
+                "url": "https://t.co/W9pzKzqblE"
+              }
+            ]
+          }
+        },
+        "id": "1002867314570813440",
+        "is_identity_verified": false,
+        "location": "knight",
+        "most_recent_tweet_id": "2111451286541344980",
+        "name": "nami9z",
+        "pinned_tweet_id": "1921899614795346197",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1002867314570813440/1779958487",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089492199180222465/VmiPno1p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2966,
+          "following_count": 376,
+          "like_count": 85063,
+          "listed_count": 7,
+          "media_count": 2371,
+          "tweet_count": 16348
+        },
+        "url": "https://t.co/W9pzKzqblE",
+        "username": "namisylee",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-06-06T18:14:04.000Z",
+        "description": "LJL Unicorn | ex-#LEC & LPL Caster | Ahri OTP (please build Mejai’s) | @Twitch Partner https://t.co/gZue3D9tGi \n📧Enquiries: alexhapgood.nym@gmail.com",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 21,
+                "start": 17,
+                "tag": "LEC"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 78,
+                "start": 71,
+                "username": "Twitch"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "twitch.tv/nymaera",
+                "end": 110,
+                "expanded_url": "http://twitch.tv/nymaera",
+                "start": 87,
+                "url": "https://t.co/gZue3D9tGi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/nymaera",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/nymaera",
+                "start": 0,
+                "url": "https://t.co/VmlFLKo8L2"
+              }
+            ]
+          }
+        },
+        "id": "2550658262",
+        "is_identity_verified": false,
+        "location": "Berlin & London",
+        "most_recent_tweet_id": "2111421095425331248",
+        "name": "Alex ‘Nymaera’ Hapgood",
+        "pinned_tweet_id": "2009675814581997800",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2550658262/1656157281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1622226199761018882/CKQjGKlf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11140,
+          "following_count": 1033,
+          "like_count": 319202,
+          "listed_count": 58,
+          "media_count": 3277,
+          "tweet_count": 27727
+        },
+        "url": "https://t.co/VmlFLKo8L2",
+        "username": "Nymaera",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

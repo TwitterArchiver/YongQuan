@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118047312618594304"
+      ],
+      "media_source_tweet_id": [
+        "2118334013593059659"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "conversation_id": "2118388161692958794",
+    "created_at": "2026-11-05T17:01:10.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T18:01:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118388161692958794"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1465701247021838341",
+          "start": 3,
+          "username": "show5560"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/TWHS5G5The",
+          "end": 55,
+          "expanded_url": "https://x.com/show5560/status/2118334013593059659/photo/1",
+          "media_key": "3_2118047312618594304",
+          "start": 32,
+          "url": "https://t.co/TWHS5G5The"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118388161692958794",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118047312618594304"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118334013593059659",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @show5560: 一时间不知道这到底是好人还是坏人了 https://t.co/TWHS5G5The"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 787,
+        "media_key": "3_2118047312618594304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWTQzxYaIAA5dG1.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118047312618594304"
+          ],
+          "media_source_tweet_id": [
+            "2118334013593059659"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "conversation_id": "2118388161692958794",
+        "created_at": "2026-11-05T17:01:10.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T18:01:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118388161692958794"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1465701247021838341",
+              "start": 3,
+              "username": "show5560"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TWHS5G5The",
+              "end": 55,
+              "expanded_url": "https://x.com/show5560/status/2118334013593059659/photo/1",
+              "media_key": "3_2118047312618594304",
+              "start": 32,
+              "url": "https://t.co/TWHS5G5The"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118388161692958794",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118047312618594304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118334013593059659",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @show5560: 一时间不知道这到底是好人还是坏人了 https://t.co/TWHS5G5The"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118047312618594304"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "conversation_id": "2118334013593059659",
+        "created_at": "2026-11-05T13:26:00.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:26:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118334013593059659"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TWHS5G5The",
+              "end": 41,
+              "expanded_url": "https://x.com/show5560/status/2118334013593059659/photo/1",
+              "media_key": "3_2118047312618594304",
+              "start": 18,
+              "url": "https://t.co/TWHS5G5The"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118334013593059659",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118047312618594304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 748,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "一时间不知道这到底是好人还是坏人了 https://t.co/TWHS5G5The"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常在 @1H4teTheWorld 雪析 @Starxi114514\n性别是non-binary🏳️‍⚧️｜不是梗图bot！\n#Worlds2026 #BLGWin #iGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 94,
+                "start": 83,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 102,
+                "start": 95,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 109,
+                "start": 103,
+                "tag": "iGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "1H4teTheWorld"
+              },
+              {
+                "end": 54,
+                "start": 41,
+                "username": "Starxi114514"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2118388176301719826",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13554,
+          "following_count": 4994,
+          "like_count": 56278,
+          "listed_count": 38,
+          "media_count": 8132,
+          "tweet_count": 20213
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118377551861047612",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9764,
+          "following_count": 1731,
+          "like_count": 40810,
+          "listed_count": 20,
+          "media_count": 5219,
+          "tweet_count": 19609
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

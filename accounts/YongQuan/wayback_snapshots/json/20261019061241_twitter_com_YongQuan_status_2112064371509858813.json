@@ -1,0 +1,418 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111729707939172353",
+        "3_2111729707934949376"
+      ],
+      "media_source_tweet_id": [
+        "2111730807522169259",
+        "2111730807522169259"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "conversation_id": "2112064371509858813",
+    "created_at": "2026-10-19T06:12:41.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T07:12:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112064371509858813"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 36,
+          "start": 25,
+          "tag": "Worlds2026"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "749159597118623744",
+          "start": 3,
+          "username": "confuxun"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/oBnY3E7Mnt",
+          "end": 66,
+          "expanded_url": "https://x.com/confuxun/status/2111730807522169259/photo/1",
+          "media_key": "3_2111729707939172353",
+          "start": 43,
+          "url": "https://t.co/oBnY3E7Mnt"
+        },
+        {
+          "display_url": "pic.x.com/oBnY3E7Mnt",
+          "end": 66,
+          "expanded_url": "https://x.com/confuxun/status/2111730807522169259/photo/1",
+          "media_key": "3_2111729707934949376",
+          "start": 43,
+          "url": "https://t.co/oBnY3E7Mnt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112064371509858813",
+    "lang": "in",
+    "media_metadata": [
+      {
+        "media_key": "3_2111729707939172353"
+      },
+      {
+        "media_key": "3_2111729707934949376"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111730807522169259",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @confuxun: BLG off to #Worlds2026 ✈️ 🇺🇸 https://t.co/oBnY3E7Mnt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1366,
+        "media_key": "3_2111729707939172353",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5e-x9akAEGvT0.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1366,
+        "media_key": "3_2111729707934949376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5e-x8aIAAP2DZ.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111729707939172353",
+            "3_2111729707934949376"
+          ],
+          "media_source_tweet_id": [
+            "2111730807522169259",
+            "2111730807522169259"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "conversation_id": "2112064371509858813",
+        "created_at": "2026-10-19T06:12:41.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T07:12:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112064371509858813"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 36,
+              "start": 25,
+              "tag": "Worlds2026"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "749159597118623744",
+              "start": 3,
+              "username": "confuxun"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oBnY3E7Mnt",
+              "end": 66,
+              "expanded_url": "https://x.com/confuxun/status/2111730807522169259/photo/1",
+              "media_key": "3_2111729707939172353",
+              "start": 43,
+              "url": "https://t.co/oBnY3E7Mnt"
+            },
+            {
+              "display_url": "pic.x.com/oBnY3E7Mnt",
+              "end": 66,
+              "expanded_url": "https://x.com/confuxun/status/2111730807522169259/photo/1",
+              "media_key": "3_2111729707934949376",
+              "start": 43,
+              "url": "https://t.co/oBnY3E7Mnt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112064371509858813",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "3_2111729707939172353"
+          },
+          {
+            "media_key": "3_2111729707934949376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111730807522169259",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @confuxun: BLG off to #Worlds2026 ✈️ 🇺🇸 https://t.co/oBnY3E7Mnt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111729707939172353",
+            "3_2111729707934949376"
+          ]
+        },
+        "author_id": "749159597118623744",
+        "conversation_id": "2111730807522169259",
+        "created_at": "2026-10-18T08:07:13.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T09:02:53.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111729717313487338",
+          "2111730807522169259"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 11,
+              "tag": "Worlds2026"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oBnY3E7Mnt",
+              "end": 52,
+              "expanded_url": "https://x.com/confuxun/status/2111730807522169259/photo/1",
+              "media_key": "3_2111729707939172353",
+              "start": 29,
+              "url": "https://t.co/oBnY3E7Mnt"
+            },
+            {
+              "display_url": "pic.x.com/oBnY3E7Mnt",
+              "end": 52,
+              "expanded_url": "https://x.com/confuxun/status/2111730807522169259/photo/1",
+              "media_key": "3_2111729707934949376",
+              "start": 29,
+              "url": "https://t.co/oBnY3E7Mnt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111730807522169259",
+        "lang": "in",
+        "media_metadata": [
+          {
+            "media_key": "3_2111729707939172353"
+          },
+          {
+            "media_key": "3_2111729707934949376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 5231,
+          "like_count": 132,
+          "quote_count": 5,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "BLG off to #Worlds2026 ✈️ 🇺🇸 https://t.co/oBnY3E7Mnt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "我不审视你 不考核你 我陪着你❤️爱人@XUEQIUxka\n日常铨@1H4teTheWorld DE BI3BXI\n有合作意向的队伍可联系邮箱1@ryq59.com\n#Worlds2026 #KCWIN #KCORP",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 94,
+                "start": 83,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 101,
+                "start": 95,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 108,
+                "start": 102,
+                "tag": "KCORP"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 47,
+                "start": 33,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2112064371509858813",
+        "name": "呆萌铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12932,
+          "following_count": 4933,
+          "like_count": 55337,
+          "listed_count": 41,
+          "media_count": 7578,
+          "tweet_count": 19257
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-02T08:35:41.000Z",
+        "description": "never lose your silly and whimsy ✨ for LPL's resident sunshine and BLG's happy pill 彭立勋 #Xun🐤🏆",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 92,
+                "start": 88,
+                "tag": "Xun"
+              }
+            ]
+          }
+        },
+        "id": "749159597118623744",
+        "is_identity_verified": false,
+        "location": "事缓则圆 🍀  我的勇气始终比困难多一点 ✨",
+        "most_recent_tweet_id": "2112051208802500779",
+        "name": "Tenten 🐥🏆",
+        "pinned_tweet_id": "1890324175446745461",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/749159597118623744/1791163965",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096945360266813440/36K91GZq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11728,
+          "following_count": 390,
+          "like_count": 61442,
+          "listed_count": 1,
+          "media_count": 39405,
+          "tweet_count": 110056
+        },
+        "url": "",
+        "username": "confuxun",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

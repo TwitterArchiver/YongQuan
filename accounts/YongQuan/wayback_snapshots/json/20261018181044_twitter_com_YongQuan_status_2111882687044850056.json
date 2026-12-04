@@ -1,0 +1,591 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111825998840827904",
+        "3_2111825998819762176",
+        "3_2111825998849114112",
+        "3_2111825998836551680"
+      ],
+      "media_source_tweet_id": [
+        "2111826003299344725",
+        "2111826003299344725",
+        "2111826003299344725",
+        "2111826003299344725"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "conversation_id": "2111882687044850056",
+    "created_at": "2026-10-18T18:10:44.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T19:10:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111882687044850056"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1113112011775397888",
+          "start": 3,
+          "username": "millietxt"
+        },
+        {
+          "end": 32,
+          "id": "1100825469853696000",
+          "start": 23,
+          "username": "100T_VAL"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UmjW1BMTMC",
+          "end": 76,
+          "expanded_url": "https://x.com/millietxt/status/2111826003299344725/photo/1",
+          "media_key": "3_2111825998840827904",
+          "start": 53,
+          "url": "https://t.co/UmjW1BMTMC"
+        },
+        {
+          "display_url": "pic.x.com/UmjW1BMTMC",
+          "end": 76,
+          "expanded_url": "https://x.com/millietxt/status/2111826003299344725/photo/1",
+          "media_key": "3_2111825998819762176",
+          "start": 53,
+          "url": "https://t.co/UmjW1BMTMC"
+        },
+        {
+          "display_url": "pic.x.com/UmjW1BMTMC",
+          "end": 76,
+          "expanded_url": "https://x.com/millietxt/status/2111826003299344725/photo/1",
+          "media_key": "3_2111825998849114112",
+          "start": 53,
+          "url": "https://t.co/UmjW1BMTMC"
+        },
+        {
+          "display_url": "pic.x.com/UmjW1BMTMC",
+          "end": 76,
+          "expanded_url": "https://x.com/millietxt/status/2111826003299344725/photo/1",
+          "media_key": "3_2111825998836551680",
+          "start": 53,
+          "url": "https://t.co/UmjW1BMTMC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111882687044850056",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2111825998840827904"
+      },
+      {
+        "media_key": "3_2111825998819762176"
+      },
+      {
+        "media_key": "3_2111825998849114112"
+      },
+      {
+        "media_key": "3_2111825998836551680"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111826003299344725",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @millietxt: thank u @100T_VAL, see u next year :D https://t.co/UmjW1BMTMC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1076,
+        "media_key": "3_2111825998840827904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU62jphXkAAWwts.jpg",
+        "width": 628
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2111825998819762176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU62jpcWIAAyrtt.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111825998849114112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU62jpjWAAA0m45.jpg",
+        "width": 1536
+      },
+      {
+        "height": 278,
+        "media_key": "3_2111825998836551680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU62jpgWUAAtsLN.jpg",
+        "width": 488
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111825998840827904",
+            "3_2111825998819762176",
+            "3_2111825998849114112",
+            "3_2111825998836551680"
+          ],
+          "media_source_tweet_id": [
+            "2111826003299344725",
+            "2111826003299344725",
+            "2111826003299344725",
+            "2111826003299344725"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "conversation_id": "2111882687044850056",
+        "created_at": "2026-10-18T18:10:44.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T19:10:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111882687044850056"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1113112011775397888",
+              "start": 3,
+              "username": "millietxt"
+            },
+            {
+              "end": 32,
+              "id": "1100825469853696000",
+              "start": 23,
+              "username": "100T_VAL"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UmjW1BMTMC",
+              "end": 76,
+              "expanded_url": "https://x.com/millietxt/status/2111826003299344725/photo/1",
+              "media_key": "3_2111825998840827904",
+              "start": 53,
+              "url": "https://t.co/UmjW1BMTMC"
+            },
+            {
+              "display_url": "pic.x.com/UmjW1BMTMC",
+              "end": 76,
+              "expanded_url": "https://x.com/millietxt/status/2111826003299344725/photo/1",
+              "media_key": "3_2111825998819762176",
+              "start": 53,
+              "url": "https://t.co/UmjW1BMTMC"
+            },
+            {
+              "display_url": "pic.x.com/UmjW1BMTMC",
+              "end": 76,
+              "expanded_url": "https://x.com/millietxt/status/2111826003299344725/photo/1",
+              "media_key": "3_2111825998849114112",
+              "start": 53,
+              "url": "https://t.co/UmjW1BMTMC"
+            },
+            {
+              "display_url": "pic.x.com/UmjW1BMTMC",
+              "end": 76,
+              "expanded_url": "https://x.com/millietxt/status/2111826003299344725/photo/1",
+              "media_key": "3_2111825998836551680",
+              "start": 53,
+              "url": "https://t.co/UmjW1BMTMC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111882687044850056",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2111825998840827904"
+          },
+          {
+            "media_key": "3_2111825998819762176"
+          },
+          {
+            "media_key": "3_2111825998849114112"
+          },
+          {
+            "media_key": "3_2111825998836551680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111826003299344725",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @millietxt: thank u @100T_VAL, see u next year :D https://t.co/UmjW1BMTMC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111825998840827904",
+            "3_2111825998819762176",
+            "3_2111825998849114112",
+            "3_2111825998836551680"
+          ]
+        },
+        "author_id": "1113112011775397888",
+        "conversation_id": "2111826003299344725",
+        "created_at": "2026-10-18T14:25:29.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T15:25:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111826003299344725"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1100825469853696000",
+              "start": 8,
+              "username": "100T_VAL"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UmjW1BMTMC",
+              "end": 61,
+              "expanded_url": "https://x.com/millietxt/status/2111826003299344725/photo/1",
+              "media_key": "3_2111825998840827904",
+              "start": 38,
+              "url": "https://t.co/UmjW1BMTMC"
+            },
+            {
+              "display_url": "pic.x.com/UmjW1BMTMC",
+              "end": 61,
+              "expanded_url": "https://x.com/millietxt/status/2111826003299344725/photo/1",
+              "media_key": "3_2111825998819762176",
+              "start": 38,
+              "url": "https://t.co/UmjW1BMTMC"
+            },
+            {
+              "display_url": "pic.x.com/UmjW1BMTMC",
+              "end": 61,
+              "expanded_url": "https://x.com/millietxt/status/2111826003299344725/photo/1",
+              "media_key": "3_2111825998849114112",
+              "start": 38,
+              "url": "https://t.co/UmjW1BMTMC"
+            },
+            {
+              "display_url": "pic.x.com/UmjW1BMTMC",
+              "end": 61,
+              "expanded_url": "https://x.com/millietxt/status/2111826003299344725/photo/1",
+              "media_key": "3_2111825998836551680",
+              "start": 38,
+              "url": "https://t.co/UmjW1BMTMC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111826003299344725",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2111825998840827904"
+          },
+          {
+            "media_key": "3_2111825998819762176"
+          },
+          {
+            "media_key": "3_2111825998849114112"
+          },
+          {
+            "media_key": "3_2111825998836551680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1665,
+          "like_count": 112,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "thank u @100T_VAL, see u next year :D https://t.co/UmjW1BMTMC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "我不审视你 不考核你 我陪着你❤️爱人@XUEQIUxka\n日常铨@1H4teTheWorld DE BI3BXI\n有合作意向的队伍可联系邮箱1@ryq59.com\n#Worlds2026 #KCWIN #KCORP",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 94,
+                "start": 83,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 101,
+                "start": 95,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 108,
+                "start": 102,
+                "tag": "KCORP"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 47,
+                "start": 33,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2111882687044850056",
+        "name": "呆萌铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12921,
+          "following_count": 4926,
+          "like_count": 55303,
+          "listed_count": 41,
+          "media_count": 7560,
+          "tweet_count": 19233
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-04-02T16:12:39.000Z",
+        "description": "o_O 🇬🇧🇺🇸 | she/they | @lcs_fanart | banner @aaaaangel0w0",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 22,
+                "username": "lcs_fanart"
+              },
+              {
+                "end": 56,
+                "start": 43,
+                "username": "aaaaangel0w0"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "crayf1sh.carrd.co",
+                "end": 23,
+                "expanded_url": "https://crayf1sh.carrd.co/",
+                "start": 0,
+                "url": "https://t.co/fD6mEg2WGU"
+              }
+            ]
+          }
+        },
+        "id": "1113112011775397888",
+        "is_identity_verified": false,
+        "location": "23",
+        "most_recent_tweet_id": "2111870603456393338",
+        "name": "crayfish",
+        "pinned_tweet_id": "1741320397969043927",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1113112011775397888/1776520370",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039591296508309504/fcnpU2fe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1241,
+          "following_count": 861,
+          "like_count": 176128,
+          "listed_count": 9,
+          "media_count": 26405,
+          "tweet_count": 138337
+        },
+        "url": "https://t.co/fD6mEg2WGU",
+        "username": "millietxt",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2023513727728054278/LnIut8FW_bigger.jpg",
+          "description": "100 Thieves",
+          "url": "https://twitter.com/100Thieves",
+          "user_id": [
+            "720303639277928448"
+          ]
+        },
+        "created_at": "2019-02-27T18:30:19.000Z",
+        "description": "The home of @100Thieves VALORANT. VCT Americas Stage 2 & EWC 2026 Champions 🏆 #100T #100TWIN",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 78,
+                "tag": "100T"
+              },
+              {
+                "end": 92,
+                "start": 84,
+                "tag": "100TWIN"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 23,
+                "start": 12,
+                "username": "100Thieves"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "100Thieves.com",
+                "end": 23,
+                "expanded_url": "http://100Thieves.com",
+                "start": 0,
+                "url": "https://t.co/jaLItM13XU"
+              }
+            ]
+          }
+        },
+        "id": "1100825469853696000",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2111826010379555019",
+        "name": "100 Thieves VALORANT",
+        "pinned_tweet_id": "2111415712648683711",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1100825469853696000/1788983321",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082943739107127296/UrGBbvjp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 221697,
+          "following_count": 70,
+          "like_count": 15913,
+          "listed_count": 474,
+          "media_count": 5640,
+          "tweet_count": 10604
+        },
+        "url": "https://t.co/jaLItM13XU",
+        "username": "100T_VAL",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

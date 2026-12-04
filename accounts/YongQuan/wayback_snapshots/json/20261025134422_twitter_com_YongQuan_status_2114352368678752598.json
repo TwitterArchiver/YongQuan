@@ -1,0 +1,562 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Food",
+          "id": "825047692124442624",
+          "name": "Food"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Conversation about eating",
+          "id": "1006277774384828416",
+          "name": "Food experience"
+        }
+      }
+    ],
+    "conversation_id": "2114352368678752598",
+    "created_at": "2026-10-25T13:44:22.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T14:44:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114352368678752598"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2537825904",
+          "start": 3,
+          "username": "JakeSucky"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114352368678752598",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 128
+    },
+    "referenced_tweets": [
+      {
+        "id": "1974492068199440420",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @JakeSucky: \"When you're eating your dinner tonight, you better know we're ready. When you're watching our vods, you better know we're g…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 26700,
+        "height": 1080,
+        "media_key": "13_1974491712350482432",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/1974491712350482432/img/GJ2vu_YIbZFmHyMo.jpg",
+        "public_metrics": {
+          "view_count": 96541
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1974491712350482432/vid/avc1/1920x1080/KFN5BKW_MBckjxu_.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1974491712350482432/vid/avc1/1280x720/dgDdsOVyZUAbqvDa.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1974491712350482432/vid/avc1/480x270/qy0TleC5EXOrwtAm.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/1974491712350482432/vid/avc1/640x360/MeXwjcB0zfonIc8e.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/1974491712350482432/pl/ZnPcgDusKxyJFoMM.m3u8?v=ed6"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Food",
+              "id": "825047692124442624",
+              "name": "Food"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Conversation about eating",
+              "id": "1006277774384828416",
+              "name": "Food experience"
+            }
+          }
+        ],
+        "conversation_id": "2114352368678752598",
+        "created_at": "2026-10-25T13:44:22.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T14:44:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114352368678752598"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2537825904",
+              "start": 3,
+              "username": "JakeSucky"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114352368678752598",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 128
+        },
+        "referenced_tweets": [
+          {
+            "id": "1974492068199440420",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @JakeSucky: \"When you're eating your dinner tonight, you better know we're ready. When you're watching our vods, you better know we're g…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_1974491712350482432"
+          ]
+        },
+        "author_id": "2537825904",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Food",
+              "id": "825047692124442624",
+              "name": "Food"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Conversation about eating",
+              "id": "1006277774384828416",
+              "name": "Food experience"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544337360801792",
+              "name": "Esports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Fnatic (eSports)",
+              "id": "871532956644368384",
+              "name": "Fnatic "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1272667111932878848",
+              "name": "Esports teams"
+            }
+          },
+          {
+            "domain": {
+              "description": "An electronic sports team like Optic Gaming",
+              "id": "137",
+              "name": "Esports Team"
+            },
+            "entity": {
+              "description": "Fnatic (eSports)",
+              "id": "871532956644368384",
+              "name": "Fnatic "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1237760060828213249",
+              "name": "Olympics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Paris 2024 Summer Olympics ",
+              "id": "1667298425749028864",
+              "name": "Paris 2024 Summer Olympics"
+            }
+          }
+        ],
+        "conversation_id": "1974492068199440420",
+        "created_at": "2025-10-04T15:09:28.000Z",
+        "display_text_range": [
+          0,
+          279
+        ],
+        "edit_controls": {
+          "editable_until": "2025-10-04T16:09:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "1974492068199440420"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rkXbilEXLh",
+              "end": 303,
+              "expanded_url": "https://x.com/JakeSucky/status/1974492068199440420/video/1",
+              "media_key": "13_1974491712350482432",
+              "start": 280,
+              "url": "https://t.co/rkXbilEXLh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1974492068199440420",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_1974491712350482432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 157,
+          "impression_count": 240443,
+          "like_count": 3536,
+          "quote_count": 33,
+          "reply_count": 35,
+          "retweet_count": 128
+        },
+        "reply_settings": "everyone",
+        "text": "\"When you're eating your dinner tonight, you better know we're ready. When you're watching our vods, you better know we're gunna be ready, and when you're in bed having nightmares about us, you know we're gunna be ready\"\n\nFnatic Boaster has a message for NRG and the Paris crowd😂 https://t.co/rkXbilEXLh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "Lover❤️@XUEQIUxka\nDaily @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜Ham｜邮政｜卡粉｜休学中\n#Worlds2026 #BLGWin #KCWIN #KCORP",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 72,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 91,
+                "start": 84,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 98,
+                "start": 92,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 105,
+                "start": 99,
+                "tag": "KCORP"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 38,
+                "start": 24,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2114352368678752598",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13273,
+          "following_count": 4978,
+          "like_count": 55488,
+          "listed_count": 41,
+          "media_count": 7776,
+          "tweet_count": 19603
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2061923892705513472/EpismiG9_bigger.jpg",
+          "description": "GWRLD",
+          "url": "https://twitter.com/gwrldmedia",
+          "user_id": [
+            "1790334000310931459"
+          ]
+        },
+        "created_at": "2014-05-31T16:47:38.000Z",
+        "description": "Long neck guy | https://t.co/8zx9ISFooI | info@gamingworldmedia.com | YT: https://t.co/mz2ZQDNZPn | Sponsored by @rainbetcom",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 124,
+                "start": 113,
+                "username": "rainbetcom"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "discord.gg/newgameclub",
+                "end": 39,
+                "expanded_url": "https://discord.gg/newgameclub",
+                "start": 16,
+                "url": "https://t.co/8zx9ISFooI"
+              },
+              {
+                "display_url": "youtube.com/@thegamerupdate",
+                "end": 97,
+                "expanded_url": "https://www.youtube.com/@thegamerupdate",
+                "start": 74,
+                "url": "https://t.co/mz2ZQDNZPn"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "gamingworldmedia.com",
+                "end": 23,
+                "expanded_url": "http://gamingworldmedia.com",
+                "start": 0,
+                "url": "https://t.co/5lFiDpWFKa"
+              }
+            ]
+          }
+        },
+        "id": "2537825904",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114303457457066482",
+        "name": "Jake Lucky",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2537825904/1780607953",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1420410587117359104/ll9IjW-q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 488494,
+          "following_count": 2163,
+          "like_count": 82338,
+          "listed_count": 871,
+          "media_count": 20153,
+          "tweet_count": 48225
+        },
+        "url": "https://t.co/5lFiDpWFKa",
+        "username": "JakeSucky",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

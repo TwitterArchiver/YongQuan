@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113795095581405184"
+      ],
+      "media_source_tweet_id": [
+        "2113795102258643322"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "conversation_id": "2113872453869199521",
+    "created_at": "2026-10-24T05:57:21.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T06:57:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113872453869199521"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1443345798402506756",
+          "start": 3,
+          "username": "tttttyuc"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5ewgFP6vG8",
+          "end": 62,
+          "expanded_url": "https://x.com/tttttyuc/status/2113795102258643322/photo/1",
+          "media_key": "3_2113795095581405184",
+          "start": 39,
+          "url": "https://t.co/5ewgFP6vG8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113872453869199521",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2113795095581405184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 22
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113795102258643322",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @tttttyuc: Worlds Swiss Stage Day 1 https://t.co/5ewgFP6vG8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1179,
+        "media_key": "3_2113795095581405184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVW1cKgXsAAdPMb.jpg",
+        "width": 1161
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113795095581405184"
+          ],
+          "media_source_tweet_id": [
+            "2113795102258643322"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "conversation_id": "2113872453869199521",
+        "created_at": "2026-10-24T05:57:21.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T06:57:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113872453869199521"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1443345798402506756",
+              "start": 3,
+              "username": "tttttyuc"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5ewgFP6vG8",
+              "end": 62,
+              "expanded_url": "https://x.com/tttttyuc/status/2113795102258643322/photo/1",
+              "media_key": "3_2113795095581405184",
+              "start": 39,
+              "url": "https://t.co/5ewgFP6vG8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113872453869199521",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2113795095581405184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113795102258643322",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @tttttyuc: Worlds Swiss Stage Day 1 https://t.co/5ewgFP6vG8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113795095581405184"
+          ]
+        },
+        "author_id": "1443345798402506756",
+        "conversation_id": "2113795102258643322",
+        "created_at": "2026-10-24T00:49:59.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T01:49:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113795102258643322"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5ewgFP6vG8",
+              "end": 48,
+              "expanded_url": "https://x.com/tttttyuc/status/2113795102258643322/photo/1",
+              "media_key": "3_2113795095581405184",
+              "start": 25,
+              "url": "https://t.co/5ewgFP6vG8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113795102258643322",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2113795095581405184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3804,
+          "like_count": 183,
+          "quote_count": 2,
+          "reply_count": 3,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "Worlds Swiss Stage Day 1 https://t.co/5ewgFP6vG8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "Lover❤️@XUEQIUxka\nDaily @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜Ham｜邮政｜卡粉｜休学中\n#Worlds2026 #BLGWin #KCWIN #KCORP",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 72,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 91,
+                "start": 84,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 98,
+                "start": 92,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 105,
+                "start": 99,
+                "tag": "KCORP"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 38,
+                "start": 24,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2113872453869199521",
+        "name": "呆萌铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13216,
+          "following_count": 4975,
+          "like_count": 55391,
+          "listed_count": 41,
+          "media_count": 7732,
+          "tweet_count": 19518
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-29T22:44:04.000Z",
+        "description": "CN/EN, 22JDG/23BLG/ZOFGK/23OMG, LEC LCS enjoyer, She/her/hers",
+        "id": "1443345798402506756",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113865927800565784",
+        "name": "Yuuu - lifeitsfkingmove",
+        "pinned_tweet_id": "2107064422766084480",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1443345798402506756/1780187682",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987675060681973760/peun9lwj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16970,
+          "following_count": 732,
+          "like_count": 101054,
+          "listed_count": 54,
+          "media_count": 8888,
+          "tweet_count": 54152
+        },
+        "url": "",
+        "username": "tttttyuc",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

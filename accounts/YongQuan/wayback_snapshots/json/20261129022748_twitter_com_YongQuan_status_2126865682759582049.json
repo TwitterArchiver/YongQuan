@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2126824774366265727",
+    "created_at": "2026-11-29T02:27:48.000Z",
+    "display_text_range": [
+      9,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T03:27:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126865682759582049"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2105421133717639168",
+          "start": 0,
+          "username": "0Rinouo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126865682759582049",
+    "in_reply_to_user_id": "2105421133717639168",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126824774366265727",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@0Rinouo 🥺"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14566,
+        "height": 720,
+        "media_key": "13_2126824751192498176",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126824751192498176/img/mpVzh4LNvY8WYtDu.jpg",
+        "public_metrics": {
+          "view_count": 1159
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126824751192498176/vid/avc1/480x270/xygOfUOgWG5k4Mii.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126824751192498176/vid/avc1/640x360/BUpluctaOQDLnwWo.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126824751192498176/vid/avc1/1280x720/nYZvkQOdFDKZTrTd.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126824751192498176/pl/EQcWERg8MaqBBW9q.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2126824774366265727",
+        "created_at": "2026-11-29T02:27:48.000Z",
+        "display_text_range": [
+          9,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T03:27:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126865682759582049"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2105421133717639168",
+              "start": 0,
+              "username": "0Rinouo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126865682759582049",
+        "in_reply_to_user_id": "2105421133717639168",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126824774366265727",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0Rinouo 🥺"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126824751192498176"
+          ]
+        },
+        "author_id": "2105421133717639168",
+        "conversation_id": "2126824774366265727",
+        "created_at": "2026-11-28T23:45:15.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T00:45:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126824774366265727"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/e2ufKZIOyT",
+              "end": 32,
+              "expanded_url": "https://x.com/0Rinouo/status/2126824774366265727/video/1",
+              "media_key": "13_2126824751192498176",
+              "start": 9,
+              "url": "https://t.co/e2ufKZIOyT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126824774366265727",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2126824751192498176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2367,
+          "like_count": 43,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不爱我我就砍私你 https://t.co/e2ufKZIOyT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "由爱人❤️@XUEQIUxka/@Xyliaxka接管中\n有事联系小号@JDEIYJ\n24/26BLG\n他的简历是被看完扔进垃圾桶的那一种",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 5,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 25,
+                "start": 16,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 42,
+                "start": 35,
+                "username": "JDEIYJ"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2126865682759582049",
+        "name": "感觉你是大小铨｜雪秋接管中",
+        "pinned_tweet_id": "2126382164522434928",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1795717669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13602,
+          "following_count": 5039,
+          "like_count": 57755,
+          "listed_count": 37,
+          "media_count": 8706,
+          "tweet_count": 21199
+        },
+        "url": "",
+        "username": "YongQuan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T06:52:17.000Z",
+        "description": "小凛 我是一个精神病\n我只是一个臭擦边的别骂我了呗",
+        "id": "2105421133717639168",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126846026069983498",
+        "name": "死罪绝命",
+        "pinned_tweet_id": "2124298818527047911",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126439122826940416/LEzZwx3W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 129,
+          "following_count": 12,
+          "like_count": 262,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 49
+        },
+        "url": "",
+        "username": "0Rinouo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

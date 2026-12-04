@@ -1,0 +1,419 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111918217014714368",
+        "3_2111918229056638977"
+      ],
+      "media_source_tweet_id": [
+        "2111918237612920882",
+        "2111918237612920882"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "conversation_id": "2112070424876224531",
+    "created_at": "2026-10-19T06:36:44.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T07:36:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112070424876224531"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "392216736",
+          "start": 3,
+          "username": "iCrystalization"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/A9ECQsuszT",
+          "end": 70,
+          "expanded_url": "https://x.com/iCrystalization/status/2111918237612920882/photo/1",
+          "media_key": "3_2111918217014714368",
+          "start": 47,
+          "url": "https://t.co/A9ECQsuszT"
+        },
+        {
+          "display_url": "pic.x.com/A9ECQsuszT",
+          "end": 70,
+          "expanded_url": "https://x.com/iCrystalization/status/2111918237612920882/photo/1",
+          "media_key": "3_2111918229056638977",
+          "start": 47,
+          "url": "https://t.co/A9ECQsuszT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112070424876224531",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2111918217014714368"
+      },
+      {
+        "media_key": "3_2111918229056638977"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 43
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111918237612920882",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @iCrystalization: BROTHER PLEASE SAY SIKES. https://t.co/A9ECQsuszT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2111918217014714368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU8Kbc_WoAAKEU7.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2111918229056638977",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU8KcJ2X0AEs8WL.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111918217014714368",
+            "3_2111918229056638977"
+          ],
+          "media_source_tweet_id": [
+            "2111918237612920882",
+            "2111918237612920882"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "conversation_id": "2112070424876224531",
+        "created_at": "2026-10-19T06:36:44.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T07:36:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112070424876224531"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "392216736",
+              "start": 3,
+              "username": "iCrystalization"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/A9ECQsuszT",
+              "end": 70,
+              "expanded_url": "https://x.com/iCrystalization/status/2111918237612920882/photo/1",
+              "media_key": "3_2111918217014714368",
+              "start": 47,
+              "url": "https://t.co/A9ECQsuszT"
+            },
+            {
+              "display_url": "pic.x.com/A9ECQsuszT",
+              "end": 70,
+              "expanded_url": "https://x.com/iCrystalization/status/2111918237612920882/photo/1",
+              "media_key": "3_2111918229056638977",
+              "start": 47,
+              "url": "https://t.co/A9ECQsuszT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112070424876224531",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2111918217014714368"
+          },
+          {
+            "media_key": "3_2111918229056638977"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 43
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111918237612920882",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @iCrystalization: BROTHER PLEASE SAY SIKES. https://t.co/A9ECQsuszT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111918217014714368",
+            "3_2111918229056638977"
+          ]
+        },
+        "author_id": "392216736",
+        "conversation_id": "2111918237612920882",
+        "created_at": "2026-10-18T20:32:00.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T21:32:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111918237612920882"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/A9ECQsuszT",
+              "end": 49,
+              "expanded_url": "https://x.com/iCrystalization/status/2111918237612920882/photo/1",
+              "media_key": "3_2111918217014714368",
+              "start": 26,
+              "url": "https://t.co/A9ECQsuszT"
+            },
+            {
+              "display_url": "pic.x.com/A9ECQsuszT",
+              "end": 49,
+              "expanded_url": "https://x.com/iCrystalization/status/2111918237612920882/photo/1",
+              "media_key": "3_2111918229056638977",
+              "start": 26,
+              "url": "https://t.co/A9ECQsuszT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111918237612920882",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2111918217014714368"
+          },
+          {
+            "media_key": "3_2111918229056638977"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 14701,
+          "like_count": 652,
+          "quote_count": 8,
+          "reply_count": 9,
+          "retweet_count": 43
+        },
+        "reply_settings": "everyone",
+        "text": "BROTHER PLEASE SAY SIKES. https://t.co/A9ECQsuszT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "我不审视你 不考核你 我陪着你❤️爱人@XUEQIUxka\n日常铨@1H4teTheWorld DE BI3BXI\n有合作意向的队伍可联系邮箱1@ryq59.com\n#Worlds2026 #KCWIN #KCORP",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 94,
+                "start": 83,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 101,
+                "start": 95,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 108,
+                "start": 102,
+                "tag": "KCORP"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 47,
+                "start": 33,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2112070424876224531",
+        "name": "呆萌铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12932,
+          "following_count": 4945,
+          "like_count": 55358,
+          "listed_count": 41,
+          "media_count": 7578,
+          "tweet_count": 19267
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-10-16T18:19:33.000Z",
+        "description": "中文/ENG/SWE OK! ✿ she/her ✿ proud piggy ✿ @ducklingsubs ✿ @podofages ✿ #clearLoveWins🌈",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 84,
+                "start": 70,
+                "tag": "clearLoveWins"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 54,
+                "start": 41,
+                "username": "ducklingsubs"
+              },
+              {
+                "end": 67,
+                "start": 57,
+                "username": "podofages"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "medium.com/@crylast",
+                "end": 23,
+                "expanded_url": "https://medium.com/@crylast",
+                "start": 0,
+                "url": "https://t.co/K5AT7WwbhT"
+              }
+            ]
+          }
+        },
+        "id": "392216736",
+        "is_identity_verified": false,
+        "location": "150511 ♡ 211106",
+        "most_recent_tweet_id": "2111948531967664510",
+        "name": "Linda Pro League 🦦",
+        "pinned_tweet_id": "1458436183206383625",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/392216736/1663072134",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/944049737807859713/LluNLlgq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12936,
+          "following_count": 486,
+          "like_count": 258690,
+          "listed_count": 81,
+          "media_count": 22136,
+          "tweet_count": 195181
+        },
+        "url": "https://t.co/K5AT7WwbhT",
+        "username": "iCrystalization",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

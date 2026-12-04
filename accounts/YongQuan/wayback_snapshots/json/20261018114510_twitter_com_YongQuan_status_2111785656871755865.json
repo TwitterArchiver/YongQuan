@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2111610031267512639",
+    "created_at": "2026-10-18T11:45:10.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T12:45:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111785656871755865"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1363755659477491714",
+          "start": 0,
+          "username": "RxNANOSU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111785656871755865",
+    "in_reply_to_user_id": "1363755659477491714",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111785607697682698",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RxNANOSU 羡慕"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2111610031267512639",
+        "created_at": "2026-10-18T11:45:10.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T12:45:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111785656871755865"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1363755659477491714",
+              "start": 0,
+              "username": "RxNANOSU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111785656871755865",
+        "in_reply_to_user_id": "1363755659477491714",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111785607697682698",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RxNANOSU 羡慕"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1363755659477491714",
+        "conversation_id": "2111610031267512639",
+        "created_at": "2026-10-18T11:44:58.000Z",
+        "display_text_range": [
+          11,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T12:44:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111785607697682698"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1504788454474878977",
+              "start": 0,
+              "username": "Fenrirczl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111785607697682698",
+        "in_reply_to_user_id": "1504788454474878977",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111738702821232998",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Fenrirczl 得了，下次真得把你绑起来玩了）笑"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "我不审视你 不考核你 我陪着你❤️爱人@XUEQIUxka\n退役铨@1H4teTheWorld DE BI3BXI\n有合作意向的队伍可联系邮箱1@ryq59.com\n#Worlds2026",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 94,
+                "start": 83,
+                "tag": "Worlds2026"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 47,
+                "start": 33,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2111785656871755865",
+        "name": "呆萌铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12908,
+          "following_count": 4921,
+          "like_count": 55286,
+          "listed_count": 42,
+          "media_count": 7550,
+          "tweet_count": 19214
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-22T07:41:16.000Z",
+        "description": "東紅/NANOSU\n\n爱好:旅游/Kigurumi/音乐/咖啡/🀄️/🎴/🧪速子&☕️茶座(欢喜冤家)/炸猪排\n\n出没:YIC/CAN/CSX/PVG/SZX/HKG/CJU/ICN\n\nDEBUFF:Rx/BZDs(暗面:@RxDongLi)\n\n欢迎扩列唠嗑，我很杂系，成份一堆的（",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 120,
+                "start": 111,
+                "username": "RxDongLi"
+              }
+            ]
+          }
+        },
+        "id": "1363755659477491714",
+        "is_identity_verified": true,
+        "location": "27时世界",
+        "most_recent_tweet_id": "2111785607697682698",
+        "name": "NANOSU",
+        "pinned_tweet_id": "2078058973979345402",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1363755659477491714/1768775173",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1363756616772845572/wb6SVkG3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1249,
+          "following_count": 2953,
+          "like_count": 22400,
+          "listed_count": 7,
+          "media_count": 766,
+          "tweet_count": 4979
+        },
+        "url": "",
+        "username": "RxNANOSU",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-18T11:55:11.000Z",
+        "description": "170cm中登社畜kiger，偶尔cos，常驻阳江（不在市区），超内向闷骚i人，等攻略中，XP魔物娘，三次元母单无爱，接受度高但别上我我也不会上你😨目前头：FGO茨木、伊吹、狂塔猫、c妈，鸣潮大卡，新头机娘须佐在做中，预计明年上半年。",
+        "id": "1504788454474878977",
+        "is_identity_verified": false,
+        "location": "广东阳江",
+        "most_recent_tweet_id": "2111738702821232998",
+        "name": "节制的芬里尔",
+        "pinned_tweet_id": "2107786790392451229",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1504788454474878977/1778377176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2053289898006966272/-FaUSWk3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2214,
+          "following_count": 794,
+          "like_count": 1279,
+          "listed_count": 10,
+          "media_count": 355,
+          "tweet_count": 442
+        },
+        "url": "",
+        "username": "Fenrirczl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

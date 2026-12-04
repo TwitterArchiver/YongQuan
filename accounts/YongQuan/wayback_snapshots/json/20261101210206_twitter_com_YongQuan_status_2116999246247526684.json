@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2116999246247526684",
+    "created_at": "2026-11-01T21:02:06.000Z",
+    "display_text_range": [
+      0,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T22:02:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116999246247526684"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "977427021511852032",
+          "start": 3,
+          "username": "takamiako"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116999246247526684",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116746856839729157",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @takamiako: 我听说blg能打赢hle，\n就是因为之前369死在hle高地上影响了hle的风水"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2116999246247526684",
+        "created_at": "2026-11-01T21:02:06.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T22:02:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116999246247526684"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "977427021511852032",
+              "start": 3,
+              "username": "takamiako"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116999246247526684",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116746856839729157",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @takamiako: 我听说blg能打赢hle，\n就是因为之前369死在hle高地上影响了hle的风水"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "977427021511852032",
+        "conversation_id": "2116746856839729157",
+        "created_at": "2026-11-01T04:19:12.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T05:19:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116746856839729157"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116746856839729157",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 815,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我听说blg能打赢hle，\n就是因为之前369死在hle高地上影响了hle的风水"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常在 @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜不是梗图bot！\n#Worlds2026 #BLGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 77,
+                "start": 66,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 85,
+                "start": 78,
+                "tag": "BLGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2116999246247526684",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13525,
+          "following_count": 4988,
+          "like_count": 56107,
+          "listed_count": 41,
+          "media_count": 8016,
+          "tweet_count": 20021
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-03-24T06:08:56.000Z",
+        "description": "我的肠胃和我吃过的好东西呈反比",
+        "id": "977427021511852032",
+        "is_identity_verified": false,
+        "location": "距离您0.27km",
+        "most_recent_tweet_id": "2116746856839729157",
+        "name": "陪我去看海吧",
+        "pinned_tweet_id": "1916217370525503851",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/977427021511852032/1705622181",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1611024285644238848/nOc0Zgxn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11248,
+          "following_count": 708,
+          "like_count": 2037,
+          "listed_count": 36,
+          "media_count": 416,
+          "tweet_count": 2003
+        },
+        "url": "",
+        "username": "takamiako",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

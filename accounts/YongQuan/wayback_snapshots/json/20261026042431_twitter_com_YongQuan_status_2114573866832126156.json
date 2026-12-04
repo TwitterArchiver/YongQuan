@@ -1,0 +1,482 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114573861064937472"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "@RiotAzael",
+          "id": "1088297393529839618",
+          "name": "Isaac CB"
+        }
+      },
+      {
+        "domain": {
+          "description": "An entertainment personality in the world, like Anderson Cooper or Miranda Sings",
+          "id": "58",
+          "name": "Entertainment Personality"
+        },
+        "entity": {
+          "description": "@RiotAzael",
+          "id": "1088297393529839618",
+          "name": "Isaac CB"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "@RiotAzael",
+          "id": "1088297393529839618",
+          "name": "Isaac CB"
+        }
+      }
+    ],
+    "conversation_id": "2114431183069336056",
+    "created_at": "2026-10-26T04:24:31.000Z",
+    "display_text_range": [
+      15,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T05:24:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114573866832126156"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "293413226",
+          "start": 0,
+          "username": "AzaelOfficial"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hLJKAgLPEM",
+          "end": 55,
+          "expanded_url": "https://x.com/YongQuan/status/2114573866832126156/photo/1",
+          "media_key": "3_2114573861064937472",
+          "start": 32,
+          "url": "https://t.co/hLJKAgLPEM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114573866832126156",
+    "in_reply_to_user_id": "293413226",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114573861064937472"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114431183069336056",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AzaelOfficial 得知HLE1-2之后的Ruler https://t.co/hLJKAgLPEM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 957,
+        "media_key": "3_2114573861064937472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVh5uSAaEAAzipK.jpg",
+        "width": 960
+      },
+      {
+        "height": 140,
+        "media_key": "3_2114431171220168704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVf38o6XYAAC_i1.jpg",
+        "width": 140
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114573861064937472"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "@RiotAzael",
+              "id": "1088297393529839618",
+              "name": "Isaac CB"
+            }
+          },
+          {
+            "domain": {
+              "description": "An entertainment personality in the world, like Anderson Cooper or Miranda Sings",
+              "id": "58",
+              "name": "Entertainment Personality"
+            },
+            "entity": {
+              "description": "@RiotAzael",
+              "id": "1088297393529839618",
+              "name": "Isaac CB"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "@RiotAzael",
+              "id": "1088297393529839618",
+              "name": "Isaac CB"
+            }
+          }
+        ],
+        "conversation_id": "2114431183069336056",
+        "created_at": "2026-10-26T04:24:31.000Z",
+        "display_text_range": [
+          15,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T05:24:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114573866832126156"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "293413226",
+              "start": 0,
+              "username": "AzaelOfficial"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hLJKAgLPEM",
+              "end": 55,
+              "expanded_url": "https://x.com/YongQuan/status/2114573866832126156/photo/1",
+              "media_key": "3_2114573861064937472",
+              "start": 32,
+              "url": "https://t.co/hLJKAgLPEM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114573866832126156",
+        "in_reply_to_user_id": "293413226",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114573861064937472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114431183069336056",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AzaelOfficial 得知HLE1-2之后的Ruler https://t.co/hLJKAgLPEM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114431171220168704"
+          ]
+        },
+        "author_id": "293413226",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "@RiotAzael",
+              "id": "1088297393529839618",
+              "name": "Isaac CB"
+            }
+          },
+          {
+            "domain": {
+              "description": "An entertainment personality in the world, like Anderson Cooper or Miranda Sings",
+              "id": "58",
+              "name": "Entertainment Personality"
+            },
+            "entity": {
+              "description": "@RiotAzael",
+              "id": "1088297393529839618",
+              "name": "Isaac CB"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "@RiotAzael",
+              "id": "1088297393529839618",
+              "name": "Isaac CB"
+            }
+          }
+        ],
+        "conversation_id": "2114431183069336056",
+        "created_at": "2026-10-25T18:57:32.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T19:57:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114431183069336056"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 54,
+              "start": 43,
+              "tag": "Worlds2026"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VMPXTuo29b",
+              "end": 78,
+              "expanded_url": "https://x.com/AzaelOfficial/status/2114431183069336056/photo/1",
+              "media_key": "3_2114431171220168704",
+              "start": 55,
+              "url": "https://t.co/VMPXTuo29b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114431183069336056",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2114431171220168704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 31330,
+          "like_count": 1598,
+          "quote_count": 6,
+          "reply_count": 32,
+          "retweet_count": 27
+        },
+        "reply_settings": "everyone",
+        "text": "Someone is gonna draw HLE in the 1-2 match #Worlds2026 https://t.co/VMPXTuo29b"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "Lover❤️@XUEQIUxka\nDaily @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜Ham｜邮政｜卡粉｜休学中\n#Worlds2026 #BLGWin #KCWIN #KCORP",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 72,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 91,
+                "start": 84,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 98,
+                "start": 92,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 105,
+                "start": 99,
+                "tag": "KCORP"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 38,
+                "start": 24,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2114573866832126156",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13276,
+          "following_count": 4981,
+          "like_count": 55693,
+          "listed_count": 41,
+          "media_count": 7796,
+          "tweet_count": 19669
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-05-05T09:27:21.000Z",
+        "description": "Emmy award winning caster, Literal World Champion. \n\nIf you're good, you'll tell everyone. If you're great, they'll tell you.\n\n📧 azaelbookings@gmail.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/AzaelOfficial",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/AzaelOfficial",
+                "start": 0,
+                "url": "https://t.co/inbVUhc91p"
+              }
+            ]
+          }
+        },
+        "id": "293413226",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2114554596110537129",
+        "name": "Isaac CB",
+        "pinned_tweet_id": "1933597827390976115",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/293413226/1762795503",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1858305051380334592/TDn_H1pJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 119375,
+          "following_count": 535,
+          "like_count": 133518,
+          "listed_count": 553,
+          "media_count": 3986,
+          "tweet_count": 55474
+        },
+        "url": "https://t.co/inbVUhc91p",
+        "username": "AzaelOfficial",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

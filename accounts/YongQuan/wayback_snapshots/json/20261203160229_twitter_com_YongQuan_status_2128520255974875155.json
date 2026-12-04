@@ -1,0 +1,367 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128160433034985472"
+      ],
+      "media_source_tweet_id": [
+        "2128445893502206250"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2128520255974875155",
+    "created_at": "2026-12-03T16:02:29.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T17:02:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128520255974875155"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1559966903069601793",
+          "start": 3,
+          "username": "Starxi114514"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/I62yug7x0z",
+          "end": 83,
+          "expanded_url": "https://x.com/Starxi114514/status/2128445893502206250/photo/1",
+          "media_key": "3_2128160433034985472",
+          "start": 60,
+          "url": "https://t.co/I62yug7x0z"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128520255974875155",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128160433034985472"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128445893502206250",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Starxi114514: 叫了一份外卖麦当劳，送到家里少了一份麦旋风，这上面还有个牌子让我去人工窗口取！！！ https://t.co/I62yug7x0z"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1545,
+        "media_key": "3_2128160433034985472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYi-o2wXgAA2TLu.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128160433034985472"
+          ],
+          "media_source_tweet_id": [
+            "2128445893502206250"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2128520255974875155",
+        "created_at": "2026-12-03T16:02:29.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T17:02:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128520255974875155"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1559966903069601793",
+              "start": 3,
+              "username": "Starxi114514"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/I62yug7x0z",
+              "end": 83,
+              "expanded_url": "https://x.com/Starxi114514/status/2128445893502206250/photo/1",
+              "media_key": "3_2128160433034985472",
+              "start": 60,
+              "url": "https://t.co/I62yug7x0z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128520255974875155",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128160433034985472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128445893502206250",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Starxi114514: 叫了一份外卖麦当劳，送到家里少了一份麦旋风，这上面还有个牌子让我去人工窗口取！！！ https://t.co/I62yug7x0z"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128160433034985472"
+          ]
+        },
+        "author_id": "1559966903069601793",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2128445893502206250",
+        "created_at": "2026-12-03T11:07:00.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T12:07:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128445893502206250"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/I62yug7x0z",
+              "end": 65,
+              "expanded_url": "https://x.com/Starxi114514/status/2128445893502206250/photo/1",
+              "media_key": "3_2128160433034985472",
+              "start": 42,
+              "url": "https://t.co/I62yug7x0z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128445893502206250",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128160433034985472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 534,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "叫了一份外卖麦当劳，送到家里少了一份麦旋风，这上面还有个牌子让我去人工窗口取！！！ https://t.co/I62yug7x0z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "由爱人❤️@XUEQIUxka/@Xyliaxka接管中\n有事联系小号@JDEIYJ\n24/26BLG\n他的简历是被看完扔进垃圾桶的那一种",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 5,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 25,
+                "start": 16,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 42,
+                "start": 35,
+                "username": "JDEIYJ"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "VSPO-Plus",
+        "most_recent_tweet_id": "2128520255974875155",
+        "name": "感觉你是大小铨｜雪秋接管中",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1795717669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13630,
+          "following_count": 5083,
+          "like_count": 58090,
+          "listed_count": 37,
+          "media_count": 8812,
+          "tweet_count": 21394
+        },
+        "url": "",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-17T18:14:47.000Z",
+        "description": "老婆～@0Rinouo\n一个尝试靠X活下去的家暴党天残党MtX🏳️‍⚧️ 会发meme和电竞新闻！\n希望大家多多来我的帖子下玩\n这样我才能有饭吃呜呜\n妹妹@mhtqwq\n最爱磕的小情侣@XUEQIUxka & @YongQuan",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 3,
+                "username": "0Rinouo"
+              },
+              {
+                "end": 84,
+                "start": 77,
+                "username": "mhtqwq"
+              },
+              {
+                "end": 102,
+                "start": 92,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 114,
+                "start": 105,
+                "username": "YongQuan"
+              }
+            ]
+          }
+        },
+        "id": "1559966903069601793",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2128520148130947096",
+        "name": "星析BlinkyZz🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2125438541635223758",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1559966903069601793/1786850277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080935349145018368/FtJClhkc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12379,
+          "following_count": 688,
+          "like_count": 9259,
+          "listed_count": 53,
+          "media_count": 512,
+          "tweet_count": 876
+        },
+        "url": "",
+        "username": "Starxi114514",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

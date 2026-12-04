@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2110320291897626666",
+    "created_at": "2026-10-15T04:48:17.000Z",
+    "display_text_range": [
+      9,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T05:48:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110593582239469884"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1328960985835712512",
+          "start": 0,
+          "username": "EZE0147"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110593582239469884",
+    "in_reply_to_user_id": "1328960985835712512",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110320291897626666",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@EZE0147 想吃"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1486,
+        "media_key": "3_2110320286747029504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUldHq3bcAA7kIG.jpg",
+        "width": 1486
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2110320291897626666",
+        "created_at": "2026-10-15T04:48:17.000Z",
+        "display_text_range": [
+          9,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T05:48:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110593582239469884"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1328960985835712512",
+              "start": 0,
+              "username": "EZE0147"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110593582239469884",
+        "in_reply_to_user_id": "1328960985835712512",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110320291897626666",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@EZE0147 想吃"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110320286747029504"
+          ]
+        },
+        "author_id": "1328960985835712512",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2110320291897626666",
+        "created_at": "2026-10-14T10:42:20.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T11:42:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110320291897626666"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/k4JarjHdkF",
+              "end": 40,
+              "expanded_url": "https://x.com/EZE0147/status/2110320291897626666/photo/1",
+              "media_key": "3_2110320286747029504",
+              "start": 17,
+              "url": "https://t.co/k4JarjHdkF"
+            },
+            {
+              "display_url": "x.com/YongQuan/statu…",
+              "end": 64,
+              "expanded_url": "https://twitter.com/YongQuan/status/2109863197079482791",
+              "start": 41,
+              "url": "https://t.co/Cs2xohDKYv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110320291897626666",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2110320286747029504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 4521,
+          "like_count": 105,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109863197079482791",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "완벽한 애플파이 연합을 일구자 https://t.co/k4JarjHdkF https://t.co/Cs2xohDKYv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "我不审视你 不考核你 我陪着你❤️爱人@XUEQIUxka\n退役铨@1H4teTheWorld DE BI3BXI\n有合作意向的队伍可联系邮箱1@ryq59.com\n#Worlds2026",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 94,
+                "start": 83,
+                "tag": "Worlds2026"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 29,
+                "start": 19,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 47,
+                "start": 33,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2110593582239469884",
+        "name": "呆萌铨🍥",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12782,
+          "following_count": 4922,
+          "like_count": 55185,
+          "listed_count": 42,
+          "media_count": 7442,
+          "tweet_count": 19050
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-18T07:19:49.000Z",
+        "description": "성인 / 🏳️‍🌈🏳️‍⚧️🔺 / 디코 eze0147 / 인스타 eze_08021 / 오토코노코의 지존, 엠퍼러, 킹갓제네럴, 오토코노코의 화신, 오토코노코알라토텝",
+        "id": "1328960985835712512",
+        "is_identity_verified": false,
+        "location": "눈마주치는순간시작되는지하철할아버지25pt야설",
+        "most_recent_tweet_id": "2110483439078244721",
+        "name": "남자미소녀",
+        "pinned_tweet_id": "1665015089349419008",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1328960985835712512/1731919383",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091244512735821824/w1sItysu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 290,
+          "following_count": 710,
+          "like_count": 101366,
+          "listed_count": 24,
+          "media_count": 8629,
+          "tweet_count": 119279
+        },
+        "url": "",
+        "username": "EZE0147",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

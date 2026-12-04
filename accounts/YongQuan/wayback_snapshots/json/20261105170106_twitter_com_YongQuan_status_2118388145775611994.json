@@ -1,0 +1,505 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118047669851697152",
+        "3_2118047716446248960",
+        "3_2118047733760348161",
+        "3_2118047750873088000"
+      ],
+      "media_source_tweet_id": [
+        "2118353642919276581",
+        "2118353642919276581",
+        "2118353642919276581",
+        "2118353642919276581"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2118388145775611994",
+    "created_at": "2026-11-05T17:01:06.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T18:01:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118388145775611994"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1465701247021838341",
+          "start": 3,
+          "username": "show5560"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zq5ih7Vp0I",
+          "end": 51,
+          "expanded_url": "https://x.com/show5560/status/2118353642919276581/photo/1",
+          "media_key": "3_2118047669851697152",
+          "start": 28,
+          "url": "https://t.co/zq5ih7Vp0I"
+        },
+        {
+          "display_url": "pic.x.com/zq5ih7Vp0I",
+          "end": 51,
+          "expanded_url": "https://x.com/show5560/status/2118353642919276581/photo/1",
+          "media_key": "3_2118047716446248960",
+          "start": 28,
+          "url": "https://t.co/zq5ih7Vp0I"
+        },
+        {
+          "display_url": "pic.x.com/zq5ih7Vp0I",
+          "end": 51,
+          "expanded_url": "https://x.com/show5560/status/2118353642919276581/photo/1",
+          "media_key": "3_2118047733760348161",
+          "start": 28,
+          "url": "https://t.co/zq5ih7Vp0I"
+        },
+        {
+          "display_url": "pic.x.com/zq5ih7Vp0I",
+          "end": 51,
+          "expanded_url": "https://x.com/show5560/status/2118353642919276581/photo/1",
+          "media_key": "3_2118047750873088000",
+          "start": 28,
+          "url": "https://t.co/zq5ih7Vp0I"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118388145775611994",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2118047669851697152"
+      },
+      {
+        "media_key": "3_2118047716446248960"
+      },
+      {
+        "media_key": "3_2118047733760348161"
+      },
+      {
+        "media_key": "3_2118047750873088000"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118353642919276581",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @show5560: 我每天的生活be like https://t.co/zq5ih7Vp0I"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1378,
+        "media_key": "3_2118047669851697152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWTRIkLasAArthH.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1418,
+        "media_key": "3_2118047716446248960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWTRLRwbIAATjat.jpg",
+        "width": 1080
+      },
+      {
+        "height": 973,
+        "media_key": "3_2118047733760348161",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWTRMSQbUAEADWg.jpg",
+        "width": 1080
+      },
+      {
+        "height": 967,
+        "media_key": "3_2118047750873088000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWTRNSAbAAArX9k.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118047669851697152",
+            "3_2118047716446248960",
+            "3_2118047733760348161",
+            "3_2118047750873088000"
+          ],
+          "media_source_tweet_id": [
+            "2118353642919276581",
+            "2118353642919276581",
+            "2118353642919276581",
+            "2118353642919276581"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118388145775611994",
+        "created_at": "2026-11-05T17:01:06.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T18:01:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118388145775611994"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1465701247021838341",
+              "start": 3,
+              "username": "show5560"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zq5ih7Vp0I",
+              "end": 51,
+              "expanded_url": "https://x.com/show5560/status/2118353642919276581/photo/1",
+              "media_key": "3_2118047669851697152",
+              "start": 28,
+              "url": "https://t.co/zq5ih7Vp0I"
+            },
+            {
+              "display_url": "pic.x.com/zq5ih7Vp0I",
+              "end": 51,
+              "expanded_url": "https://x.com/show5560/status/2118353642919276581/photo/1",
+              "media_key": "3_2118047716446248960",
+              "start": 28,
+              "url": "https://t.co/zq5ih7Vp0I"
+            },
+            {
+              "display_url": "pic.x.com/zq5ih7Vp0I",
+              "end": 51,
+              "expanded_url": "https://x.com/show5560/status/2118353642919276581/photo/1",
+              "media_key": "3_2118047733760348161",
+              "start": 28,
+              "url": "https://t.co/zq5ih7Vp0I"
+            },
+            {
+              "display_url": "pic.x.com/zq5ih7Vp0I",
+              "end": 51,
+              "expanded_url": "https://x.com/show5560/status/2118353642919276581/photo/1",
+              "media_key": "3_2118047750873088000",
+              "start": 28,
+              "url": "https://t.co/zq5ih7Vp0I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118388145775611994",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118047669851697152"
+          },
+          {
+            "media_key": "3_2118047716446248960"
+          },
+          {
+            "media_key": "3_2118047733760348161"
+          },
+          {
+            "media_key": "3_2118047750873088000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118353642919276581",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @show5560: 我每天的生活be like https://t.co/zq5ih7Vp0I"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118047669851697152",
+            "3_2118047716446248960",
+            "3_2118047733760348161",
+            "3_2118047750873088000"
+          ]
+        },
+        "author_id": "1465701247021838341",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118353642919276581",
+        "created_at": "2026-11-05T14:44:00.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T15:44:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118353642919276581"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zq5ih7Vp0I",
+              "end": 37,
+              "expanded_url": "https://x.com/show5560/status/2118353642919276581/photo/1",
+              "media_key": "3_2118047669851697152",
+              "start": 14,
+              "url": "https://t.co/zq5ih7Vp0I"
+            },
+            {
+              "display_url": "pic.x.com/zq5ih7Vp0I",
+              "end": 37,
+              "expanded_url": "https://x.com/show5560/status/2118353642919276581/photo/1",
+              "media_key": "3_2118047716446248960",
+              "start": 14,
+              "url": "https://t.co/zq5ih7Vp0I"
+            },
+            {
+              "display_url": "pic.x.com/zq5ih7Vp0I",
+              "end": 37,
+              "expanded_url": "https://x.com/show5560/status/2118353642919276581/photo/1",
+              "media_key": "3_2118047733760348161",
+              "start": 14,
+              "url": "https://t.co/zq5ih7Vp0I"
+            },
+            {
+              "display_url": "pic.x.com/zq5ih7Vp0I",
+              "end": 37,
+              "expanded_url": "https://x.com/show5560/status/2118353642919276581/photo/1",
+              "media_key": "3_2118047750873088000",
+              "start": 14,
+              "url": "https://t.co/zq5ih7Vp0I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118353642919276581",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118047669851697152"
+          },
+          {
+            "media_key": "3_2118047716446248960"
+          },
+          {
+            "media_key": "3_2118047733760348161"
+          },
+          {
+            "media_key": "3_2118047750873088000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 135,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我每天的生活be like https://t.co/zq5ih7Vp0I"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常在 @1H4teTheWorld 雪析 @Starxi114514\n性别是non-binary🏳️‍⚧️｜不是梗图bot！\n#Worlds2026 #BLGWin #iGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 94,
+                "start": 83,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 102,
+                "start": 95,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 109,
+                "start": 103,
+                "tag": "iGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "1H4teTheWorld"
+              },
+              {
+                "end": 54,
+                "start": 41,
+                "username": "Starxi114514"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2118388161692958794",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13554,
+          "following_count": 4994,
+          "like_count": 56276,
+          "listed_count": 38,
+          "media_count": 8132,
+          "tweet_count": 20212
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-30T15:16:36.000Z",
+        "description": "性别是螺旋升天直升机 /普通人//喜爱美食和玩//maimai//日常//美食/目前就这样，有需要在加★",
+        "id": "1465701247021838341",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118377551861047612",
+        "name": "沐安ねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1465701247021838341/1769596860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098458106196037632/uYK9TWSK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9764,
+          "following_count": 1731,
+          "like_count": 40810,
+          "listed_count": 20,
+          "media_count": 5219,
+          "tweet_count": 19609
+        },
+        "url": "",
+        "username": "show5560",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

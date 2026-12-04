@@ -1,0 +1,699 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2126658198916784378",
+    "created_at": "2026-11-29T04:12:49.000Z",
+    "display_text_range": [
+      10,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T05:12:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126892109815034208"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1429221486032678914",
+          "start": 0,
+          "username": "NFT_Chen"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126892109815034208",
+    "in_reply_to_user_id": "1429221486032678914",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126658198916784378",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NFT_Chen 同样是中文X社群 你们跨圈外面的人知道的还是太少了（"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2126658114875432960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNoSbfaIAAq63h.jpg",
+        "width": 1360
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126658114057609216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNoSYcbIAAsZ2V.jpg",
+        "width": 1070
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2126658198916784378",
+        "created_at": "2026-11-29T04:12:49.000Z",
+        "display_text_range": [
+          10,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T05:12:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126892109815034208"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1429221486032678914",
+              "start": 0,
+              "username": "NFT_Chen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126892109815034208",
+        "in_reply_to_user_id": "1429221486032678914",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126658198916784378",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NFT_Chen 同样是中文X社群 你们跨圈外面的人知道的还是太少了（"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126658114875432960",
+            "3_2126658114057609216"
+          ]
+        },
+        "author_id": "1429221486032678914",
+        "context_annotations": [
+          {
+            "domain": {
+              "id": "6",
+              "name": "Sports Event"
+            },
+            "entity": {
+              "description": "The F1 World Championship takes to the track at Hungaroring, Mogyoród.",
+              "id": "1682471344305324038",
+              "name": "Hungarian Grand Prix 2023"
+            }
+          },
+          {
+            "domain": {
+              "id": "6",
+              "name": "Sports Event"
+            },
+            "entity": {
+              "description": "The F1 World Championship takes to the track at the Losail Circuit, Lusail.",
+              "id": "1710063341262036992",
+              "name": "Qatar Grand Prix 2023"
+            }
+          },
+          {
+            "domain": {
+              "id": "6",
+              "name": "Sports Event"
+            },
+            "entity": {
+              "description": "The F1 World Championship takes to the track at the Autódromo Hermanos Rodríguez, Mexico City.",
+              "id": "1718559425315696640",
+              "name": "Mexico City Grand Prix 2023"
+            }
+          },
+          {
+            "domain": {
+              "id": "6",
+              "name": "Sports Event"
+            },
+            "entity": {
+              "description": "The F1 World Championship takes to the track at the Autódromo José Carlos Pace, São Paulo.",
+              "id": "1719780187770945537",
+              "name": "São Paulo Grand Prix 2023"
+            }
+          },
+          {
+            "domain": {
+              "id": "6",
+              "name": "Sports Event"
+            },
+            "entity": {
+              "description": "The F1 World Championship takes to the track to the Las Vegas Circuit.",
+              "id": "1725575501769572352",
+              "name": "Las Vegas Grand Prix 2023"
+            }
+          },
+          {
+            "domain": {
+              "description": "Types of sports, like soccer and basketball",
+              "id": "11",
+              "name": "Sport"
+            },
+            "entity": {
+              "description": "Racing",
+              "id": "1058103880376971264",
+              "name": "Racing"
+            }
+          },
+          {
+            "domain": {
+              "description": "",
+              "id": "26",
+              "name": "Sports League"
+            },
+            "entity": {
+              "description": "Formula 1",
+              "id": "854701577994616832",
+              "name": "Formula 1"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "The F1 World Championship takes to the track at Hungaroring, Mogyoród.",
+              "id": "1682471344305324038",
+              "name": "Hungarian Grand Prix 2023"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "The F1 World Championship takes to the track at the Losail Circuit, Lusail.",
+              "id": "1710063341262036992",
+              "name": "Qatar Grand Prix 2023"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "The F1 World Championship takes to the track at the Autódromo Hermanos Rodríguez, Mexico City.",
+              "id": "1718559425315696640",
+              "name": "Mexico City Grand Prix 2023"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "The F1 World Championship takes to the track at the Autódromo José Carlos Pace, São Paulo.",
+              "id": "1719780187770945537",
+              "name": "São Paulo Grand Prix 2023"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "The F1 World Championship takes to the track to the Las Vegas Circuit.",
+              "id": "1725575501769572352",
+              "name": "Las Vegas Grand Prix 2023"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sports",
+              "id": "847900493514891265",
+              "name": "Sports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Auto racing",
+              "id": "847900599387430912",
+              "name": "Auto racing"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Formula 1",
+              "id": "854701577994616832",
+              "name": "Formula 1"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1497266565669998594",
+              "name": "Open-wheel racing"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1509530211146088466",
+              "name": "Motorsport"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Kimi Raikkonen",
+              "id": "854745512683028480",
+              "name": "Kimi Raikkonen"
+            }
+          },
+          {
+            "domain": {
+              "description": "An athlete in the world, like Serena Williams or Lionel Messi",
+              "id": "60",
+              "name": "Athlete"
+            },
+            "entity": {
+              "description": "Kimi Raikkonen",
+              "id": "854745512683028480",
+              "name": "Kimi Raikkonen"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sports",
+              "id": "847900493514891265",
+              "name": "Sports"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Auto racing",
+              "id": "847900599387430912",
+              "name": "Auto racing"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Formula 1",
+              "id": "854701577994616832",
+              "name": "Formula 1"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Kimi Raikkonen",
+              "id": "854745512683028480",
+              "name": "Kimi Raikkonen"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1497266565669998594",
+              "name": "Open-wheel racing"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1509530211146088466",
+              "name": "Motorsport"
+            }
+          }
+        ],
+        "conversation_id": "2126658198916784378",
+        "created_at": "2026-11-28T12:43:20.000Z",
+        "display_text_range": [
+          0,
+          173
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T13:43:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126658198916784378"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 150,
+              "start": 145,
+              "tag": "Kimi"
+            },
+            {
+              "end": 156,
+              "start": 151,
+              "tag": "月之暗面"
+            },
+            {
+              "end": 161,
+              "start": 157,
+              "tag": "唐飞虎"
+            },
+            {
+              "end": 165,
+              "start": 162,
+              "tag": "岛娘"
+            },
+            {
+              "end": 169,
+              "start": 166,
+              "tag": "离职"
+            },
+            {
+              "end": 173,
+              "start": 170,
+              "tag": "大厂"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zsOFd5SKM0",
+              "end": 197,
+              "expanded_url": "https://x.com/NFT_Chen/status/2126658198916784378/photo/1",
+              "media_key": "3_2126658114875432960",
+              "start": 174,
+              "url": "https://t.co/zsOFd5SKM0"
+            },
+            {
+              "display_url": "pic.x.com/zsOFd5SKM0",
+              "end": 197,
+              "expanded_url": "https://x.com/NFT_Chen/status/2126658198916784378/photo/2",
+              "media_key": "3_2126658114057609216",
+              "start": 174,
+              "url": "https://t.co/zsOFd5SKM0"
+            },
+            {
+              "display_url": "x.com/nft_chen/statu…",
+              "end": 221,
+              "expanded_url": "https://twitter.com/nft_chen/status/2126608459445772538",
+              "start": 198,
+              "url": "https://t.co/NBzjpBaNEZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126658198916784378",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126658114875432960"
+          },
+          {
+            "media_key": "3_2126658114057609216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 150,
+                "start": 145,
+                "tag": "Kimi"
+              },
+              {
+                "end": 156,
+                "start": 151,
+                "tag": "月之暗面"
+              },
+              {
+                "end": 161,
+                "start": 157,
+                "tag": "唐飞虎"
+              },
+              {
+                "end": 165,
+                "start": 162,
+                "tag": "岛娘"
+              },
+              {
+                "end": 169,
+                "start": 166,
+                "tag": "离职"
+              },
+              {
+                "end": 173,
+                "start": 170,
+                "tag": "大厂"
+              },
+              {
+                "end": 177,
+                "start": 174,
+                "tag": "AI"
+              },
+              {
+                "end": 182,
+                "start": 178,
+                "tag": "杨植麟"
+              },
+              {
+                "end": 190,
+                "start": 183,
+                "tag": "DevRel"
+              },
+              {
+                "end": 196,
+                "start": 191,
+                "tag": "人才外流"
+              }
+            ]
+          },
+          "text": "🔥突发！Kimi第30号员工、开发者关系负责人唐飞虎（岛娘）疑似已离职！\n\n前谷歌工程师 + ACM金牌 + 近期cos大肥鱼出圈的Dev Rel大佬，\n\n在X上发布“捞捞我”，还引用了Anthropic的Dev Rel岗位……\n\n中国AI大厂又流出一位硬核早期员工，下一站会是海外吗？\n\n#Kimi #月之暗面 #唐飞虎 #岛娘 #离职 #大厂 #AI #杨植麟 #DevRel #人才外流"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 89,
+          "impression_count": 207654,
+          "like_count": 196,
+          "quote_count": 8,
+          "reply_count": 58,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126608459445772538",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "🔥突发！Kimi第30号员工、开发者关系负责人唐飞虎（岛娘）疑似已离职！\n\n前谷歌工程师 + ACM金牌 + 近期cos大肥鱼出圈的Dev Rel大佬，\n\n在X上发布“捞捞我”，还引用了Anthropic的Dev Rel岗位……\n\n中国AI大厂又流出一位硬核早期员工，下一站会是海外吗？\n\n#Kimi #月之暗面 #唐飞虎 #岛娘 #离职 #大厂 https://t.co/zsOFd5SKM0 https://t.co/NBzjpBaNEZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "由爱人❤️@XUEQIUxka/@Xyliaxka接管中\n有事联系小号@JDEIYJ\n24/26BLG\n他的简历是被看完扔进垃圾桶的那一种",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 15,
+                "start": 5,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 25,
+                "start": 16,
+                "username": "Xyliaxka"
+              },
+              {
+                "end": 42,
+                "start": 35,
+                "username": "JDEIYJ"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2126892109815034208",
+        "name": "感觉你是大小铨｜雪秋接管中",
+        "pinned_tweet_id": "2126382164522434928",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1795717669",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13602,
+          "following_count": 5041,
+          "like_count": 57769,
+          "listed_count": 37,
+          "media_count": 8708,
+          "tweet_count": 21203
+        },
+        "url": "",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-21T23:22:24.000Z",
+        "description": "#BiBiCrew Co-founder｜@Sydney_Uni Master｜Stock & Crypto Trader｜AI Builder｜Not Financial Advice, DYOR",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 9,
+                "start": 0,
+                "tag": "BiBiCrew"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 32,
+                "start": 21,
+                "username": "Sydney_Uni"
+              }
+            ]
+          }
+        },
+        "id": "1429221486032678914",
+        "is_identity_verified": false,
+        "location": "Sydney",
+        "most_recent_tweet_id": "2126761595628044307",
+        "name": "SuSu_酥酥👅",
+        "pinned_tweet_id": "2092248643935875507",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1429221486032678914/1669871771",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1948253379005906944/uGx9Ufe-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31685,
+          "following_count": 2333,
+          "like_count": 37810,
+          "listed_count": 202,
+          "media_count": 4472,
+          "tweet_count": 15403
+        },
+        "url": "",
+        "username": "NFT_Chen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

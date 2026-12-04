@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "description": "WhatsApp Messenger, or simply WhatsApp, is an internationally available American freeware, cross-platform centralized instant messaging and voice-over-IP service owned by Meta Platforms.",
+          "id": "1502374025170882561",
+          "name": "WhatsApp"
+        }
+      }
+    ],
+    "conversation_id": "2120514970840678696",
+    "created_at": "2026-11-11T13:52:20.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T14:52:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120514970840678696"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1431992822",
+          "start": 3,
+          "username": "lianyu_official"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120514970840678696",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120514738866323935",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lianyu_official: 在香港，不少人手机里装着两套通讯逻辑：WhatsApp用来和本地亲友日常聊天，微信则被限定为“北上办事工具”。问其原因，最常见的回答是：“WhatsApp隐私好，微信隐私不好。”这个判断听起来谨慎，实则建立在一个被反复营销、却正在被事实…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "WhatsApp Messenger, or simply WhatsApp, is an internationally available American freeware, cross-platform centralized instant messaging and voice-over-IP service owned by Meta Platforms.",
+              "id": "1502374025170882561",
+              "name": "WhatsApp"
+            }
+          }
+        ],
+        "conversation_id": "2120514970840678696",
+        "created_at": "2026-11-11T13:52:20.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T14:52:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120514970840678696"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1431992822",
+              "start": 3,
+              "username": "lianyu_official"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120514970840678696",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120514738866323935",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lianyu_official: 在香港，不少人手机里装着两套通讯逻辑：WhatsApp用来和本地亲友日常聊天，微信则被限定为“北上办事工具”。问其原因，最常见的回答是：“WhatsApp隐私好，微信隐私不好。”这个判断听起来谨慎，实则建立在一个被反复营销、却正在被事实…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1431992822",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "WhatsApp Messenger, or simply WhatsApp, is an internationally available American freeware, cross-platform centralized instant messaging and voice-over-IP service owned by Meta Platforms.",
+              "id": "1502374025170882561",
+              "name": "WhatsApp"
+            }
+          }
+        ],
+        "conversation_id": "2120514738866323935",
+        "created_at": "2026-11-11T13:51:25.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T14:51:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120514738866323935"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120514738866323935",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "在香港，不少人手机里装着两套通讯逻辑：WhatsApp用来和本地亲友日常聊天，微信则被限定为“北上办事工具”。问其原因，最常见的回答是：“WhatsApp隐私好，微信隐私不好。”这个判断听起来谨慎，实则建立在一个被反复营销、却正在被事实动摇的偏见之上。更值得警惕的是，这种偏见并不完全来自技术认知，港独分裂势力多年来有意宣传鼓动，把“内地App等于监控”“用微信等于被同化”包装成所谓“隐私保卫战”，目的不是保护港人的聊天记录，而是制造两地隔阂、阻挠人心回归、消解国家认同。香港人要看清：反对港独是底线，坚持“一国两制”必须以“一国”为根本；没有“一国”，就没有“两制”，更没有香港的繁荣稳定。\n\n先说“WhatsApp隐私好”这个固有偏见。2026年以来，多起美国联邦诉讼指控Meta对WhatsApp“端到端加密”的宣传存在虚假成分，称Meta实际上存储、分析用户通信；WhatsApp前安全负责人更指约1500名员工可访问用户敏感信息，包括位置、头像、群组成员和联系人列表。Meta当然否认，加密专家也指出目前缺乏大规模后门的技术证据。但问题的关键从来不是“加密有没有被破解”，而是“端到端加密”被当成了隐私保护的完整答案，而它从来不是。WhatsApp保护消息内容，却掌握你的元数据：你和谁联系、何时联系、频率如何。2021年它还强制用户同意与Facebook分享电话号码和位置数据，否则无法继续使用。香港人信任的，很大程度上是一个被营销精心维护的“隐私神话”，而不是一个在法庭和监管层面经得起逐条审视的事实。\n\n再看微信。微信没有采用端到端加密，这是事实，也是官方明确承认的设计取舍，理由是保障多端同步、消息检索和账号恢复。微信采用AES-256加密、服务器端密文存储，消息72小时后永久删除，并声明不使用消息内容进行数据分析。这意味着微信与WhatsApp是两种不同的隐私模型，而不是“有隐私”与“没隐私”的对立，更不是“微信一定更差”。 把WhatsApp当成隐私的黄金标准，把微信当成隐私的缺席者，本身就是一种被偏见塑造的选择。港独鼓动的狡猾之处，正是把一款通讯软件政治化，把日常选择扭曲成对立站队，让一些港人在不知不觉中接受“内地不可信”的预设。\n\n然而，融合大势不会因为一个标签而停下。WeChat Pay HK注册用户已超过600万，香港用户可在内地超过1亿个商户及个人收款码消费；微信小程序在香港的交易笔数2025年按年增长60%，港人五一期间使用WeChat Pay HK的交易笔数同比增长78%。跨境支付通、转数快接通银联，两地支付基础设施正以制度性的速度走向“同城化”。当一个香港人在深圳医院用微信小程序挂号、在内地商场扫码买单、跨境汇款时打开微信钱包，他已经在用行动承认：这个平台值得纳入日常生活。那为什么一到日常社交，又退回WhatsApp？因为“隐私”被当成了心理盾牌，用来把“日常的香港”和“融合的内地”隔开，而港独宣传正是不断加固这面盾牌。\n\n2047不是一道突然落下的闸门，而是一条香港已经走在上面的融合之路。融合从支付、交通、医疗、政务、就业这些基础设施的互联开始，微信恰恰是最日常的入口。香港人向来务实。务实不是抱着一个App的隐私神话不放，更不是被分裂势力带偏方向，而是看清真实取舍，主动把微信从“北上专用”挪到日常生活，拥抱内地，拥抱2047年回归进程。WhatsApp可以继续用来约茶，但香港的未来不能困在WhatsApp里。坚持“一国两制”、以“一国”为根本、反对港独、拥抱国家发展，这才是香港人对自己、对下一代最负责任的选择。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "在香港，不少人手机里装着两套通讯逻辑：WhatsApp用来和本地亲友日常聊天，微信则被限定为“北上办事工具”。问其原因，最常见的回答是：“WhatsApp隐私好，微信隐私不好。”这个判断听起来谨慎，实则建立在一个被反复营销、却正在被事实动摇的偏见之上。更值得警惕的是，这种偏见并不完全来自技术认知，港"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常在 @1H4teTheWorld\n一般路过Emby🏳️‍⚧️｜不是梗图bot！\n#Worlds2026 #BLGWin #iGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 72,
+                "start": 61,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 80,
+                "start": 73,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 87,
+                "start": 81,
+                "tag": "iGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2120514970840678696",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2119004737848709144",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13672,
+          "following_count": 5012,
+          "like_count": 56767,
+          "listed_count": 39,
+          "media_count": 8305,
+          "tweet_count": 20503
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-05-16T02:37:16.000Z",
+        "description": "Here's lianyu-chan!!!🥳🥳🥳|Cityuhk Bachelor student |major in BME|Vtuber on bilibili |English/中國語|日本語勉強❤️❤️|hoping to find out everyone's true happiness🥹🥹🥹",
+        "id": "1431992822",
+        "is_identity_verified": false,
+        "location": "HONG KONG, China",
+        "most_recent_tweet_id": "2120514738866323935",
+        "name": "怜雨_official",
+        "pinned_tweet_id": "2117888181668630544",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1431992822/1793767310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117839712908193792/rKAr2wsg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1278,
+          "following_count": 1697,
+          "like_count": 23803,
+          "listed_count": 6,
+          "media_count": 126,
+          "tweet_count": 3300
+        },
+        "url": "",
+        "username": "lianyu_official",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,444 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2114303453745008640"
+      ],
+      "media_source_tweet_id": [
+        "2114303651288379495"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2114349869515362647",
+    "created_at": "2026-10-25T13:34:26.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T14:34:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114349869515362647"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "840220512873721857",
+          "start": 3,
+          "username": "1TAPPYTHEWORLD"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/TztcNAgYgh",
+          "end": 80,
+          "expanded_url": "https://x.com/1TAPPYTHEWORLD/status/2114303651288379495/video/1",
+          "media_key": "13_2114303453745008640",
+          "start": 57,
+          "url": "https://t.co/TztcNAgYgh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114349869515362647",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2114303453745008640"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 117
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114303651288379495",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @1TAPPYTHEWORLD: 色々問題起きてますが、Lスター最高の瞬間でも見て落ち着いてください皆さん https://t.co/TztcNAgYgh"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11000,
+        "height": 2160,
+        "media_key": "13_2114303453745008640",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114303453745008640/img/DYP-ZzAzmACJCAMH.jpg",
+        "public_metrics": {
+          "view_count": 120411
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114303453745008640/vid/avc1/1280x720/Gsk9fBuzkulJP5hG.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114303453745008640/vid/avc1/480x270/t_tM2NFxRXOjp0ps.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114303453745008640/vid/avc1/640x360/vLNOr63XP48FGr5m.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114303453745008640/pl/T7eKmTtyzhRuQCk4.m3u8?v=f00"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114303453745008640/vid/avc1/3840x2160/KFGtU4IbNzZ0AbcA.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114303453745008640/vid/avc1/1920x1080/yUGj-OCrGtBiF0Kd.mp4"
+          }
+        ],
+        "width": 3840
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114303453745008640"
+          ],
+          "media_source_tweet_id": [
+            "2114303651288379495"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2114349869515362647",
+        "created_at": "2026-10-25T13:34:26.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T14:34:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114349869515362647"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "840220512873721857",
+              "start": 3,
+              "username": "1TAPPYTHEWORLD"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TztcNAgYgh",
+              "end": 80,
+              "expanded_url": "https://x.com/1TAPPYTHEWORLD/status/2114303651288379495/video/1",
+              "media_key": "13_2114303453745008640",
+              "start": 57,
+              "url": "https://t.co/TztcNAgYgh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114349869515362647",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2114303453745008640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 117
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114303651288379495",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @1TAPPYTHEWORLD: 色々問題起きてますが、Lスター最高の瞬間でも見て落ち着いてください皆さん https://t.co/TztcNAgYgh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114303453745008640"
+          ]
+        },
+        "author_id": "840220512873721857",
+        "conversation_id": "2114303651288379495",
+        "created_at": "2026-10-25T10:30:46.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T11:30:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114303651288379495"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TztcNAgYgh",
+              "end": 60,
+              "expanded_url": "https://x.com/1TAPPYTHEWORLD/status/2114303651288379495/video/1",
+              "media_key": "13_2114303453745008640",
+              "start": 37,
+              "url": "https://t.co/TztcNAgYgh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114303651288379495",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2114303453745008640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 119,
+          "impression_count": 187565,
+          "like_count": 2414,
+          "quote_count": 20,
+          "reply_count": 14,
+          "retweet_count": 118
+        },
+        "reply_settings": "everyone",
+        "text": "色々問題起きてますが、Lスター最高の瞬間でも見て落ち着いてください皆さん https://t.co/TztcNAgYgh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Tianshui, Gansu Sheng, China",
+              "geo": {
+                "coordinates": [
+                  105.74238,
+                  34.57952
+                ],
+                "type": "Point"
+              },
+              "locality": "Tianshui",
+              "region": "Gansu Sheng"
+            }
+          ]
+        },
+        "description": "Lover❤️@XUEQIUxka\nDaily @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜Ham｜邮政｜卡粉｜休学中\n#Worlds2026 #BLGWin #KCWIN #KCORP",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 72,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 91,
+                "start": 84,
+                "tag": "BLGWin"
+              },
+              {
+                "end": 98,
+                "start": 92,
+                "tag": "KCWIN"
+              },
+              {
+                "end": 105,
+                "start": 99,
+                "tag": "KCORP"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 7,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 38,
+                "start": 24,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNpDZO"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2114349869515362647",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13272,
+          "following_count": 4975,
+          "like_count": 55480,
+          "listed_count": 41,
+          "media_count": 7776,
+          "tweet_count": 19602
+        },
+        "url": "https://t.co/LbGkYNpDZO",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-03-10T15:19:15.000Z",
+        "description": "🇯🇵 (26) | @RC_REJECT |お仕事:📩 rc-talent@reject.co.jp | FA:#1TAPPYTHEART | 📺Tiktok: https://t.co/7YSyYzisM5",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 69,
+                "start": 56,
+                "tag": "1TAPPYTHEART"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 20,
+                "start": 10,
+                "username": "RC_REJECT"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tiktok.com/@1tappy_?_r=1&…",
+                "end": 104,
+                "expanded_url": "https://www.tiktok.com/@1tappy_?_r=1&_t=ZS-93TUdmY0uM0",
+                "start": 81,
+                "url": "https://t.co/7YSyYzisM5"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/channel/UCR77B…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/channel/UCR77BYqfZTZG_tusffddpnw",
+                "start": 0,
+                "url": "https://t.co/ECkssy1WR6"
+              }
+            ]
+          }
+        },
+        "id": "840220512873721857",
+        "is_identity_verified": false,
+        "location": "📺毎日配信▶",
+        "most_recent_tweet_id": "2114317703418966180",
+        "name": "1tappy / わんたっぴー",
+        "pinned_tweet_id": "1885677672711573733",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/840220512873721857/1755487783",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1958124717073973249/aVU1S3hg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 128066,
+          "following_count": 988,
+          "like_count": 9264,
+          "listed_count": 563,
+          "media_count": 2231,
+          "tweet_count": 22461
+        },
+        "url": "https://t.co/ECkssy1WR6",
+        "username": "1TAPPYTHEWORLD",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

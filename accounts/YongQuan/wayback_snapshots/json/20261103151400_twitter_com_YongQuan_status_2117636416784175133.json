@@ -1,0 +1,381 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117243862788026368",
+        "3_2117243862540517377",
+        "3_2117243862804779008"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      }
+    ],
+    "conversation_id": "2117636416784175133",
+    "created_at": "2026-11-03T15:14:00.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T16:14:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117636416784175133"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/u46pw5RUfe",
+          "end": 86,
+          "expanded_url": "https://x.com/YongQuan/status/2117636416784175133/photo/1",
+          "media_key": "3_2117243862788026368",
+          "start": 63,
+          "url": "https://t.co/u46pw5RUfe"
+        },
+        {
+          "display_url": "pic.x.com/u46pw5RUfe",
+          "end": 86,
+          "expanded_url": "https://x.com/YongQuan/status/2117636416784175133/photo/1",
+          "media_key": "3_2117243862540517377",
+          "start": 63,
+          "url": "https://t.co/u46pw5RUfe"
+        },
+        {
+          "display_url": "pic.x.com/u46pw5RUfe",
+          "end": 86,
+          "expanded_url": "https://x.com/YongQuan/status/2117636416784175133/photo/1",
+          "media_key": "3_2117243862804779008",
+          "start": 63,
+          "url": "https://t.co/u46pw5RUfe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117636416784175133",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117243862788026368"
+      },
+      {
+        "media_key": "3_2117243862540517377"
+      },
+      {
+        "media_key": "3_2117243862804779008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "《你以为的原神大佬皮下其实是高中同学》\n各位原神萌新一定要警惕，不要在朋友圈漏自己的uid，不然会有邪恶的人偷偷潜入你的列表 https://t.co/u46pw5RUfe"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1436,
+        "media_key": "3_2117243862788026368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWH2E1hbMAAUbin.jpg",
+        "width": 1076
+      },
+      {
+        "height": 1916,
+        "media_key": "3_2117243862540517377",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWH2E0magAE_k5i.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2117243862804779008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWH2E1la0AA0tJC.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117243862788026368",
+            "3_2117243862540517377",
+            "3_2117243862804779008"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2117636416784175133",
+        "created_at": "2026-11-03T15:14:00.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T16:14:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117636416784175133"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/u46pw5RUfe",
+              "end": 86,
+              "expanded_url": "https://x.com/YongQuan/status/2117636416784175133/photo/1",
+              "media_key": "3_2117243862788026368",
+              "start": 63,
+              "url": "https://t.co/u46pw5RUfe"
+            },
+            {
+              "display_url": "pic.x.com/u46pw5RUfe",
+              "end": 86,
+              "expanded_url": "https://x.com/YongQuan/status/2117636416784175133/photo/1",
+              "media_key": "3_2117243862540517377",
+              "start": 63,
+              "url": "https://t.co/u46pw5RUfe"
+            },
+            {
+              "display_url": "pic.x.com/u46pw5RUfe",
+              "end": 86,
+              "expanded_url": "https://x.com/YongQuan/status/2117636416784175133/photo/1",
+              "media_key": "3_2117243862804779008",
+              "start": 63,
+              "url": "https://t.co/u46pw5RUfe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117636416784175133",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117243862788026368"
+          },
+          {
+            "media_key": "3_2117243862540517377"
+          },
+          {
+            "media_key": "3_2117243862804779008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "《你以为的原神大佬皮下其实是高中同学》\n各位原神萌新一定要警惕，不要在朋友圈漏自己的uid，不然会有邪恶的人偷偷潜入你的列表 https://t.co/u46pw5RUfe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常在 @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜不是梗图bot！\n#Worlds2026 #BLGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 77,
+                "start": 66,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 85,
+                "start": 78,
+                "tag": "BLGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2117636416784175133",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13528,
+          "following_count": 4994,
+          "like_count": 56169,
+          "listed_count": 39,
+          "media_count": 8071,
+          "tweet_count": 20105
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,568 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116745304678739968"
+      ],
+      "media_source_tweet_id": [
+        "2116745805646483826"
+      ]
+    },
+    "author_id": "1545277694325116928",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A sports team organization, like Arsenal and the Boston Celtics",
+          "id": "12",
+          "name": "Sports Team"
+        },
+        "entity": {
+          "id": "731226230196822016",
+          "name": "Wolves"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+          "id": "1557697289971322880",
+          "name": "Sports & Fitness Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "731226230196822016",
+          "name": "Wolves"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "733756536430809088",
+          "name": "Soccer"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Sports",
+          "id": "847900493514891265",
+          "name": "Sports"
+        }
+      }
+    ],
+    "conversation_id": "2116958024665375119",
+    "created_at": "2026-11-01T18:18:18.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T19:18:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116958024665375119"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1408511315417604097",
+          "start": 3,
+          "username": "PlayApexEsports"
+        },
+        {
+          "end": 42,
+          "id": "1022507564829999104",
+          "start": 28,
+          "username": "WolvesEsports"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8yw0kqVprq",
+          "end": 66,
+          "expanded_url": "https://x.com/PlayApexEsports/status/2116745805646483826/video/1",
+          "media_key": "13_2116745304678739968",
+          "start": 43,
+          "url": "https://t.co/8yw0kqVprq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116958024665375119",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2116745304678739968"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 46
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116745805646483826",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @PlayApexEsports: ❤️❤️❤️\n@WolvesEsports https://t.co/8yw0kqVprq"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 26985,
+        "height": 2160,
+        "media_key": "13_2116745304678739968",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116745304678739968/img/mzVRAsiHyyhK1zNu.jpg",
+        "public_metrics": {
+          "view_count": 7551
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116745304678739968/vid/avc1/1280x720/YYjDbCLMHBGcV5Cj.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116745304678739968/vid/avc1/640x360/JY7r5E6K4a45KUGP.mp4"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116745304678739968/vid/avc1/3840x2160/Ugx97b0oc6SUoBkU.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116745304678739968/pl/1CA2c9b8w_LVehHl.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116745304678739968/vid/avc1/480x270/8FkZB1lcHy3zRrU2.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116745304678739968/vid/avc1/1920x1080/ydBpPjEz5ZRHDa87.mp4"
+          }
+        ],
+        "width": 3840
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116745304678739968"
+          ],
+          "media_source_tweet_id": [
+            "2116745805646483826"
+          ]
+        },
+        "author_id": "1545277694325116928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A sports team organization, like Arsenal and the Boston Celtics",
+              "id": "12",
+              "name": "Sports Team"
+            },
+            "entity": {
+              "id": "731226230196822016",
+              "name": "Wolves"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "731226230196822016",
+              "name": "Wolves"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "733756536430809088",
+              "name": "Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sports",
+              "id": "847900493514891265",
+              "name": "Sports"
+            }
+          }
+        ],
+        "conversation_id": "2116958024665375119",
+        "created_at": "2026-11-01T18:18:18.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T19:18:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116958024665375119"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1408511315417604097",
+              "start": 3,
+              "username": "PlayApexEsports"
+            },
+            {
+              "end": 42,
+              "id": "1022507564829999104",
+              "start": 28,
+              "username": "WolvesEsports"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8yw0kqVprq",
+              "end": 66,
+              "expanded_url": "https://x.com/PlayApexEsports/status/2116745805646483826/video/1",
+              "media_key": "13_2116745304678739968",
+              "start": 43,
+              "url": "https://t.co/8yw0kqVprq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116958024665375119",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2116745304678739968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 46
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116745805646483826",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @PlayApexEsports: ❤️❤️❤️\n@WolvesEsports https://t.co/8yw0kqVprq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116745304678739968"
+          ]
+        },
+        "author_id": "1408511315417604097",
+        "conversation_id": "2116745805646483826",
+        "created_at": "2026-11-01T04:15:01.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T05:15:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116745805646483826"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 21,
+              "id": "1022507564829999104",
+              "start": 7,
+              "username": "WolvesEsports"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8yw0kqVprq",
+              "end": 45,
+              "expanded_url": "https://x.com/PlayApexEsports/status/2116745805646483826/video/1",
+              "media_key": "13_2116745304678739968",
+              "start": 22,
+              "url": "https://t.co/8yw0kqVprq"
+            },
+            {
+              "display_url": "x.com/PlayApexEsport…",
+              "end": 69,
+              "expanded_url": "https://twitter.com/PlayApexEsports/status/2116719001174962322",
+              "start": 46,
+              "url": "https://t.co/7uY2km9Fkg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116745805646483826",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2116745304678739968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 35,
+          "impression_count": 25430,
+          "like_count": 490,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 46
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116719001174962322",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "❤️❤️❤️\n@WolvesEsports https://t.co/8yw0kqVprq https://t.co/7uY2km9Fkg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常在 @1H4teTheWorld\n性别是non-binary🏳️‍⚧️｜不是梗图bot！\n#Worlds2026 #BLGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 77,
+                "start": 66,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 85,
+                "start": 78,
+                "tag": "BLGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 37,
+                "start": 23,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2116958024665375119",
+        "name": "呆萌铨🍥#Worlds2026 BLGWin！",
+        "pinned_tweet_id": "2054146631860371564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13525,
+          "following_count": 4988,
+          "like_count": 56063,
+          "listed_count": 41,
+          "media_count": 8011,
+          "tweet_count": 20008
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1410635061104316425/IYEp1JIo_bigger.jpg",
+          "description": "Respawn",
+          "url": "https://twitter.com/Respawn",
+          "user_id": [
+            "207936757"
+          ]
+        },
+        "created_at": "2021-06-25T19:45:55.000Z",
+        "description": "The official account for @PlayApex Esports 🏆\nSign up for ALGS Year 6 now 👇",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 25,
+                "username": "PlayApex"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "algs.ea.com/news/year-6-is…",
+                "end": 23,
+                "expanded_url": "http://algs.ea.com/news/year-6-is-here",
+                "start": 0,
+                "url": "https://t.co/KS5MD7A4C9"
+              }
+            ]
+          }
+        },
+        "id": "1408511315417604097",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116771545091637310",
+        "name": "Apex Legends Esports | ALGS",
+        "pinned_tweet_id": "2114826629457531194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1408511315417604097/1770684942",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073454573537181696/IbUlYw_H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 246389,
+          "following_count": 976,
+          "like_count": 10885,
+          "listed_count": 633,
+          "media_count": 8167,
+          "tweet_count": 10990
+        },
+        "url": "https://t.co/KS5MD7A4C9",
+        "username": "PlayApexEsports",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-07-26T15:42:55.000Z",
+        "description": "x35 Champions || Global esports team competing in Rocket League, Valorant, Call of Duty Mobile, Honor of Kings, PUBG Mobile, Street Fighter and more!",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "shop.wolves.co.uk/clothing/colle…",
+                "end": 23,
+                "expanded_url": "https://shop.wolves.co.uk/clothing/collections/esports/?utm_source=Twitter&utm_medium=Social&utm_cam",
+                "start": 0,
+                "url": "https://t.co/5kT8I2WSbf"
+              }
+            ]
+          }
+        },
+        "id": "1022507564829999104",
+        "is_identity_verified": false,
+        "location": "Wolverhampton, England ",
+        "most_recent_tweet_id": "2116767474234671507",
+        "name": "Wolves Esports",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1022507564829999104/1793183834",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1521841511071195136/EqqIR9bL_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34584,
+          "following_count": 353,
+          "like_count": 15423,
+          "listed_count": 87,
+          "media_count": 7443,
+          "tweet_count": 15222
+        },
+        "url": "https://t.co/5kT8I2WSbf",
+        "username": "WolvesEsports",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

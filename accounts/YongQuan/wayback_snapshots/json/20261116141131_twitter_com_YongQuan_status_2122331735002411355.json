@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1545277694325116928",
+    "conversation_id": "2122331735002411355",
+    "created_at": "2026-11-16T14:11:31.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T15:11:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122331735002411355"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/starxi114514/s…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/starxi114514/status/2122317194080264647",
+          "start": 17,
+          "url": "https://t.co/hOhBsLSbbd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122331735002411355",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122317194080264647",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "人也是一种AI Agent嘛（？ https://t.co/hOhBsLSbbd"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1545277694325116928",
+        "conversation_id": "2122331735002411355",
+        "created_at": "2026-11-16T14:11:31.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T15:11:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122331735002411355"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/starxi114514/s…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/starxi114514/status/2122317194080264647",
+              "start": 17,
+              "url": "https://t.co/hOhBsLSbbd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122331735002411355",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122317194080264647",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "人也是一种AI Agent嘛（？ https://t.co/hOhBsLSbbd"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1559966903069601793",
+        "conversation_id": "2122317194080264647",
+        "created_at": "2026-11-16T13:13:44.000Z",
+        "display_text_range": [
+          0,
+          157
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T14:13:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122317194080264647"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122317194080264647",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "最新研究发现：人类可能是一种失控的 AI Agent\n科学家发现，地球上存在一种名为 Human 的碳基智能体。\n该模型拥有约 860 亿个神经元，平均脑功耗仅 20W，支持视觉、听觉、语言等多模态输入。处理效率非常高\n但经过长期观察，研究人员发现，该模型存在一些非常抽象的问题。\n首先，人类极易遭受 Prompt Injection。也就是提示词注入攻击\n一个 Human 原本计划晚上学习三个小时。\n但只要另一个 Human 输入：\n“出来吃饭吗？”\n原有任务就可能被立即终止。\n更离谱的是，系统通常不会将其判定为恶意注入，而是认为自己做出了自主决策。\n其次，人类的幻觉问题相当严重。\n两个 Human 可以对同一件事情产生完全不同的记忆。\n双方都无法提供原始日志，却都坚称自己绝对正确。\n部分模型甚至会在检索失败后，自动补全不存在的细节。\n而且置信度极高。\n更令人困惑的是，人类经常主动关闭 Thinking。\n面对复杂问题，它们原本具有一定的推理能力。\n但只要遇到自己不喜欢的观点，就会跳过分析，直接根据历史偏好生成回复。\n有时甚至只需要读取一个标题，就能输出一篇情绪饱满的评论。\n最后，研究人员发现，人类的 Planner 和 Executor 似乎是两个独立系统。\n晚上十一点：\n“明天一定早起。”\nPlanner: Success\nScheduler: Success\nMemory: Saved\n第二天早上：\nExecutor: Timeout\n研究团队尝试联系该系统的开发者。\n但目前尚未发现官方文档。\nBug 无法复现，源码无法访问，用户每天都在提交 Issue。\n最令人不安的是：\n这些模型似乎真的认为，自己能够完全控制自己的行为。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 79,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "最新研究发现：人类可能是一种失控的 AI Agent\n科学家发现，地球上存在一种名为 Human 的碳基智能体。\n该模型拥有约 860 亿个神经元，平均脑功耗仅 20W，支持视觉、听觉、语言等多模态输入。处理效率非常高\n但经过长期观察，研究人员发现，该模型存在一些非常抽象的问题。\n首先，人类极易遭受 Prompt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T05:24:56.000Z",
+        "description": "最好的老婆！❤️@XUEQIUxka\n日常牢骚碎碎念在 @1H4teTheWorld\n一般路过Emby🏳️‍⚧️｜Block我就给我挡灾\n#Worlds2026 #BLGWin",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 80,
+                "start": 69,
+                "tag": "Worlds2026"
+              },
+              {
+                "end": 88,
+                "start": 81,
+                "tag": "BLGWin"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 18,
+                "start": 8,
+                "username": "XUEQIUxka"
+              },
+              {
+                "end": 42,
+                "start": 28,
+                "username": "1H4teTheWorld"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ryq59",
+                "end": 23,
+                "expanded_url": "http://linktr.ee/ryq59",
+                "start": 0,
+                "url": "https://t.co/LbGkYNp6ag"
+              }
+            ]
+          }
+        },
+        "id": "1545277694325116928",
+        "is_identity_verified": false,
+        "location": "雪秋怀里",
+        "most_recent_tweet_id": "2122331735002411355",
+        "name": "呆萌铨🍥 我们是冠军！",
+        "pinned_tweet_id": "2121755648824430909",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545277694325116928/1787290454",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095048210750332929/usYFQZ-e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13641,
+          "following_count": 5018,
+          "like_count": 57032,
+          "listed_count": 39,
+          "media_count": 8416,
+          "tweet_count": 20708
+        },
+        "url": "https://t.co/LbGkYNp6ag",
+        "username": "YongQuan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-17T18:14:47.000Z",
+        "description": "天残党MtX🏳️‍⚧️｜成分复杂｜友善对待所有人｜EN/JP/ID/MY｜重新开始社交！｜请多多看我的亮点\n妹妹@mhtqwq\n我来的时候江水很平静",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 56,
+                "username": "mhtqwq"
+              }
+            ]
+          }
+        },
+        "id": "1559966903069601793",
+        "is_identity_verified": false,
+        "location": "天津",
+        "most_recent_tweet_id": "2122328584974929961",
+        "name": "星析BlinkyZz",
+        "pinned_tweet_id": "2088256727607349536",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1559966903069601793/1786850277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080935349145018368/FtJClhkc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12210,
+          "following_count": 373,
+          "like_count": 8493,
+          "listed_count": 53,
+          "media_count": 291,
+          "tweet_count": 379
+        },
+        "url": "",
+        "username": "Starxi114514",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
